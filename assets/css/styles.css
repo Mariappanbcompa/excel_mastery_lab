@@ -1,0 +1,112 @@
+/* ==========================================================================
+   Excel Formula Mastery Lab — Core Application Styles
+   ========================================================================== */
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.45);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.65);
+}
+
+.excel-grid-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  user-select: none;
+}
+
+.excel-cell-selected {
+  box-shadow: inset 0 0 0 2px #107c41 !important;
+  background-color: rgba(16, 124, 65, 0.05);
+}
+
+.dark .excel-cell-selected {
+  box-shadow: inset 0 0 0 2px #34d399 !important;
+  background-color: rgba(52, 211, 153, 0.09);
+}
+
+.excel-cell-in-range {
+  background-color: rgba(16, 124, 65, 0.11) !important;
+}
+
+.dark .excel-cell-in-range {
+  background-color: rgba(52, 211, 153, 0.16) !important;
+}
+
+.excel-copied-cell {
+  outline: 2px dashed #107c41 !important;
+  outline-offset: -2px;
+  animation: marchingAntsPulse 1s linear infinite;
+}
+
+.dark .excel-copied-cell {
+  outline: 2px dashed #34d399 !important;
+}
+
+@keyframes marchingAntsPulse {
+  0%, 100% { outline-offset: -2px; }
+  50% { outline-offset: -3px; }
+}
+
+@keyframes pulseBorder {
+  0%, 100% { box-shadow: inset 0 0 0 2px rgba(16, 124, 65, 0.9); }
+  50% { box-shadow: inset 0 0 0 2px rgba(16, 124, 65, 0.35); }
+}
+
+.target-cell-pulse {
+  animation: pulseBorder 2.2s infinite ease-in-out;
+}
+
+.excel-fill-handle {
+  position: absolute;
+  right: -4px;
+  bottom: -4px;
+  width: 9px;
+  height: 9px;
+  background-color: #107c41;
+  border: 1.5px solid #ffffff;
+  border-radius: 1.5px;
+  cursor: crosshair;
+  z-index: 25;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+}
+
+.dark .excel-fill-handle {
+  background-color: #34d399;
+  border-color: #0f172a;
+}
+
+.range-overlay-box {
+  position: absolute;
+  pointer-events: none;
+  z-index: 15;
+  border-radius: 3px;
+  transition: all 0.04s linear;
+}
+
+.range-corner-handle {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  border: 1.5px solid #ffffff;
+  pointer-events: auto;
+  z-index: 22;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.range-edge-handle {
+  position: absolute;
+  pointer-events: auto;
+  z-index: 20;
+  cursor: move;
+}
+  </style>
