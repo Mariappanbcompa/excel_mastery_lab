@@ -21,8 +21,8 @@
   border-collapse: separate;
   border-spacing: 0;
   user-select: none;
-<<<<<<< HEAD
-  font-variant-numeric: tabular-nums;
+
+font-variant-numeric: tabular-nums;
 }
 
 .excel-grid-table th,
@@ -74,8 +74,6 @@
   background-color: #064e3b !important;
   color: #6ee7b7 !important;
   box-shadow: inset -2px 0 0 #34d399;
-=======
->>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
 }
 
 .excel-cell-selected {
@@ -164,7 +162,4 @@
   z-index: 20;
   cursor: move;
 }
-<<<<<<< HEAD
-=======
-  </style>
->>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
+

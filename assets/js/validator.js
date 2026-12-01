@@ -222,11 +222,9 @@ function checkCurrentExerciseAnswer() {
     passed = allNumbersFilled;
   } else if (ex.expectedType === 'number') {
     passed = typeof evalVal === 'number' && !isNaN(evalVal);
-<<<<<<< HEAD
-  } else if (ex.expectedType === 'string') {
+
+} else if (ex.expectedType === 'string') {
     passed = typeof evalVal === 'string' && evalVal.trim().length > 0;
-=======
->>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   } else if (typeof ex.expected === 'number' && typeof evalVal === 'number') {
     passed = Math.abs(evalVal - ex.expected) < 0.05;
   } else {
@@ -235,8 +233,8 @@ function checkCurrentExerciseAnswer() {
 
   if (passed) {
     const curStage = state.activeStage || 1;
-<<<<<<< HEAD
-    const stageKey = `${ex.id}_${curStage}`;
+
+const stageKey = `${ex.id}_${curStage}`;
     if (!state.completedStages.has(stageKey)) {
       state.completionHistory.push({
         key: stageKey,
@@ -255,15 +253,6 @@ function checkCurrentExerciseAnswer() {
     renderStageSwitcher();
     renderFormulaChipsAndDropdown();
     renderStepByStepExplanation(ex);
-=======
-    state.completedStages.add(`${ex.id}_${curStage}`);
-    if ([1, 2, 3].every((s) => state.completedStages.has(`${ex.id}_${s}`))) {
-      state.completedIds.add(ex.id);
-    }
-    updateProgressAndBadges();
-    renderStageSwitcher();
-    renderFormulaChipsAndDropdown();
->>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     const rangeNote = ex.fillRange
       ? ` and filled down through <strong>${cellCoordsToA1(ex.fillRange.rMax, ex.fillRange.cMax)}</strong>`
       : '';
@@ -277,12 +266,10 @@ function checkCurrentExerciseAnswer() {
       { showPopup: true }
     );
   } else {
-<<<<<<< HEAD
-    const curStage = state.activeStage || 1;
+
+const curStage = state.activeStage || 1;
     state.weakSpots.add(`${ex.id}_${curStage}`);
     savePersistedProgress();
-=======
->>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     showFeedback(
       'error',
       `Not quite — your formula evaluated to <strong>${escapeHtml(formatDisplayValue(evalVal))}</strong>, whereas the expected answer for <strong>${targetA1}</strong> is <strong>${escapeHtml(formatDisplayValue(ex.expected))}</strong>.`,

@@ -64,8 +64,8 @@ function renderSpreadsheetGrid() {
   const parsedRefs = activeFormulaStr.startsWith('=') ? extractAllReferenceRects(activeFormulaStr) : [];
 
   let html = '<thead><tr>';
-<<<<<<< HEAD
-  html += '<th class="sticky top-0 left-0 z-20 w-11 min-w-[44px] excel-col-header"></th>';
+
+html += '<th class="sticky top-0 left-0 z-20 w-11 min-w-[44px] excel-col-header"></th>';
   for (let c = 0; c < totalCols; c++) {
     const isColInSel = c >= selRect.cMin && c <= selRect.cMax;
     const isColReferenced = parsedRefs.some((ref) => c >= ref.cMin && c <= ref.cMax);
@@ -74,19 +74,6 @@ function renderSpreadsheetGrid() {
       thCls += 'excel-header-active';
     } else if (isColReferenced) {
       thCls += 'bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300';
-=======
-  html += '<th class="sticky top-0 left-0 z-20 w-11 min-w-[44px] bg-slate-100 dark:bg-slate-800 border-b border-r border-slate-200 dark:border-slate-700"></th>';
-  for (let c = 0; c < totalCols; c++) {
-    const isColInSel = c >= selRect.cMin && c <= selRect.cMax;
-    const isColReferenced = parsedRefs.some((ref) => c >= ref.cMin && c <= ref.cMax);
-    let thCls = 'sticky top-0 z-10 min-w-[104px] px-2 py-1.5 text-center font-mono text-xs font-semibold border-b border-r border-slate-200 dark:border-slate-700 ';
-    if (isColInSel) {
-      thCls += 'bg-emerald-100/80 dark:bg-emerald-950/70 text-excel-700 dark:text-emerald-300 font-bold';
-    } else if (isColReferenced) {
-      thCls += 'bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300';
-    } else {
-      thCls += 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300';
->>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     }
     html += `<th class="${thCls}">${colIndexToLetter(c)}</th>`;
   }
@@ -95,21 +82,12 @@ function renderSpreadsheetGrid() {
   for (let r = 0; r < totalRows; r++) {
     const isRowInSel = r >= selRect.rMin && r <= selRect.rMax;
     const isRowReferenced = parsedRefs.some((ref) => r >= ref.rMin && r <= ref.rMax);
-<<<<<<< HEAD
-    let rowHdrCls = 'sticky left-0 z-10 px-2 py-1 text-center font-sans text-[11px] excel-row-header ';
+
+let rowHdrCls = 'sticky left-0 z-10 px-2 py-1 text-center font-sans text-[11px] excel-row-header ';
     if (isRowInSel) {
       rowHdrCls += 'excel-row-header-active';
     } else if (isRowReferenced) {
       rowHdrCls += 'bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300';
-=======
-    let rowHdrCls = 'sticky left-0 z-10 px-2 py-1.5 text-center font-mono text-xs font-semibold border-b border-r border-slate-200 dark:border-slate-700 ';
-    if (isRowInSel) {
-      rowHdrCls += 'bg-emerald-100/80 dark:bg-emerald-950/70 text-excel-700 dark:text-emerald-300 font-bold';
-    } else if (isRowReferenced) {
-      rowHdrCls += 'bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300';
-    } else {
-      rowHdrCls += 'bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400';
->>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     }
 
     html += `<tr><td class="${rowHdrCls}">${r + 1}</td>`;
