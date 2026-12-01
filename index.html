@@ -1,991 +1,966 @@
 <!DOCTYPE html>
 <html lang="en" class="light">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Excel Formula Mastery Lab — Basic, Mid &amp; Advanced Interactive Training</title>
+<<<<<<< HEAD=======>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
 
-  <!-- Google Fonts: Inter & JetBrains Mono -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<<<<<<< HEAD
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
-    rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Excel Formula Mastery Lab — Basic, Mid &amp; Advanced Interactive Training</title>
 
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <<<<<<< HEAD <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet" />
+    =======
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet" />
+    >>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
 
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'system-ui', 'sans-serif'],
-            mono: ['JetBrains Mono', 'monospace']
-          },
-          colors: {
-            excel: {
-              50: '#ecfdf5',
-              100: '#d1fae5',
-              500: '#107c41',
-              600: '#107c41',
-              700: '#0b5c30',
-              800: '#084223',
-              900: '#052e18'
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'system-ui', 'sans-serif'],
+              mono: ['JetBrains Mono', 'monospace']
+            },
+            colors: {
+              excel: {
+                50: '#ecfdf5',
+                100: '#d1fae5',
+                500: '#107c41',
+                600: '#107c41',
+                700: '#0b5c30',
+                800: '#084223',
+                900: '#052e18'
+              }
             }
           }
         }
-      }
-    };
-  </script>
+      };
+    </script>
 
-  <!-- HyperFormula Live Spreadsheet Calculation Engine -->
-  <script src="https://cdn.jsdelivr.net/npm/hyperformula/dist/hyperformula.full.min.js"></script>
+    <!-- HyperFormula Live Spreadsheet Calculation Engine -->
+    <script src="https://cdn.jsdelivr.net/npm/hyperformula/dist/hyperformula.full.min.js"></script>
 
-  <!-- SheetJS (xlsx) for Parsing User's Real .xlsx/.xlsm Workbooks -->
-  <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+    <!-- SheetJS (xlsx) for Parsing User's Real .xlsx/.xlsm Workbooks -->
+    <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
 
-  <!-- Lucide Icons -->
-  <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
 
-  <!-- Favicon and Brand Icons -->
-  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
-  <link rel="apple-touch-icon" href="assets/images/logo-icon.png" />
+    <!-- Favicon and Brand Icons -->
+    <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+    <link rel="apple-touch-icon" href="assets/images/logo-icon.png" />
 
-  <!-- Custom Stylesheet -->
-  <link rel="stylesheet" href="assets/css/styles.css" />
-</head>
-<<<<<<< HEAD
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <<<<<<< HEAD <body
+    class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased min-h-screen flex flex-col transition-colors duration-200">
 
-<body
-  class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased min-h-screen flex flex-col transition-colors duration-200">
-
-  <!-- ==================== TOP NAVIGATION BAR ==================== -->
-  <header
-    class="sticky top-0 z-30 bg-white/95 dark:bg-[#0B0F0D]/95 backdrop-blur-md border-b border-slate-200 dark:border-emerald-950/80">
-    <div class="max-w-[1600px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
-      <!-- Left: Compact Brand + Primary View Tabs -->
-      <div class="flex items-center gap-4 min-w-0">
-        <div class="flex items-center gap-2.5 shrink-0">
-          <div
-            class="w-11 h-11 rounded-xl bg-[#107c41] border border-[#0b5c30] flex items-center justify-center overflow-hidden p-0.5 shadow-sm shrink-0">
-            <img src="assets/images/logo-icon.png" alt="Master Mindz Logo" class="w-full h-full object-contain" />
-          </div>
-          <div class="hidden sm:block leading-tight">
-            <div class="text-sm font-extrabold tracking-tight text-slate-900 dark:text-white">Master Mindz</div>
-            <div class="text-[10px] font-medium text-slate-500 dark:text-slate-400">Excel Formula Mastery Lab</div>
-          </div>
-        </div>
-
-        <nav aria-label="Primary" class="flex items-center gap-1.5 shrink-0">
-          <button id="navHomeBtn" type="button"
-            class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold transition-all whitespace-nowrap bg-[#0b5c30] text-white shadow-xs">
-            <i data-lucide="home" class="w-3.5 h-3.5"></i>
-            <span>Home</span>
-          </button>
-          <button id="navLabBtn" type="button"
-            class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all whitespace-nowrap text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">
-            <i data-lucide="flask-conical" class="w-3.5 h-3.5"></i>
-            <span>Formula Lab</span>
-          </button>
-          <button id="navHistoryBtn" type="button"
-            class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all whitespace-nowrap text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">
-            <i data-lucide="history" class="w-3.5 h-3.5"></i>
-            <span>History</span>
-          </button>
-        </nav>
-      </div>
-
-      <!-- Center: Quick Search (Home/History) or Tier Tabs (Formula Lab) -->
-      <div class="hidden md:flex items-center flex-1 justify-center max-w-md">
-        <div id="headerSearchWrap" class="relative w-full">
-          <i data-lucide="search"
-            class="w-3.5 h-3.5 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
-          <input id="homeFormulaSearchInput" type="text" placeholder="Search for formulas... (e.g. XLOOKUP, SUMIFS)"
-            class="w-full pl-9 pr-16 py-2 rounded-full text-xs bg-slate-100 dark:bg-[#131A17] text-slate-800 dark:text-slate-100 placeholder-slate-400 border border-slate-200 dark:border-emerald-900/50 focus:outline-none focus:border-[#107c41]" />
-          <button id="homeFormulaJumpBtn" type="button"
-            class="absolute right-1.5 top-1/2 -translate-y-1/2 px-2.5 py-1 rounded-full text-[10px] font-bold bg-[#107c41] hover:bg-[#0b5c30] text-white transition-colors">
-            Go
-          </button>
-        </div>
-
-        <nav id="tierTabsNav"
-          class="hidden items-center bg-slate-100 dark:bg-slate-800/80 p-1 rounded-xl border border-slate-200/80 dark:border-slate-700/80 overflow-x-auto max-w-full">
-          <!-- Populated dynamically -->
-        </nav>
-      </div>
-
-      <!-- Right: Progress (Lab Only) & Theme Toggle -->
-      <div class="flex items-center gap-2.5 shrink-0">
-        <div id="headerProgressBadge"
-          class="hidden items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
-          <i data-lucide="award" class="w-4 h-4 text-excel-600 dark:text-emerald-400"></i>
-          <span id="progressCountText" class="text-xs font-semibold text-slate-700 dark:text-slate-200">0 / 90
-            Mastered</span>
-          <div class="w-14 h-1.5 bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden hidden sm:block">
-            <div id="progressBarFill" class="h-full bg-excel-600 dark:bg-emerald-500 transition-all duration-300"
-              style="width: 0%"></div>
-          </div>
-        </div>
-
-        <button id="themeToggleBtn" type="button"
-          class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200 dark:bg-[#131A17] dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-emerald-900/50 transition-colors"
-          title="Toggle Light / Dark Theme">
-          <i data-lucide="sun" class="w-3.5 h-3.5 text-amber-500"></i>
-          <span class="w-6 h-3.5 rounded-full bg-[#107c41] relative inline-flex items-center p-0.5">
-            <span class="w-2.5 h-2.5 rounded-full bg-white transition-transform dark:translate-x-2.5"></span>
-          </span>
-
-<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased min-h-screen flex flex-col transition-colors duration-200">
-
-  <!-- ==================== TOP NAVIGATION BAR ==================== -->
-  <header class="sticky top-0 z-30 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
-    <div class="max-w-[1600px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
-      <!-- Brand Identity -->
-      <div class="flex items-center gap-3">
-        <div class="relative w-10 h-10 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow-md shadow-excel-600/10 flex items-center justify-center overflow-hidden p-1 shrink-0">
-          <img src="assets/images/logo-icon.png" alt="Excel Formula Mastery Lab Logo" class="w-full h-full object-contain" />
-        </div>
-        <div>
-          <div class="flex items-center gap-2">
-            <h1 class="text-base sm:text-lg font-bold tracking-tight text-slate-900 dark:text-white">
-              Excel Formula Mastery Lab
-            </h1>
-            <span class="hidden md:inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-semibold bg-excel-50 text-excel-700 dark:bg-excel-900/50 dark:text-emerald-300 border border-excel-500/20">
-              81-Formula Curriculum
-            </span>
-          </div>
-          <p class="text-xs text-slate-500 dark:text-slate-400 hidden sm:block">
-            Basic, Mid &amp; Advanced interactive formula trainer
-          </p>
-        </div>
-      </div>
-
-      <!-- Tier Selector Tabs -->
-      <nav id="tierTabsNav" class="flex items-center bg-slate-100 dark:bg-slate-800/80 p-1 rounded-xl border border-slate-200/80 dark:border-slate-700/80 overflow-x-auto max-w-full">
-        <!-- Populated dynamically -->
-      </nav>
-
-      <!-- Progress & Dark Mode Toggle -->
-      <div class="flex items-center gap-2.5">
-        <div class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
-          <i data-lucide="award" class="w-4 h-4 text-excel-600 dark:text-emerald-400"></i>
-          <span id="progressCountText" class="text-xs font-semibold text-slate-700 dark:text-slate-200">0 / 81 Mastered</span>
-          <div class="w-14 h-1.5 bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden hidden sm:block">
-            <div id="progressBarFill" class="h-full bg-excel-600 dark:bg-emerald-500 transition-all duration-300" style="width: 0%"></div>
-          </div>
-        </div>
-
-        <button
-          id="themeToggleBtn"
-          type="button"
-          class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition-colors"
-          title="Toggle Light / Dark Theme"
-        >
-          <i data-lucide="moon" class="w-4 h-4 dark:hidden"></i>
-          <i data-lucide="sun" class="w-4 h-4 hidden dark:block text-amber-400"></i>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <section id="frontPageView" class="flex-1 max-w-[1440px] w-full mx-auto px-4 sm:px-6 pt-4 pb-10 flex flex-col gap-6">
-    <!-- Rounded Emerald Hero Banner -->
-    <div
-      class="rounded-3xl bg-gradient-to-br from-[#084223] via-[#107c41] to-[#15803d] dark:from-[#062414] dark:via-[#0b3b22] dark:to-[#072616] text-white shadow-xl shadow-emerald-950/15 overflow-hidden">
-      <div
-        class="px-6 sm:px-10 pt-8 pb-16 sm:pt-10 sm:pb-20 flex flex-col lg:flex-row items-center justify-between gap-8">
-        <div class="space-y-4 max-w-xl">
-          <div
-            class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-black/25 text-emerald-100 border border-white/15">
-            <i data-lucide="trophy" class="w-3.5 h-3.5 text-amber-300"></i>
-            <span>81-Formula Curriculum &bull; 270 Interactive Stages</span>
-          </div>
-          <h1 class="text-3xl sm:text-[42px] font-extrabold tracking-tight text-white leading-[1.12]">
-            Master Excel Formulas<br />
-            in a <span class="text-emerald-300">Real Spreadsheet Grid</span>
-          </h1>
-          <p class="text-sm sm:text-base text-emerald-50/90 leading-relaxed max-w-lg">
-            Solve real business problems, write your own formulas, and unlock step-by-step explanations.
-          </p>
-
-          <div class="flex flex-wrap items-center gap-3 pt-2">
-            <button id="startLabBtn" type="button"
-              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-bold bg-white hover:bg-emerald-50 text-[#0b5c30] shadow-md transition-all">
-              <i data-lucide="play" class="w-3.5 h-3.5 fill-current"></i>
-              <span id="startLabLabel">Start Lab &rarr;</span>
-            </button>
-            <button id="openHistoryFromHomeBtn" type="button"
-              class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-sm font-semibold bg-black/20 hover:bg-black/30 text-white border border-white/25 transition-colors">
-              <i data-lucide="history" class="w-4 h-4 text-emerald-200"></i>
-              <span>View History</span>
-            </button>
-            <span class="hidden sm:inline-block h-5 w-px bg-white/25 mx-1"></span>
-            <span id="frontPageMasterySummary"
-              class="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-100">
-              <i data-lucide="bar-chart-2" class="w-3.5 h-3.5 text-emerald-300"></i>
-              <span>0 / 90 Formulas &bull; 0 / 270 Stages</span>
-            </span>
-          </div>
-        </div>
-
-        <!-- Angled Excel Window Illustration -->
-        <div class="w-full lg:w-[440px] shrink-0">
-          <svg viewBox="0 0 430 245" class="w-full h-auto drop-shadow-2xl" fill="none"
-            xmlns="http://www.w3.org/2000/svg" aria-label="Interactive Excel Spreadsheet Preview">
-            <g transform="rotate(-1.5 215 122)">
-              <rect x="10" y="14" width="390" height="205" rx="14"
-                class="fill-white dark:fill-[#111815] stroke-emerald-200/80 dark:stroke-emerald-800" stroke-width="2" />
-              <!-- Window Header -->
-              <rect x="10" y="14" width="390" height="28" rx="14" class="fill-emerald-50 dark:fill-emerald-950/70" />
-              <circle cx="30" cy="28" r="4.5" fill="#f87171" />
-              <circle cx="44" cy="28" r="4.5" fill="#fbbf24" />
-              <circle cx="58" cy="28" r="4.5" fill="#34d399" />
-              <!-- Formula Bar -->
-              <rect x="22" y="48" width="286" height="24" rx="6"
-                class="fill-slate-50 dark:fill-slate-900 stroke-slate-200 dark:stroke-slate-700" />
-              <text x="34" y="64" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700"
-                class="fill-[#107c41] dark:fill-emerald-400">fx</text>
-              <text x="56" y="64" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600"
-                class="fill-slate-700 dark:fill-slate-200">=SUMIFS(D2:D100, C2:C100, "Sales")</text>
-              <!-- Grid Headers -->
-              <rect x="22" y="80" width="286" height="20" rx="3" class="fill-slate-100 dark:fill-slate-800" />
-              <text x="64" y="94" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" font-weight="700"
-                class="fill-slate-500">A</text>
-              <text x="130" y="94" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5"
-                font-weight="700" class="fill-slate-500">B</text>
-              <text x="196" y="94" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5"
-                font-weight="700" class="fill-slate-500">C</text>
-              <text x="268" y="94" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5"
-                font-weight="700" class="fill-[#107c41] dark:fill-emerald-400">D</text>
-              <!-- Table Rows -->
-              <path d="M22 122H308M22 144H308M22 166H308M22 188H308" class="stroke-slate-200 dark:stroke-slate-800"
-                stroke-width="1" />
-              <text x="64" y="116" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5"
-                font-weight="700" class="fill-slate-700 dark:fill-slate-200">Product</text>
-              <text x="130" y="116" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5"
-                font-weight="700" class="fill-slate-700 dark:fill-slate-200">Region</text>
-              <text x="196" y="116" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5"
-                font-weight="700" class="fill-slate-700 dark:fill-slate-200">Sales</text>
-              <text x="268" y="116" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5"
-                font-weight="700" class="fill-slate-700 dark:fill-slate-200">Total</text>
-              <text x="64" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5"
-                class="fill-slate-600 dark:fill-slate-300">Laptop</text>
-              <text x="130" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5"
-                class="fill-slate-600 dark:fill-slate-300">East</text>
-              <text x="196" y="138" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5"
-                class="fill-slate-600 dark:fill-slate-300">1200</text>
-              <text x="64" y="160" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5"
-                class="fill-slate-600 dark:fill-slate-300">Laptop</text>
-              <text x="130" y="160" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5"
-                class="fill-slate-600 dark:fill-slate-300">West</text>
-              <text x="196" y="160" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5"
-                class="fill-slate-600 dark:fill-slate-300">850</text>
-              <text x="64" y="182" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5"
-                class="fill-slate-600 dark:fill-slate-300">Mobile</text>
-              <text x="130" y="182" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5"
-                class="fill-slate-600 dark:fill-slate-300">East</text>
-              <text x="196" y="182" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5"
-                class="fill-slate-600 dark:fill-slate-300">950</text>
-              <!-- Active Highlighted Cell -->
-              <rect x="234" y="169" width="68" height="20" rx="3"
-                class="fill-emerald-50 dark:fill-emerald-950 stroke-[#107c41] dark:stroke-emerald-400"
-                stroke-width="2" />
-              <text x="268" y="183" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5"
-                font-weight="800" class="fill-[#0b5c30] dark:fill-emerald-300">3,000</text>
-              <!-- Mini Rising Chart -->
-              <rect x="322" y="118" width="12" height="22" rx="2" fill="#86efac" />
-              <rect x="338" y="106" width="12" height="34" rx="2" fill="#34d399" />
-              <rect x="354" y="92" width="12" height="48" rx="2" fill="#107c41" />
-              <rect x="370" y="76" width="12" height="64" rx="2" fill="#0b5c30" />
-              <path d="M320 112L346 92L360 86L382 62" stroke="#107c41" stroke-width="2.5" stroke-linecap="round" />
-              <path d="M374 62H382V70" stroke="#107c41" stroke-width="2.5" stroke-linecap="round"
-                stroke-linejoin="round" />
-            </g>
-            <!-- Excel Mastery Lab Badge -->
-            <rect x="302" y="168" width="118" height="46" rx="12" fill="#064e3b" stroke="#34d399" stroke-width="1.5" />
-            <text x="361" y="188" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="800"
-              fill="#ffffff">Excel</text>
-            <text x="361" y="203" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5"
-              font-weight="700" fill="#a7f3d0">Mastery Lab</text>
-          </svg>
-        </div>
-      </div>
-    </div>
-
-    <!-- 3 Overlapping Feature Highlight Cards -->
-    <div class="px-3 sm:px-6 -mt-14 relative z-10 grid grid-cols-1 md:grid-cols-3 gap-4">
-      <button type="button" id="featureCardLabBtn"
-        class="text-left bg-white dark:bg-[#131A17] rounded-2xl border border-slate-200 dark:border-emerald-900/40 p-4 shadow-lg shadow-slate-900/5 hover:border-[#107c41] transition-all flex items-center justify-between gap-3 group">
-        <div class="flex items-center gap-3.5 min-w-0">
-          <div class="w-11 h-11 rounded-xl bg-[#107c41] text-white flex items-center justify-center shrink-0 shadow-xs">
-            <i data-lucide="grid-3x3" class="w-5 h-5"></i>
-          </div>
-          <div class="min-w-0">
-            <h3 class="text-sm font-extrabold text-slate-900 dark:text-white">Live Excel Grid</h3>
-            <p class="text-[11px] text-slate-500 dark:text-slate-300 mt-0.5 leading-snug">Write real formulas with
-              autocomplete, range selection, and instant evaluation.</p>
-          </div>
-        </div>
-        <i data-lucide="chevron-right"
-          class="w-4 h-4 text-[#107c41] dark:text-emerald-400 shrink-0 group-hover:translate-x-0.5 transition-transform"></i>
-      </button>
-
-      <button type="button" id="featureCardPracticeBtn"
-        class="text-left bg-white dark:bg-[#131A17] rounded-2xl border border-slate-200 dark:border-emerald-900/40 p-4 shadow-lg shadow-slate-900/5 hover:border-[#107c41] transition-all flex items-center justify-between gap-3 group">
-        <div class="flex items-center gap-3.5 min-w-0">
-          <div class="w-11 h-11 rounded-xl bg-[#107c41] text-white flex items-center justify-center shrink-0 shadow-xs">
-            <i data-lucide="target" class="w-5 h-5"></i>
-          </div>
-          <div class="min-w-0">
-            <h3 class="text-sm font-extrabold text-slate-900 dark:text-white">Problem-First Practice</h3>
-            <p class="text-[11px] text-slate-500 dark:text-slate-300 mt-0.5 leading-snug">Solve realistic business
-              scenarios before unlocking step-by-step explanations.</p>
-          </div>
-        </div>
-        <i data-lucide="chevron-right"
-          class="w-4 h-4 text-[#107c41] dark:text-emerald-400 shrink-0 group-hover:translate-x-0.5 transition-transform"></i>
-      </button>
-
-      <button type="button" id="featureCardHistoryBtn"
-        class="text-left bg-white dark:bg-[#131A17] rounded-2xl border border-slate-200 dark:border-emerald-900/40 p-4 shadow-lg shadow-slate-900/5 hover:border-[#107c41] transition-all flex items-center justify-between gap-3 group">
-        <div class="flex items-center gap-3.5 min-w-0">
-          <div class="w-11 h-11 rounded-xl bg-[#107c41] text-white flex items-center justify-center shrink-0 shadow-xs">
-            <i data-lucide="trophy" class="w-5 h-5"></i>
-          </div>
-          <div class="min-w-0">
-            <h3 class="text-sm font-extrabold text-slate-900 dark:text-white">Track Your Mastery</h3>
-            <p class="text-[11px] text-slate-500 dark:text-slate-300 mt-0.5 leading-snug">Monitor progress across 270
-              interactive stages and review solved formulas anytime.</p>
-          </div>
-        </div>
-        <i data-lucide="chevron-right"
-          class="w-4 h-4 text-[#107c41] dark:text-emerald-400 shrink-0 group-hover:translate-x-0.5 transition-transform"></i>
-      </button>
-    </div>
-
-    <!-- Explore the Curriculum Section -->
-    <div class="pt-2 space-y-4">
-      <div class="flex flex-wrap items-center justify-between gap-4">
-        <div class="flex items-start gap-2.5">
-          <i data-lucide="book-open" class="w-5 h-5 text-[#107c41] dark:text-emerald-400 mt-0.5 shrink-0"></i>
-          <div>
-            <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white tracking-tight">Explore the
-              Curriculum</h2>
-            <p class="text-xs text-slate-500 dark:text-slate-400">Choose your learning level and start practicing with
-              real-world scenarios.</p>
-          </div>
-        </div>
-        <div id="homeTierFilterTabs"
-          class="flex items-center bg-white dark:bg-[#131A17] p-1 rounded-full border border-slate-200 dark:border-emerald-900/50 overflow-x-auto max-w-full">
-          <!-- Populated dynamically -->
-        </div>
-      </div>
-
-      <div id="frontPageTierCards" class="grid grid-cols-1 lg:grid-cols-3 gap-4">
-        <!-- Populated dynamically -->
-      </div>
-    </div>
-
-    <!-- Home Motivational Strip -->
-    <div
-      class="rounded-2xl bg-gradient-to-r from-emerald-50 via-teal-50/60 to-emerald-100/70 dark:from-[#0b2919] dark:via-[#0f3320] dark:to-[#081f13] border border-emerald-200/70 dark:border-emerald-900/50 px-5 py-3 flex flex-wrap items-center justify-between gap-3">
-      <div class="flex items-center gap-2 text-xs font-medium text-slate-700 dark:text-emerald-100">
-        <i data-lucide="trending-up" class="w-4 h-4 text-[#107c41] dark:text-emerald-400"></i>
-        <span><strong class="font-extrabold">Keep Learning!</strong> You're on your way to Excel Mastery!</span>
-      </div>
-      <div class="flex items-center gap-1.5 text-xs font-semibold text-slate-600 dark:text-emerald-200">
-        <i data-lucide="trophy" class="w-3.5 h-3.5 text-amber-500"></i>
-        <span>Learn &bull; Practice &bull; Excel</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== COMPLETION HISTORY VIEW ==================== -->
-  <section id="historyView" class="hidden flex-1 max-w-[1400px] w-full mx-auto p-4 sm:p-8 flex flex-col gap-6">
-    <div class="flex flex-wrap items-center justify-between gap-3">
-      <div>
-        <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-          Completion History &amp; Mastery Tracker
-        </h2>
-        <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
-          Your solved formulas and stages are saved automatically in this browser.
-        </p>
-      </div>
-      <div class="flex items-center gap-2">
-        <button id="clearHistoryBtn" type="button"
-          class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-900 hover:bg-rose-50 dark:hover:bg-rose-950/40 text-rose-600 dark:text-rose-400 border border-slate-200 dark:border-slate-700 transition-colors">
-          <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
-          <span>Clear History</span>
-        </button>
-      </div>
-    </div>
-
-    <div id="historySummaryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-      <!-- Populated dynamically -->
-    </div>
-
-    <div
-      class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm space-y-4">
-      <div class="flex flex-wrap items-center justify-between gap-3">
-        <h3 class="text-sm font-bold text-slate-800 dark:text-slate-100">Completed Stages &amp; Weak Spots</h3>
-        <div class="flex flex-wrap items-center gap-2">
-          <select id="historyTierFilter"
-            class="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 focus:outline-none">
-            <option value="All">All Tiers</option>
-            <option value="Basic">Basic</option>
-            <option value="Mid">Mid / Intermediate</option>
-            <option value="Advanced">Advanced</option>
-            <option value="Weak">Weak Spots (Retry)</option>
-          </select>
-          <input id="historySearchInput" type="text" placeholder="Search formula..."
-            class="px-3 py-1.5 rounded-lg text-xs bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100 border border-slate-200 dark:border-slate-700 focus:outline-none focus:border-excel-600 w-40 sm:w-48" />
-        </div>
-      </div>
-      <div id="historyListContainer" class="space-y-2">
-        <!-- Populated dynamically -->
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== MAIN WORKSPACE ==================== -->
-  <main id="labWorkspaceView"
-    class="hidden flex-1 max-w-[1600px] w-full mx-auto p-4 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-5">
-
-  <!-- ==================== MAIN WORKSPACE ==================== -->
-  <main class="flex-1 max-w-[1600px] w-full mx-auto p-4 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-5">
-
-    <!-- LEFT SIDEBAR: FORMULA BROWSER & TUTORING CARD (4 Cols) -->
-    <aside class="lg:col-span-4 flex flex-col gap-4">
-
-      <!-- Compact Formula Navigation Card (Prev / Counter / Next + Quick Jump) -->
-      <div
-        class="bg-white dark:bg-[#131A17] rounded-2xl border border-slate-200 dark:border-emerald-900/40 p-3.5 shadow-sm space-y-2.5">
-        <div class="flex items-center justify-between gap-2 sm:gap-3">
-          <button id="prevFormulaBtn" type="button"
-            class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-bold text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 disabled:opacity-30 disabled:pointer-events-none transition-colors border border-slate-200 dark:border-slate-700 shrink-0">
-            <i data-lucide="chevron-left" class="w-3.5 h-3.5"></i>
-            <span>Prev</span>
-          </button>
-
-          <div class="flex items-center justify-center gap-2 min-w-0">
-            <span id="formulaIndexCounter"
-              class="text-xs font-bold text-slate-800 dark:text-slate-100 tracking-tight whitespace-nowrap">
-              Formula 1 of 36
-            </span>
-            <span id="tierPillBadge"
-              class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-emerald-100 text-[#0b5c30] dark:bg-emerald-950 dark:text-emerald-300 shrink-0">
-              BASIC
-            </span>
-          </div>
-
-          <button id="nextFormulaBtn" type="button"
-            class="inline-flex items-center gap-1 px-3.5 py-1.5 rounded-full text-xs font-bold text-white bg-[#107c41] hover:bg-[#0b5c30] disabled:opacity-30 disabled:pointer-events-none transition-colors shadow-xs shrink-0">
-            <span>Next Formula</span>
-            <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
-          </button>
-        </div>
-
-        <div class="flex items-center gap-2 pt-2 border-t border-slate-100 dark:border-emerald-950/60">
-          <span class="text-[11px] font-semibold text-slate-500 dark:text-slate-400 shrink-0">Select Formula:</span>
-          <select id="formulaQuickSelect"
-            class="px-2.5 py-1.5 rounded-lg text-xs font-mono font-semibold bg-slate-50 dark:bg-[#0B0F0D] text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-emerald-900/50 focus:outline-none max-w-[125px]"
-            title="Jump to Formula">
-            <!-- Populated dynamically -->
-          </select>
-          <input id="formulaSearchInput" type="text" placeholder="Filter..."
-            class="flex-1 min-w-0 px-2.5 py-1.5 rounded-lg text-xs bg-slate-50 dark:bg-[#0B0F0D] text-slate-800 dark:text-slate-100 border border-slate-200 dark:border-emerald-900/50 focus:outline-none focus:border-[#107c41]" />
-        </div>
-      </div>
-
-      <!-- Concept, Syntax & Problem Card -->
-      <div
-        class="bg-white dark:bg-[#131A17] rounded-2xl border border-slate-200 dark:border-emerald-900/40 p-5 shadow-sm flex-1 flex flex-col justify-between gap-4">
-        <div class="space-y-4">
-          <div class="flex items-start justify-between gap-3">
-            <div class="flex items-start gap-3 min-w-0">
-              <div
-                class="w-10 h-10 rounded-xl bg-emerald-50 dark:bg-emerald-950/70 border border-emerald-200/80 dark:border-emerald-800/60 text-[#107c41] dark:text-emerald-400 flex items-center justify-center font-serif font-extrabold text-xl shrink-0">
-                &Sigma;
-              </div>
-              <div class="min-w-0">
-                <h2 id="exerciseHeading" class="text-xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-                  SUM
-                </h2>
-                <p id="exerciseExplanation"
-                  class="mt-0.5 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                  Adds all numeric values in a selected range of cells.
-                </p>
-              </div>
-            </div>
-            <span id="stageProgressBadge"
-              class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-emerald-50 text-[#0b5c30] dark:bg-emerald-950 dark:text-emerald-300 border border-emerald-500/25 shrink-0">
-              Stage 1 of 3
-            </span>
-      <!-- Compact Formula Navigation Card (Prev / Counter / Next) -->
-      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-3.5 shadow-sm flex items-center justify-between gap-3">
-        <button
-          id="prevFormulaBtn"
-          type="button"
-          class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 disabled:opacity-30 disabled:pointer-events-none transition-colors border border-slate-200 dark:border-slate-700"
-        >
-          <i data-lucide="chevron-left" class="w-4 h-4"></i>
-          <span>Prev Formula</span>
-        </button>
-
-        <div class="flex flex-col items-center justify-center">
-          <span id="formulaIndexCounter" class="text-xs font-bold text-slate-800 dark:text-slate-100 tracking-tight">
-            Formula 1 of 36
-          </span>
-          <div class="flex items-center gap-1 mt-0.5">
-            <span id="tierPillBadge" class="px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">
-              BASIC
-            </span>
-            <span id="categoryPillBadge" class="hidden sm:inline-block px-2 py-0.5 rounded-full text-[10px] font-semibold bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-400">
-              Math &amp; Others
-            </span>
-            <span id="solvedStatusBadge" class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400">
-              In Progress
-            </span>
-          </div>
-        </div>
-
-        <button
-          id="nextFormulaBtn"
-          type="button"
-          class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold text-white bg-excel-600 hover:bg-excel-700 dark:bg-excel-600 dark:hover:bg-excel-500 disabled:opacity-30 disabled:pointer-events-none transition-colors shadow-xs"
-        >
-          <span>Next Formula</span>
-          <i data-lucide="chevron-right" class="w-4 h-4"></i>
-        </button>
-      </div>
-
-      <!-- Concept, Syntax & Interactive Exercise Card -->
-      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm flex-1 flex flex-col justify-between gap-4">
-        <div class="space-y-4">
-          <div>
-            <div class="flex items-center justify-between gap-2">
-              <h2 id="exerciseHeading" class="text-xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-                SUM
-              </h2>
-              <span id="stageProgressBadge" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-excel-50 text-excel-700 dark:bg-emerald-950 dark:text-emerald-300 border border-excel-500/20">
-                Stage 1 of 3
-              </span>
-            </div>
-            <p id="exerciseExplanation" class="mt-1 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-              Adds all numeric values in a selected range of cells.
-            </p>
-
-          </div>
-
-          <!-- 3-Stage Difficulty Switcher (Stage 1: Normal → Stage 2: Medium → Stage 3: Hard) -->
-          <div class="space-y-1.5">
-
+    <!-- ==================== TOP NAVIGATION BAR ==================== -->
+    <header
+      class="sticky top-0 z-30 bg-white/95 dark:bg-[#0B0F0D]/95 backdrop-blur-md border-b border-slate-200 dark:border-emerald-950/80">
+      <div class="max-w-[1600px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+        <!-- Left: Compact Brand + Primary View Tabs -->
+        <div class="flex items-center gap-4 min-w-0">
+          <div class="flex items-center gap-2.5 shrink-0">
             <div
-              class="flex items-center justify-between text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-              <span class="flex items-center gap-1 font-semibold">
-                <i data-lucide="layers" class="w-3.5 h-3.5 text-[#107c41] dark:text-emerald-400"></i>
-
-            <div class="flex items-center justify-between text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-              <span class="flex items-center gap-1 font-semibold">
-                <i data-lucide="layers" class="w-3.5 h-3.5 text-excel-600 dark:text-emerald-400"></i>
-
-                Difficulty Stage
-              </span>
-              <span id="stageStatusText" class="text-slate-400 font-medium">Stage 1: Normal</span>
+              class="w-11 h-11 rounded-xl bg-[#107c41] border border-[#0b5c30] flex items-center justify-center overflow-hidden p-0.5 shadow-sm shrink-0">
+              <img src="assets/images/logo-icon.png" alt="Master Mindz Logo" class="w-full h-full object-contain" />
             </div>
-
-            <div id="stageSwitcherNav"
-              class="grid grid-cols-3 gap-1.5 p-1 bg-slate-100 dark:bg-[#0B0F0D] rounded-full border border-slate-200 dark:border-emerald-900/50">
-              <button type="button" data-stage="1" id="stageBtn1"
-                class="py-1.5 px-2 rounded-full text-xs font-bold transition-all text-center bg-[#107c41] text-white shadow-xs">
-                1: Normal
-              </button>
-              <button type="button" data-stage="2" id="stageBtn2"
-                class="py-1.5 px-2 rounded-full text-xs font-bold transition-all text-center text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white">
-                2: Medium
-              </button>
-              <button type="button" data-stage="3" id="stageBtn3"
-                class="py-1.5 px-2 rounded-full text-xs font-bold transition-all text-center text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white">
-            <div id="stageSwitcherNav" class="grid grid-cols-3 gap-1.5 p-1 bg-slate-100 dark:bg-slate-800/80 rounded-xl border border-slate-200 dark:border-slate-700/80">
-              <button
-                type="button"
-                data-stage="1"
-                id="stageBtn1"
-                class="py-1.5 px-2 rounded-lg text-xs font-bold transition-all text-center bg-excel-600 text-white shadow-xs"
-              >
-                1: Normal
-              </button>
-              <button
-                type="button"
-                data-stage="2"
-                id="stageBtn2"
-                class="py-1.5 px-2 rounded-lg text-xs font-bold transition-all text-center text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white"
-              >
-                2: Medium
-              </button>
-              <button
-                type="button"
-                data-stage="3"
-                id="stageBtn3"
-                class="py-1.5 px-2 rounded-lg text-xs font-bold transition-all text-center text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white"
-              >
-                3: Hard
-              </button>
+            <div class="hidden sm:block leading-tight">
+              <div class="text-sm font-extrabold tracking-tight text-slate-900 dark:text-white">Master Mindz</div>
+              <div class="text-[10px] font-medium text-slate-500 dark:text-slate-400">Excel Formula Mastery Lab</div>
             </div>
           </div>
 
-          <!-- Problem Statement Section (Shown First Before Solving) -->
-          <div id="problemStatementSection"
-            class="rounded-xl bg-excel-50/70 dark:bg-emerald-950/25 border border-excel-500/30 p-3.5 space-y-2.5">
-            <div class="flex items-center justify-between gap-2">
-              <span
-                class="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-excel-700 dark:text-emerald-300">
-                <i data-lucide="clipboard-list" class="w-4 h-4 text-excel-600 dark:text-emerald-400"></i>
-                Problem Statement
-              </span>
-              <span id="problemTargetBadge"
-                class="px-2 py-0.5 rounded-md bg-excel-600 text-white font-mono text-[11px] font-bold shrink-0">
-                Target: F7
-              </span>
-            </div>
-            <p id="problemStatementText"
-              class="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">
-              <!-- Populated dynamically with clear problem statement -->
-            </p>
-            <div id="problemExpectedRow"
-              class="pt-2 border-t border-excel-500/20 flex flex-wrap items-center justify-between gap-2 text-[11px]">
-              <span class="font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Expected
-                Outcome</span>
-              <span id="problemExpectedOutcome"
-                class="font-mono font-semibold text-excel-700 dark:text-emerald-300 bg-white/90 dark:bg-slate-900/90 px-2 py-0.5 rounded-md border border-excel-500/25 break-all">
-                <!-- Populated dynamically with expected outcome -->
-              </span>
+          <nav aria-label="Primary" class="flex items-center gap-1.5 shrink-0">
+            <button id="navHomeBtn" type="button"
+              class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold transition-all whitespace-nowrap bg-[#0b5c30] text-white shadow-xs">
+              <i data-lucide="home" class="w-3.5 h-3.5"></i>
+              <span>Home</span>
+            </button>
+            <button id="navLabBtn" type="button"
+              class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all whitespace-nowrap text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">
+              <i data-lucide="flask-conical" class="w-3.5 h-3.5"></i>
+              <span>Formula Lab</span>
+            </button>
+            <button id="navHistoryBtn" type="button"
+              class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all whitespace-nowrap text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">
+              <i data-lucide="history" class="w-3.5 h-3.5"></i>
+              <span>History</span>
+            </button>
+          </nav>
+        </div>
+
+        <!-- Center: Quick Search (Home/History) or Tier Tabs (Formula Lab) -->
+        <div class="hidden md:flex items-center flex-1 justify-center max-w-md">
+          <div id="headerSearchWrap" class="relative w-full">
+            <i data-lucide="search"
+              class="w-3.5 h-3.5 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+            <input id="homeFormulaSearchInput" type="text" placeholder="Search for formulas... (e.g. XLOOKUP, SUMIFS)"
+              class="w-full pl-9 pr-16 py-2 rounded-full text-xs bg-slate-100 dark:bg-[#131A17] text-slate-800 dark:text-slate-100 placeholder-slate-400 border border-slate-200 dark:border-emerald-900/50 focus:outline-none focus:border-[#107c41]" />
+            <button id="homeFormulaJumpBtn" type="button"
+              class="absolute right-1.5 top-1/2 -translate-y-1/2 px-2.5 py-1 rounded-full text-[10px] font-bold bg-[#107c41] hover:bg-[#0b5c30] text-white transition-colors">
+              Go
+            </button>
+          </div>
+
+          <nav id="tierTabsNav"
+            class="hidden items-center bg-slate-100 dark:bg-slate-800/80 p-1 rounded-xl border border-slate-200/80 dark:border-slate-700/80 overflow-x-auto max-w-full">
+            <!-- Populated dynamically -->
+          </nav>
+        </div>
+
+        <!-- Right: Progress (Lab Only) & Theme Toggle -->
+        <div class="flex items-center gap-2.5 shrink-0">
+          <div id="headerProgressBadge"
+            class="hidden items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+            <i data-lucide="award" class="w-4 h-4 text-excel-600 dark:text-emerald-400"></i>
+            <span id="progressCountText" class="text-xs font-semibold text-slate-700 dark:text-slate-200">0 / 90
+              Mastered</span>
+            <div class="w-14 h-1.5 bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden hidden sm:block">
+              <div id="progressBarFill" class="h-full bg-excel-600 dark:bg-emerald-500 transition-all duration-300"
+                style="width: 0%"></div>
             </div>
           </div>
 
-          <!-- Step-by-Step Explanation Section (Unlocked Only After Solving Stage) -->
-          <div id="stepExplanationSection"
-            class="hidden rounded-xl bg-slate-50 dark:bg-slate-800/40 border border-emerald-300/80 dark:border-emerald-800/70 p-3.5 space-y-2">
-            <div class="flex items-center justify-between gap-2">
-              <span
-                class="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-300">
-                <i data-lucide="list-ordered" class="w-4 h-4 text-excel-600 dark:text-emerald-400"></i>
-                Step-by-Step Explanation
-              </span>
-              <span id="stepFormulaBadge"
-                class="font-mono text-[11px] font-bold text-excel-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 px-2 py-0.5 rounded-md border border-emerald-300 dark:border-emerald-700">
-              </span>
-            </div>
-            <div id="exerciseStepExplanation" class="space-y-1.5 text-xs text-slate-600 dark:text-slate-300">
-              <!-- Populated dynamically after solving stage -->
-          <!-- Step-by-Step Explanation Section -->
-          <div class="rounded-xl bg-slate-50 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-800 p-3.5 space-y-2">
-            <div class="flex items-center justify-between">
-              <span class="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-slate-700 dark:text-slate-200">
-                <i data-lucide="list-ordered" class="w-4 h-4 text-excel-600 dark:text-emerald-400"></i>
-                Step-by-Step Explanation
-              </span>
-              <span id="stepFormulaBadge" class="font-mono text-[11px] font-bold text-excel-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 px-2 py-0.5 rounded-md border border-emerald-300 dark:border-emerald-700">
-                =SUM(F2:F6)
-              </span>
-            </div>
-            <div id="exerciseStepExplanation" class="space-y-1.5 text-xs text-slate-600 dark:text-slate-300">
-              <!-- Populated dynamically with step-by-step breakdown -->
-            </div>
-          </div>
+          <button id="themeToggleBtn" type="button"
+            class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200 dark:bg-[#131A17] dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-emerald-900/50 transition-colors"
+            title="Toggle Light / Dark Theme">
+            <i data-lucide="sun" class="w-3.5 h-3.5 text-amber-500"></i>
+            <span class="w-6 h-3.5 rounded-full bg-[#107c41] relative inline-flex items-center p-0.5">
+              <span class="w-2.5 h-2.5 rounded-full bg-white transition-transform dark:translate-x-2.5"></span>
+            </span>
+            =======
 
-          <!-- Syntax & Generic A1 Example Box -->
-          <div class="rounded-xl bg-slate-900 dark:bg-slate-950 p-3.5 border border-slate-800 space-y-2.5">
-            <div>
-              <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-0.5">SYNTAX</div>
-              <code id="exerciseSyntaxCode" class="block font-mono text-xs text-emerald-300 break-words">
+            <body
+              class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased min-h-screen flex flex-col transition-colors duration-200">
+
+              <!-- ==================== TOP NAVIGATION BAR ==================== -->
+              <header
+                class="sticky top-0 z-30 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+                <div class="max-w-[1600px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+                  <!-- Brand Identity -->
+                  <div class="flex items-center gap-3">
+                    <div
+                      class="relative w-10 h-10 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow-md shadow-excel-600/10 flex items-center justify-center overflow-hidden p-1 shrink-0">
+                      <img src="assets/images/logo-icon.png" alt="Excel Formula Mastery Lab Logo"
+                        class="w-full h-full object-contain" />
+                    </div>
+                    <div>
+                      <div class="flex items-center gap-2">
+                        <h1 class="text-base sm:text-lg font-bold tracking-tight text-slate-900 dark:text-white">
+                          Excel Formula Mastery Lab
+                        </h1>
+                        <span
+                          class="hidden md:inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-semibold bg-excel-50 text-excel-700 dark:bg-excel-900/50 dark:text-emerald-300 border border-excel-500/20">
+                          81-Formula Curriculum
+                        </span>
+                      </div>
+                      <p class="text-xs text-slate-500 dark:text-slate-400 hidden sm:block">
+                        Basic, Mid &amp; Advanced interactive formula trainer
+                      </p>
+                    </div>
+                  </div>
+
+                  <!-- Tier Selector Tabs -->
+                  <nav id="tierTabsNav"
+                    class="flex items-center bg-slate-100 dark:bg-slate-800/80 p-1 rounded-xl border border-slate-200/80 dark:border-slate-700/80 overflow-x-auto max-w-full">
+                    <!-- Populated dynamically -->
+                  </nav>
+
+                  <!-- Progress & Dark Mode Toggle -->
+                  <div class="flex items-center gap-2.5">
+                    <div
+                      class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+                      <i data-lucide="award" class="w-4 h-4 text-excel-600 dark:text-emerald-400"></i>
+                      <span id="progressCountText" class="text-xs font-semibold text-slate-700 dark:text-slate-200">0 /
+                        81 Mastered</span>
+                      <div
+                        class="w-14 h-1.5 bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden hidden sm:block">
+                        <div id="progressBarFill"
+                          class="h-full bg-excel-600 dark:bg-emerald-500 transition-all duration-300" style="width: 0%">
+                        </div>
+                      </div>
+                    </div>
+
+                    <button id="themeToggleBtn" type="button"
+                      class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition-colors"
+                      title="Toggle Light / Dark Theme">
+                      <i data-lucide="moon" class="w-4 h-4 dark:hidden"></i>
+                      <i data-lucide="sun" class="w-4 h-4 hidden dark:block text-amber-400"></i>
+                      >>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
+                    </button>
+                  </div>
+                </div>
+              </header>
+
+              <<<<<<< HEAD <!--====================FRONT PAGE (HOME VIEW)====================-->
+                <section id="frontPageView"
+                  class="flex-1 max-w-[1440px] w-full mx-auto px-4 sm:px-6 pt-4 pb-10 flex flex-col gap-6">
+                  <!-- Rounded Emerald Hero Banner -->
+                  <div
+                    class="rounded-3xl bg-gradient-to-br from-[#084223] via-[#107c41] to-[#15803d] dark:from-[#062414] dark:via-[#0b3b22] dark:to-[#072616] text-white shadow-xl shadow-emerald-950/15 overflow-hidden">
+                    <div
+                      class="px-6 sm:px-10 pt-8 pb-16 sm:pt-10 sm:pb-20 flex flex-col lg:flex-row items-center justify-between gap-8">
+                      <div class="space-y-4 max-w-xl">
+                        <div
+                          class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-black/25 text-emerald-100 border border-white/15">
+                          <i data-lucide="trophy" class="w-3.5 h-3.5 text-amber-300"></i>
+                          <span>81-Formula Curriculum &bull; 270 Interactive Stages</span>
+                        </div>
+                        <h1 class="text-3xl sm:text-[42px] font-extrabold tracking-tight text-white leading-[1.12]">
+                          Master Excel Formulas<br />
+                          in a <span class="text-emerald-300">Real Spreadsheet Grid</span>
+                        </h1>
+                        <p class="text-sm sm:text-base text-emerald-50/90 leading-relaxed max-w-lg">
+                          Solve real business problems, write your own formulas, and unlock step-by-step explanations.
+                        </p>
+
+                        <div class="flex flex-wrap items-center gap-3 pt-2">
+                          <button id="startLabBtn" type="button"
+                            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-bold bg-white hover:bg-emerald-50 text-[#0b5c30] shadow-md transition-all">
+                            <i data-lucide="play" class="w-3.5 h-3.5 fill-current"></i>
+                            <span id="startLabLabel">Start Lab &rarr;</span>
+                          </button>
+                          <button id="openHistoryFromHomeBtn" type="button"
+                            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-sm font-semibold bg-black/20 hover:bg-black/30 text-white border border-white/25 transition-colors">
+                            <i data-lucide="history" class="w-4 h-4 text-emerald-200"></i>
+                            <span>View History</span>
+                          </button>
+                          <span class="hidden sm:inline-block h-5 w-px bg-white/25 mx-1"></span>
+                          <span id="frontPageMasterySummary"
+                            class="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-100">
+                            <i data-lucide="bar-chart-2" class="w-3.5 h-3.5 text-emerald-300"></i>
+                            <span>0 / 90 Formulas &bull; 0 / 270 Stages</span>
+                          </span>
+                        </div>
+                      </div>
+
+                      <!-- Angled Excel Window Illustration -->
+                      <div class="w-full lg:w-[440px] shrink-0">
+                        <svg viewBox="0 0 430 245" class="w-full h-auto drop-shadow-2xl" fill="none"
+                          xmlns="http://www.w3.org/2000/svg" aria-label="Interactive Excel Spreadsheet Preview">
+                          <g transform="rotate(-1.5 215 122)">
+                            <rect x="10" y="14" width="390" height="205" rx="14"
+                              class="fill-white dark:fill-[#111815] stroke-emerald-200/80 dark:stroke-emerald-800"
+                              stroke-width="2" />
+                            <!-- Window Header -->
+                            <rect x="10" y="14" width="390" height="28" rx="14"
+                              class="fill-emerald-50 dark:fill-emerald-950/70" />
+                            <circle cx="30" cy="28" r="4.5" fill="#f87171" />
+                            <circle cx="44" cy="28" r="4.5" fill="#fbbf24" />
+                            <circle cx="58" cy="28" r="4.5" fill="#34d399" />
+                            <!-- Formula Bar -->
+                            <rect x="22" y="48" width="286" height="24" rx="6"
+                              class="fill-slate-50 dark:fill-slate-900 stroke-slate-200 dark:stroke-slate-700" />
+                            <text x="34" y="64" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700"
+                              class="fill-[#107c41] dark:fill-emerald-400">fx</text>
+                            <text x="56" y="64" font-family="JetBrains Mono, monospace" font-size="10.5"
+                              font-weight="600" class="fill-slate-700 dark:fill-slate-200">=SUMIFS(D2:D100, C2:C100,
+                              "Sales")</text>
+                            <!-- Grid Headers -->
+                            <rect x="22" y="80" width="286" height="20" rx="3"
+                              class="fill-slate-100 dark:fill-slate-800" />
+                            <text x="64" y="94" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5"
+                              font-weight="700" class="fill-slate-500">A</text>
+                            <text x="130" y="94" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5"
+                              font-weight="700" class="fill-slate-500">B</text>
+                            <text x="196" y="94" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5"
+                              font-weight="700" class="fill-slate-500">C</text>
+                            <text x="268" y="94" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5"
+                              font-weight="700" class="fill-[#107c41] dark:fill-emerald-400">D</text>
+                            <!-- Table Rows -->
+                            <path d="M22 122H308M22 144H308M22 166H308M22 188H308"
+                              class="stroke-slate-200 dark:stroke-slate-800" stroke-width="1" />
+                            <text x="64" y="116" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5"
+                              font-weight="700" class="fill-slate-700 dark:fill-slate-200">Product</text>
+                            <text x="130" y="116" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5"
+                              font-weight="700" class="fill-slate-700 dark:fill-slate-200">Region</text>
+                            <text x="196" y="116" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5"
+                              font-weight="700" class="fill-slate-700 dark:fill-slate-200">Sales</text>
+                            <text x="268" y="116" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5"
+                              font-weight="700" class="fill-slate-700 dark:fill-slate-200">Total</text>
+                            <text x="64" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5"
+                              class="fill-slate-600 dark:fill-slate-300">Laptop</text>
+                            <text x="130" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5"
+                              class="fill-slate-600 dark:fill-slate-300">East</text>
+                            <text x="196" y="138" text-anchor="middle" font-family="JetBrains Mono, monospace"
+                              font-size="9.5" class="fill-slate-600 dark:fill-slate-300">1200</text>
+                            <text x="64" y="160" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5"
+                              class="fill-slate-600 dark:fill-slate-300">Laptop</text>
+                            <text x="130" y="160" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5"
+                              class="fill-slate-600 dark:fill-slate-300">West</text>
+                            <text x="196" y="160" text-anchor="middle" font-family="JetBrains Mono, monospace"
+                              font-size="9.5" class="fill-slate-600 dark:fill-slate-300">850</text>
+                            <text x="64" y="182" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5"
+                              class="fill-slate-600 dark:fill-slate-300">Mobile</text>
+                            <text x="130" y="182" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5"
+                              class="fill-slate-600 dark:fill-slate-300">East</text>
+                            <text x="196" y="182" text-anchor="middle" font-family="JetBrains Mono, monospace"
+                              font-size="9.5" class="fill-slate-600 dark:fill-slate-300">950</text>
+                            <!-- Active Highlighted Cell -->
+                            <rect x="234" y="169" width="68" height="20" rx="3"
+                              class="fill-emerald-50 dark:fill-emerald-950 stroke-[#107c41] dark:stroke-emerald-400"
+                              stroke-width="2" />
+                            <text x="268" y="183" text-anchor="middle" font-family="JetBrains Mono, monospace"
+                              font-size="10.5" font-weight="800"
+                              class="fill-[#0b5c30] dark:fill-emerald-300">3,000</text>
+                            <!-- Mini Rising Chart -->
+                            <rect x="322" y="118" width="12" height="22" rx="2" fill="#86efac" />
+                            <rect x="338" y="106" width="12" height="34" rx="2" fill="#34d399" />
+                            <rect x="354" y="92" width="12" height="48" rx="2" fill="#107c41" />
+                            <rect x="370" y="76" width="12" height="64" rx="2" fill="#0b5c30" />
+                            <path d="M320 112L346 92L360 86L382 62" stroke="#107c41" stroke-width="2.5"
+                              stroke-linecap="round" />
+                            <path d="M374 62H382V70" stroke="#107c41" stroke-width="2.5" stroke-linecap="round"
+                              stroke-linejoin="round" />
+                          </g>
+                          <!-- Excel Mastery Lab Badge -->
+                          <rect x="302" y="168" width="118" height="46" rx="12" fill="#064e3b" stroke="#34d399"
+                            stroke-width="1.5" />
+                          <text x="361" y="188" text-anchor="middle" font-family="Inter, sans-serif" font-size="11"
+                            font-weight="800" fill="#ffffff">Excel</text>
+                          <text x="361" y="203" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5"
+                            font-weight="700" fill="#a7f3d0">Mastery Lab</text>
+                        </svg>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 3 Overlapping Feature Highlight Cards -->
+                  <div class="px-3 sm:px-6 -mt-14 relative z-10 grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <button type="button" id="featureCardLabBtn"
+                      class="text-left bg-white dark:bg-[#131A17] rounded-2xl border border-slate-200 dark:border-emerald-900/40 p-4 shadow-lg shadow-slate-900/5 hover:border-[#107c41] transition-all flex items-center justify-between gap-3 group">
+                      <div class="flex items-center gap-3.5 min-w-0">
+                        <div
+                          class="w-11 h-11 rounded-xl bg-[#107c41] text-white flex items-center justify-center shrink-0 shadow-xs">
+                          <i data-lucide="grid-3x3" class="w-5 h-5"></i>
+                        </div>
+                        <div class="min-w-0">
+                          <h3 class="text-sm font-extrabold text-slate-900 dark:text-white">Live Excel Grid</h3>
+                          <p class="text-[11px] text-slate-500 dark:text-slate-300 mt-0.5 leading-snug">Write real
+                            formulas with
+                            autocomplete, range selection, and instant evaluation.</p>
+                        </div>
+                      </div>
+                      <i data-lucide="chevron-right"
+                        class="w-4 h-4 text-[#107c41] dark:text-emerald-400 shrink-0 group-hover:translate-x-0.5 transition-transform"></i>
+                    </button>
+
+                    <button type="button" id="featureCardPracticeBtn"
+                      class="text-left bg-white dark:bg-[#131A17] rounded-2xl border border-slate-200 dark:border-emerald-900/40 p-4 shadow-lg shadow-slate-900/5 hover:border-[#107c41] transition-all flex items-center justify-between gap-3 group">
+                      <div class="flex items-center gap-3.5 min-w-0">
+                        <div
+                          class="w-11 h-11 rounded-xl bg-[#107c41] text-white flex items-center justify-center shrink-0 shadow-xs">
+                          <i data-lucide="target" class="w-5 h-5"></i>
+                        </div>
+                        <div class="min-w-0">
+                          <h3 class="text-sm font-extrabold text-slate-900 dark:text-white">Problem-First Practice</h3>
+                          <p class="text-[11px] text-slate-500 dark:text-slate-300 mt-0.5 leading-snug">Solve realistic
+                            business
+                            scenarios before unlocking step-by-step explanations.</p>
+                        </div>
+                      </div>
+                      <i data-lucide="chevron-right"
+                        class="w-4 h-4 text-[#107c41] dark:text-emerald-400 shrink-0 group-hover:translate-x-0.5 transition-transform"></i>
+                    </button>
+
+                    <button type="button" id="featureCardHistoryBtn"
+                      class="text-left bg-white dark:bg-[#131A17] rounded-2xl border border-slate-200 dark:border-emerald-900/40 p-4 shadow-lg shadow-slate-900/5 hover:border-[#107c41] transition-all flex items-center justify-between gap-3 group">
+                      <div class="flex items-center gap-3.5 min-w-0">
+                        <div
+                          class="w-11 h-11 rounded-xl bg-[#107c41] text-white flex items-center justify-center shrink-0 shadow-xs">
+                          <i data-lucide="trophy" class="w-5 h-5"></i>
+                        </div>
+                        <div class="min-w-0">
+                          <h3 class="text-sm font-extrabold text-slate-900 dark:text-white">Track Your Mastery</h3>
+                          <p class="text-[11px] text-slate-500 dark:text-slate-300 mt-0.5 leading-snug">Monitor progress
+                            across 270
+                            interactive stages and review solved formulas anytime.</p>
+                        </div>
+                      </div>
+                      <i data-lucide="chevron-right"
+                        class="w-4 h-4 text-[#107c41] dark:text-emerald-400 shrink-0 group-hover:translate-x-0.5 transition-transform"></i>
+                    </button>
+                  </div>
+
+                  <!-- Explore the Curriculum Section -->
+                  <div class="pt-2 space-y-4">
+                    <div class="flex flex-wrap items-center justify-between gap-4">
+                      <div class="flex items-start gap-2.5">
+                        <i data-lucide="book-open"
+                          class="w-5 h-5 text-[#107c41] dark:text-emerald-400 mt-0.5 shrink-0"></i>
+                        <div>
+                          <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+                            Explore the
+                            Curriculum</h2>
+                          <p class="text-xs text-slate-500 dark:text-slate-400">Choose your learning level and start
+                            practicing with
+                            real-world scenarios.</p>
+                        </div>
+                      </div>
+                      <div id="homeTierFilterTabs"
+                        class="flex items-center bg-white dark:bg-[#131A17] p-1 rounded-full border border-slate-200 dark:border-emerald-900/50 overflow-x-auto max-w-full">
+                        <!-- Populated dynamically -->
+                      </div>
+                    </div>
+
+                    <div id="frontPageTierCards" class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+                      <!-- Populated dynamically -->
+                    </div>
+                  </div>
+
+                  <!-- Home Motivational Strip -->
+                  <div
+                    class="rounded-2xl bg-gradient-to-r from-emerald-50 via-teal-50/60 to-emerald-100/70 dark:from-[#0b2919] dark:via-[#0f3320] dark:to-[#081f13] border border-emerald-200/70 dark:border-emerald-900/50 px-5 py-3 flex flex-wrap items-center justify-between gap-3">
+                    <div class="flex items-center gap-2 text-xs font-medium text-slate-700 dark:text-emerald-100">
+                      <i data-lucide="trending-up" class="w-4 h-4 text-[#107c41] dark:text-emerald-400"></i>
+                      <span><strong class="font-extrabold">Keep Learning!</strong> You're on your way to Excel
+                        Mastery!</span>
+                    </div>
+                    <div class="flex items-center gap-1.5 text-xs font-semibold text-slate-600 dark:text-emerald-200">
+                      <i data-lucide="trophy" class="w-3.5 h-3.5 text-amber-500"></i>
+                      <span>Learn &bull; Practice &bull; Excel</span>
+                    </div>
+                  </div>
+                </section>
+
+                <!-- ==================== COMPLETION HISTORY VIEW ==================== -->
+                <section id="historyView"
+                  class="hidden flex-1 max-w-[1400px] w-full mx-auto p-4 sm:p-8 flex flex-col gap-6">
+                  <div class="flex flex-wrap items-center justify-between gap-3">
+                    <div>
+                      <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+                        Completion History &amp; Mastery Tracker
+                      </h2>
+                      <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+                        Your solved formulas and stages are saved automatically in this browser.
+                      </p>
+                    </div>
+                    <div class="flex items-center gap-2">
+                      <button id="clearHistoryBtn" type="button"
+                        class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-900 hover:bg-rose-50 dark:hover:bg-rose-950/40 text-rose-600 dark:text-rose-400 border border-slate-200 dark:border-slate-700 transition-colors">
+                        <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+                        <span>Clear History</span>
+                      </button>
+                    </div>
+                  </div>
+
+                  <div id="historySummaryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <!-- Populated dynamically -->
+                  </div>
+
+                  <div
+                    class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm space-y-4">
+                    <div class="flex flex-wrap items-center justify-between gap-3">
+                      <h3 class="text-sm font-bold text-slate-800 dark:text-slate-100">Completed Stages &amp; Weak Spots
+                      </h3>
+                      <div class="flex flex-wrap items-center gap-2">
+                        <select id="historyTierFilter"
+                          class="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 focus:outline-none">
+                          <option value="All">All Tiers</option>
+                          <option value="Basic">Basic</option>
+                          <option value="Mid">Mid / Intermediate</option>
+                          <option value="Advanced">Advanced</option>
+                          <option value="Weak">Weak Spots (Retry)</option>
+                        </select>
+                        <input id="historySearchInput" type="text" placeholder="Search formula..."
+                          class="px-3 py-1.5 rounded-lg text-xs bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100 border border-slate-200 dark:border-slate-700 focus:outline-none focus:border-excel-600 w-40 sm:w-48" />
+                      </div>
+                    </div>
+                    <div id="historyListContainer" class="space-y-2">
+                      <!-- Populated dynamically -->
+                    </div>
+                  </div>
+                </section>
+
+                <!-- ==================== MAIN WORKSPACE ==================== -->
+                <main id="labWorkspaceView"
+                  class="hidden flex-1 max-w-[1600px] w-full mx-auto p-4 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-5">
+                  =======
+                  <!-- ==================== MAIN WORKSPACE ==================== -->
+                  <main class="flex-1 max-w-[1600px] w-full mx-auto p-4 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-5">
+                    >>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
+
+                    <!-- LEFT SIDEBAR: FORMULA BROWSER & TUTORING CARD (4 Cols) -->
+                    <aside class="lg:col-span-4 flex flex-col gap-4">
+
+                      <!-- Compact Formula Navigation Card (Prev / Counter / Next + Quick Jump) -->
+                      <div
+                        class="bg-white dark:bg-[#131A17] rounded-2xl border border-slate-200 dark:border-emerald-900/40 p-3.5 shadow-sm space-y-2.5">
+                        <div class="flex items-center justify-between gap-2 sm:gap-3">
+                          <button id="prevFormulaBtn" type="button"
+                            class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-bold text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 disabled:opacity-30 disabled:pointer-events-none transition-colors border border-slate-200 dark:border-slate-700 shrink-0">
+                            <i data-lucide="chevron-left" class="w-3.5 h-3.5"></i>
+                            <span>Prev</span>
+                          </button>
+
+                          <div class="flex items-center justify-center gap-2 min-w-0">
+                            <span id="formulaIndexCounter"
+                              class="text-xs font-bold text-slate-800 dark:text-slate-100 tracking-tight whitespace-nowrap">
+                              Formula 1 of 36
+                            </span>
+                            <span id="tierPillBadge"
+                              class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-emerald-100 text-[#0b5c30] dark:bg-emerald-950 dark:text-emerald-300 shrink-0">
+                              BASIC
+                            </span>
+                          </div>
+
+                          <button id="nextFormulaBtn" type="button"
+                            class="inline-flex items-center gap-1 px-3.5 py-1.5 rounded-full text-xs font-bold text-white bg-[#107c41] hover:bg-[#0b5c30] disabled:opacity-30 disabled:pointer-events-none transition-colors shadow-xs shrink-0">
+                            <span>Next Formula</span>
+                            <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+                          </button>
+                        </div>
+
+                        <div class="flex items-center gap-2 pt-2 border-t border-slate-100 dark:border-emerald-950/60">
+                          <span class="text-[11px] font-semibold text-slate-500 dark:text-slate-400 shrink-0">Select
+                            Formula:</span>
+                          <select id="formulaQuickSelect"
+                            class="px-2.5 py-1.5 rounded-lg text-xs font-mono font-semibold bg-slate-50 dark:bg-[#0B0F0D] text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-emerald-900/50 focus:outline-none max-w-[125px]"
+                            title="Jump to Formula">
+                            <!-- Populated dynamically -->
+                          </select>
+                          <input id="formulaSearchInput" type="text" placeholder="Filter..."
+                            class="flex-1 min-w-0 px-2.5 py-1.5 rounded-lg text-xs bg-slate-50 dark:bg-[#0B0F0D] text-slate-800 dark:text-slate-100 border border-slate-200 dark:border-emerald-900/50 focus:outline-none focus:border-[#107c41]" />
+                        </div>
+                      </div>
+
+                      <!-- Concept, Syntax & Problem Card -->
+                      <div
+                        class="bg-white dark:bg-[#131A17] rounded-2xl border border-slate-200 dark:border-emerald-900/40 p-5 shadow-sm flex-1 flex flex-col justify-between gap-4">
+                        <div class="space-y-4">
+                          <div class="flex items-start justify-between gap-3">
+                            <div class="flex items-start gap-3 min-w-0">
+                              <div
+                                class="w-10 h-10 rounded-xl bg-emerald-50 dark:bg-emerald-950/70 border border-emerald-200/80 dark:border-emerald-800/60 text-[#107c41] dark:text-emerald-400 flex items-center justify-center font-serif font-extrabold text-xl shrink-0">
+                                &Sigma;
+                              </div>
+                              <div class="min-w-0">
+                                <h2 id="exerciseHeading"
+                                  class="text-xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+                                  SUM
+                                </h2>
+                                <p id="exerciseExplanation"
+                                  class="mt-0.5 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                                  Adds all numeric values in a selected range of cells.
+                                </p>
+                              </div>
+                            </div>
+                            <span id="stageProgressBadge"
+                              class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-emerald-50 text-[#0b5c30] dark:bg-emerald-950 dark:text-emerald-300 border border-emerald-500/25 shrink-0">
+                              Stage 1 of 3
+                            </span>
+                          </div>
+
+                          <!-- 3-Stage Difficulty Switcher (Stage 1: Normal → Stage 2: Medium → Stage 3: Hard) -->
+                          <div class="space-y-1.5">
+                            <<<<<<< HEAD <div
+                              class="flex items-center justify-between text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                              <span class="flex items-center gap-1 font-semibold">
+                                <i data-lucide="layers" class="w-3.5 h-3.5 text-[#107c41] dark:text-emerald-400"></i>
+                                =======
+                                <div
+                                  class="flex items-center justify-between text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                                  <span class="flex items-center gap-1 font-semibold">
+                                    <i data-lucide="layers"
+                                      class="w-3.5 h-3.5 text-excel-600 dark:text-emerald-400"></i>
+                                    >>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
+                                    Difficulty Stage
+                                  </span>
+                                  <span id="stageStatusText" class="text-slate-400 font-medium">Stage 1: Normal</span>
+                                </div>
+                                <<<<<<< HEAD <div id="stageSwitcherNav"
+                                  class="grid grid-cols-3 gap-1.5 p-1 bg-slate-100 dark:bg-[#0B0F0D] rounded-full border border-slate-200 dark:border-emerald-900/50">
+                                  <button type="button" data-stage="1" id="stageBtn1"
+                                    class="py-1.5 px-2 rounded-full text-xs font-bold transition-all text-center bg-[#107c41] text-white shadow-xs">
+                                    1: Normal
+                                  </button>
+                                  <button type="button" data-stage="2" id="stageBtn2"
+                                    class="py-1.5 px-2 rounded-full text-xs font-bold transition-all text-center text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white">
+                                    2: Medium
+                                  </button>
+                                  <button type="button" data-stage="3" id="stageBtn3"
+                                    class="py-1.5 px-2 rounded-full text-xs font-bold transition-all text-center text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white">
+                                    =======
+                                    <div id="stageSwitcherNav"
+                                      class="grid grid-cols-3 gap-1.5 p-1 bg-slate-100 dark:bg-slate-800/80 rounded-xl border border-slate-200 dark:border-slate-700/80">
+                                      <button type="button" data-stage="1" id="stageBtn1"
+                                        class="py-1.5 px-2 rounded-lg text-xs font-bold transition-all text-center bg-excel-600 text-white shadow-xs">
+                                        1: Normal
+                                      </button>
+                                      <button type="button" data-stage="2" id="stageBtn2"
+                                        class="py-1.5 px-2 rounded-lg text-xs font-bold transition-all text-center text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white">
+                                        2: Medium
+                                      </button>
+                                      <button type="button" data-stage="3" id="stageBtn3"
+                                        class="py-1.5 px-2 rounded-lg text-xs font-bold transition-all text-center text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white">
+                                        >>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
+                                        3: Hard
+                                      </button>
+                                    </div>
+                          </div>
+
+                          <<<<<<< HEAD <!-- Problem Statement Section (Shown First Before Solving) -->
+                            <div id="problemStatementSection"
+                              class="rounded-xl bg-excel-50/70 dark:bg-emerald-950/25 border border-excel-500/30 p-3.5 space-y-2.5">
+                              <div class="flex items-center justify-between gap-2">
+                                <span
+                                  class="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-excel-700 dark:text-emerald-300">
+                                  <i data-lucide="clipboard-list"
+                                    class="w-4 h-4 text-excel-600 dark:text-emerald-400"></i>
+                                  Problem Statement
+                                </span>
+                                <span id="problemTargetBadge"
+                                  class="px-2 py-0.5 rounded-md bg-excel-600 text-white font-mono text-[11px] font-bold shrink-0">
+                                  Target: F7
+                                </span>
+                              </div>
+                              <p id="problemStatementText"
+                                class="text-xs sm:text-[13px] text-slate-800 dark:text-slate-200 leading-relaxed">
+                                <!-- Populated dynamically with clear problem statement -->
+                              </p>
+                              <div id="problemExpectedRow"
+                                class="pt-2 border-t border-excel-500/20 flex flex-wrap items-center justify-between gap-2 text-[11px]">
+                                <span
+                                  class="font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Expected
+                                  Outcome</span>
+                                <span id="problemExpectedOutcome"
+                                  class="font-mono font-semibold text-excel-700 dark:text-emerald-300 bg-white/90 dark:bg-slate-900/90 px-2 py-0.5 rounded-md border border-excel-500/25 break-all">
+                                  <!-- Populated dynamically with expected outcome -->
+                                </span>
+                              </div>
+                            </div>
+
+                            <!-- Step-by-Step Explanation Section (Unlocked Only After Solving Stage) -->
+                            <div id="stepExplanationSection"
+                              class="hidden rounded-xl bg-slate-50 dark:bg-slate-800/40 border border-emerald-300/80 dark:border-emerald-800/70 p-3.5 space-y-2">
+                              <div class="flex items-center justify-between gap-2">
+                                <span
+                                  class="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-300">
+                                  <i data-lucide="list-ordered"
+                                    class="w-4 h-4 text-excel-600 dark:text-emerald-400"></i>
+                                  Step-by-Step Explanation
+                                </span>
+                                <span id="stepFormulaBadge"
+                                  class="font-mono text-[11px] font-bold text-excel-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 px-2 py-0.5 rounded-md border border-emerald-300 dark:border-emerald-700">
+                                </span>
+                              </div>
+                              <div id="exerciseStepExplanation"
+                                class="space-y-1.5 text-xs text-slate-600 dark:text-slate-300">
+                                <!-- Populated dynamically after solving stage -->
+                                =======
+                                <!-- Step-by-Step Explanation Section -->
+                                <div
+                                  class="rounded-xl bg-slate-50 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-800 p-3.5 space-y-2">
+                                  <div class="flex items-center justify-between">
+                                    <span
+                                      class="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-slate-700 dark:text-slate-200">
+                                      <i data-lucide="list-ordered"
+                                        class="w-4 h-4 text-excel-600 dark:text-emerald-400"></i>
+                                      Step-by-Step Explanation
+                                    </span>
+                                    <span id="stepFormulaBadge"
+                                      class="font-mono text-[11px] font-bold text-excel-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 px-2 py-0.5 rounded-md border border-emerald-300 dark:border-emerald-700">
+                                      =SUM(F2:F6)
+                                    </span>
+                                  </div>
+                                  <div id="exerciseStepExplanation"
+                                    class="space-y-1.5 text-xs text-slate-600 dark:text-slate-300">
+                                    <!-- Populated dynamically with step-by-step breakdown -->
+                                    >>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
+                                  </div>
+                                </div>
+
+                                <!-- Syntax & Generic A1 Example Box -->
+                                <div
+                                  class="rounded-xl bg-slate-900 dark:bg-slate-950 p-3.5 border border-slate-800 space-y-2.5">
+                                  <div>
+                                    <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-0.5">
+                                      SYNTAX</div>
+                                    <code id="exerciseSyntaxCode"
+                                      class="block font-mono text-xs text-emerald-300 break-words">
                 =SUM(number1, [number2], ...)
               </code>
-            </div>
-            <div class="pt-2 border-t border-slate-800/80">
-              <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-0.5">EXAMPLE USAGE</div>
-              <code id="exerciseExampleCode" class="block font-mono text-xs text-sky-300 break-words">
+                                  </div>
+                                  <div class="pt-2 border-t border-slate-800/80">
+                                    <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-0.5">
+                                      EXAMPLE USAGE</div>
+                                    <code id="exerciseExampleCode"
+                                      class="block font-mono text-xs text-sky-300 break-words">
                 =SUM(A1:A10)
               </code>
-            </div>
-          </div>
+                                  </div>
+                                </div>
 
-          <!-- Reveal Answer & Try Formula Controls -->
-          <div class="space-y-2.5">
-            <div class="flex flex-wrap items-center gap-2">
-              <button id="revealSolutionBtn" type="button"
-                class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition-colors">
-          <!-- Interactive Exercise Prompt -->
-          <div class="rounded-xl bg-excel-50/80 dark:bg-emerald-950/30 border border-excel-500/30 p-4">
-            <div class="flex items-center justify-between mb-1.5">
-              <div class="flex items-center gap-1.5 text-excel-700 dark:text-emerald-300 font-bold text-xs uppercase tracking-wider">
-                <i data-lucide="target" class="w-4 h-4"></i>
-                <span>Interactive Exercise</span>
-              </div>
-              <span id="targetCellBadge" class="px-2 py-0.5 rounded-md bg-excel-600 text-white font-mono text-[11px] font-bold">
-                Target: C6
-              </span>
-            </div>
-            <p id="exerciseTaskHtml" class="text-sm text-slate-800 dark:text-slate-200 leading-relaxed">
-              <!-- Task instructions -->
-            </p>
-          </div>
+                                <<<<<<< HEAD <!-- Reveal Answer & Try Formula Controls -->
+                                  <div class="space-y-2.5">
+                                    <div class="flex flex-wrap items-center gap-2">
+                                      <button id="revealSolutionBtn" type="button"
+                                        class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition-colors">
+                                        =======
+                                        <!-- Interactive Exercise Prompt -->
+                                        <div
+                                          class="rounded-xl bg-excel-50/80 dark:bg-emerald-950/30 border border-excel-500/30 p-4">
+                                          <div class="flex items-center justify-between mb-1.5">
+                                            <div
+                                              class="flex items-center gap-1.5 text-excel-700 dark:text-emerald-300 font-bold text-xs uppercase tracking-wider">
+                                              <i data-lucide="target" class="w-4 h-4"></i>
+                                              <span>Interactive Exercise</span>
+                                            </div>
+                                            <span id="targetCellBadge"
+                                              class="px-2 py-0.5 rounded-md bg-excel-600 text-white font-mono text-[11px] font-bold">
+                                              Target: C6
+                                            </span>
+                                          </div>
+                                          <p id="exerciseTaskHtml"
+                                            class="text-sm text-slate-800 dark:text-slate-200 leading-relaxed">
+                                            <!-- Task instructions -->
+                                          </p>
+                                        </div>
 
-          <!-- Reveal Answer & Try Formula Controls -->
-          <div class="space-y-2.5">
-            <div class="flex flex-wrap items-center gap-2">
-              <button
-                id="revealSolutionBtn"
-                type="button"
-                class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition-colors"
-              >
+                                        <!-- Reveal Answer & Try Formula Controls -->
+                                        <div class="space-y-2.5">
+                                          <div class="flex flex-wrap items-center gap-2">
+                                            <button id="revealSolutionBtn" type="button"
+                                              class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition-colors">
+                                              >>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
+                                              <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+                                              <span id="revealSolutionLabel">Reveal Answer Formula</span>
+                                            </button>
 
-                <i data-lucide="eye" class="w-3.5 h-3.5"></i>
-                <span id="revealSolutionLabel">Reveal Answer Formula</span>
-              </button>
+                                            <<<<<<< HEAD <button id="tryFormulaBtn" type="button"
+                                              class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-excel-600/10 hover:bg-excel-600/20 text-excel-700 dark:bg-emerald-500/15 dark:hover:bg-emerald-500/25 dark:text-emerald-300 border border-excel-500/30 transition-colors">
+                                              =======
+                                              <button id="tryFormulaBtn" type="button"
+                                                class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-excel-600/10 hover:bg-excel-600/20 text-excel-700 dark:bg-emerald-500/15 dark:hover:bg-emerald-500/25 dark:text-emerald-300 border border-excel-500/30 transition-colors">
+                                                >>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
+                                                <i data-lucide="play" class="w-3.5 h-3.5"></i>
+                                                <span>Try Formula</span>
+                                              </button>
+                                          </div>
 
+                                          <!-- Solution Box -->
+                                          <<<<<<< HEAD <div id="solutionRevealBox"
+                                            class="hidden rounded-xl bg-slate-100 dark:bg-slate-800/90 border border-slate-300 dark:border-slate-700 p-3 space-y-1.5">
+                                            <div class="flex items-center justify-between">
+                                              <span
+                                                class="text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Solution
+                                                Formula</span>
+                                              <button id="copySolutionBtn" type="button"
+                                                class="text-[11px] font-semibold text-excel-600 dark:text-emerald-400 hover:underline">
+                                                Copy Formula
+                                              </button>
+                                            </div>
+                                            <pre id="solutionFormulaText"
+                                              class="font-mono text-xs text-slate-900 dark:text-emerald-300 whitespace-pre-wrap break-all"></pre>
+                                            =======
+                                            <div id="solutionRevealBox"
+                                              class="hidden rounded-xl bg-slate-100 dark:bg-slate-800/90 border border-slate-300 dark:border-slate-700 p-3 space-y-1.5">
+                                              <div class="flex items-center justify-between">
+                                                <span
+                                                  class="text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Solution
+                                                  Formula</span>
+                                                <button id="copySolutionBtn" type="button"
+                                                  class="text-[11px] font-semibold text-excel-600 dark:text-emerald-400 hover:underline">
+                                                  Copy Formula
+                                                </button>
+                                              </div>
+                                              <pre id="solutionFormulaText"
+                                                class="font-mono text-xs text-slate-900 dark:text-emerald-300 whitespace-pre-wrap break-all"></pre>
+                                              >>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
+                                            </div>
+                                        </div>
+                                    </div>
 
-              <button id="tryFormulaBtn" type="button"
-                class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-excel-600/10 hover:bg-excel-600/20 text-excel-700 dark:bg-emerald-500/15 dark:hover:bg-emerald-500/25 dark:text-emerald-300 border border-excel-500/30 transition-colors">
+                                    <!-- Feedback Alert Banner -->
+                                    <<<<<<< HEAD <div id="feedbackBanner"
+                                      class="hidden rounded-xl p-3.5 border text-xs sm:text-sm font-medium flex items-start gap-2.5">
+                                      =======
+                                      <div id="feedbackBanner"
+                                        class="hidden rounded-xl p-3.5 border text-xs sm:text-sm font-medium flex items-start gap-2.5">
+                                        >>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
+                                        <i id="feedbackIcon" data-lucide="info" class="w-4 h-4 mt-0.5 shrink-0"></i>
+                                        <div id="feedbackText" class="leading-snug"></div>
+                                      </div>
+                                  </div>
+                                  <!-- Lab Branding & Overview Card -->
+                                  <<<<<<< HEAD <div
+                                    class="bg-gradient-to-br from-emerald-500/10 via-slate-50 to-slate-100 dark:from-emerald-950/30 dark:via-slate-900/60 dark:to-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-3.5 flex items-center gap-3.5 shadow-xs">
+                                    <div
+                                      class="w-12 h-12 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 p-1 flex items-center justify-center shrink-0 shadow-xs">
+                                      =======
+                                      <div
+                                        class="bg-gradient-to-br from-emerald-500/10 via-slate-50 to-slate-100 dark:from-emerald-950/30 dark:via-slate-900/60 dark:to-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-3.5 flex items-center gap-3.5 shadow-xs">
+                                        <div
+                                          class="w-12 h-12 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 p-1 flex items-center justify-center shrink-0 shadow-xs">
+                                          >>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
+                                          <img src="assets/images/logo.png" alt="Excel Mastery Logo"
+                                            class="w-full h-full object-contain" />
+                                        </div>
+                                        <div class="min-w-0 flex-1">
+                                          <div class="flex items-center gap-1.5">
+                                            <span class="text-xs font-bold text-slate-800 dark:text-slate-100">Excel
+                                              Mastery Lab</span>
+                                            <span class="inline-block w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+                                          </div>
+                                          <p
+                                            class="text-[11px] text-slate-500 dark:text-slate-400 leading-tight mt-0.5">
+                                            Complete scenario-based interactive formula training lab.
+                                          </p>
+                                        </div>
+                                      </div>
+                    </aside>
 
-              <button
-                id="tryFormulaBtn"
-                type="button"
-                class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-excel-600/10 hover:bg-excel-600/20 text-excel-700 dark:bg-emerald-500/15 dark:hover:bg-emerald-500/25 dark:text-emerald-300 border border-excel-500/30 transition-colors"
-              >
+                    <!-- RIGHT WORKSPACE: LIVE EXCEL SPREADSHEET GRID (8 Cols) -->
+                    <section class="lg:col-span-8 flex flex-col gap-4">
+                      <<<<<<< HEAD <div
+                        class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col overflow-hidden flex-1">
 
-                <i data-lucide="play" class="w-3.5 h-3.5"></i>
-                <span>Try Formula</span>
-              </button>
-            </div>
+                        <!-- Spreadsheet Top Toolbar -->
+                        <div
+                          class="px-4 py-3 bg-slate-50 dark:bg-slate-800/60 border-b border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3">
+                          <div class="flex items-center gap-2">
+                            <span
+                              class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-emerald-600/10 text-excel-700 dark:text-emerald-300 text-xs font-semibold">
+                              <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                              Live Formula Engine
+                            </span>
+                            <span id="workbookTitleBadge"
+                              class="text-xs font-mono text-slate-500 dark:text-slate-400 truncate max-w-[180px] sm:max-w-[260px]">
+                              =======
+                              <div
+                                class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col overflow-hidden flex-1">
 
-            <!-- Solution Box -->
+                                <!-- Spreadsheet Top Toolbar -->
+                                <div
+                                  class="px-4 py-3 bg-slate-50 dark:bg-slate-800/60 border-b border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3">
+                                  <div class="flex items-center gap-2">
+                                    <span
+                                      class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-emerald-600/10 text-excel-700 dark:text-emerald-300 text-xs font-semibold">
+                                      <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                                      Live Formula Engine
+                                    </span>
+                                    <span id="workbookTitleBadge"
+                                      class="text-xs font-mono text-slate-500 dark:text-slate-400 truncate max-w-[180px] sm:max-w-[260px]">
+                                      >>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
+                                      Basic_SUM.xlsx
+                                    </span>
+                                  </div>
 
-            <div id="solutionRevealBox"
-              class="hidden rounded-xl bg-slate-100 dark:bg-slate-800/90 border border-slate-300 dark:border-slate-700 p-3 space-y-1.5">
-              <div class="flex items-center justify-between">
-                <span class="text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Solution
-                  Formula</span>
-                <button id="copySolutionBtn" type="button"
-                  class="text-[11px] font-semibold text-excel-600 dark:text-emerald-400 hover:underline">
-                  Copy Formula
-                </button>
-              </div>
-              <pre id="solutionFormulaText"
-                class="font-mono text-xs text-slate-900 dark:text-emerald-300 whitespace-pre-wrap break-all"></pre>
+                                  <div class="flex flex-wrap items-center gap-2">
+                                    <<<<<<< HEAD <label for="xlsxUploadInput"
+                                      class="cursor-pointer inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-300 dark:border-slate-700 transition-colors">
+                                      =======
+                                      <label for="xlsxUploadInput"
+                                        class="cursor-pointer inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-300 dark:border-slate-700 transition-colors">
+                                        >>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
+                                        <i data-lucide="upload"
+                                          class="w-3.5 h-3.5 text-excel-600 dark:text-emerald-400"></i>
+                                        <span>Upload .xlsx</span>
+                                        <input id="xlsxUploadInput" type="file" accept=".xlsx,.xlsm,.xls,.csv"
+                                          class="hidden" />
+                                      </label>
 
-            <div id="solutionRevealBox" class="hidden rounded-xl bg-slate-100 dark:bg-slate-800/90 border border-slate-300 dark:border-slate-700 p-3 space-y-1.5">
-              <div class="flex items-center justify-between">
-                <span class="text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Solution Formula</span>
-                <button id="copySolutionBtn" type="button" class="text-[11px] font-semibold text-excel-600 dark:text-emerald-400 hover:underline">
-                  Copy Formula
-                </button>
-              </div>
-              <pre id="solutionFormulaText" class="font-mono text-xs text-slate-900 dark:text-emerald-300 whitespace-pre-wrap break-all"></pre>
+                                      <<<<<<< HEAD <button id="resetGridBtn" type="button"
+                                        class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-300 dark:border-slate-700 transition-colors">
+                                        =======
+                                        <button id="resetGridBtn" type="button"
+                                          class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-300 dark:border-slate-700 transition-colors">
+                                          >>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
+                                          <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+                                          <span>Reset Sheet</span>
+                                        </button>
 
-            </div>
-          </div>
-        </div>
+                                        <<<<<<< HEAD <button id="checkAnswerBtn" type="button"
+                                          class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-xl text-xs font-bold bg-excel-600 hover:bg-excel-700 text-white shadow-sm shadow-excel-600/25 transition-all">
+                                          =======
+                                          <button id="checkAnswerBtn" type="button"
+                                            class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-xl text-xs font-bold bg-excel-600 hover:bg-excel-700 text-white shadow-sm shadow-excel-600/25 transition-all">
+                                            >>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
+                                            <i data-lucide="check" class="w-4 h-4"></i>
+                                            <span>Check Answer</span>
+                                          </button>
+                                  </div>
+                                </div>
 
-        <!-- Feedback Alert Banner -->
+                                <!-- Custom Workbook Sheet Tabs (when user uploads an .xlsx) -->
+                                <<<<<<< HEAD <div id="uploadedSheetTabsBar"
+                                  class="hidden px-4 py-2 bg-slate-100 dark:bg-slate-950 border-b border-slate-200 dark:border-slate-800 flex items-center gap-1.5 overflow-x-auto">
+                                  =======
+                                  <div id="uploadedSheetTabsBar"
+                                    class="hidden px-4 py-2 bg-slate-100 dark:bg-slate-950 border-b border-slate-200 dark:border-slate-800 flex items-center gap-1.5 overflow-x-auto">
+                                    >>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
+                                    <!-- Sheet tabs injected dynamically -->
+                                  </div>
 
-        <div id="feedbackBanner"
-          class="hidden rounded-xl p-3.5 border text-xs sm:text-sm font-medium flex items-start gap-2.5">
+                                  <!-- Excel Name Box + Cancel/Enter + fx Formula Bar -->
+                                  <<<<<<< HEAD <div
+                                    class="px-3 py-2 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 flex items-center gap-2">
+                                    <div id="nameBoxCellRef"
+                                      class="w-16 sm:w-20 px-2.5 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 font-mono text-xs font-bold text-center text-slate-700 dark:text-slate-200 shrink-0">
+                                      =======
+                                      <div
+                                        class="px-3 py-2 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 flex items-center gap-2">
+                                        <div id="nameBoxCellRef"
+                                          class="w-16 sm:w-20 px-2.5 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 font-mono text-xs font-bold text-center text-slate-700 dark:text-slate-200 shrink-0">
+                                          >>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
+                                          C6
+                                        </div>
 
-        <div id="feedbackBanner" class="hidden rounded-xl p-3.5 border text-xs sm:text-sm font-medium flex items-start gap-2.5">
-
-          <i id="feedbackIcon" data-lucide="info" class="w-4 h-4 mt-0.5 shrink-0"></i>
-          <div id="feedbackText" class="leading-snug"></div>
-        </div>
-      </div>
-      <!-- Lab Branding & Overview Card -->
-
-      <div
-        class="bg-gradient-to-br from-emerald-500/10 via-slate-50 to-slate-100 dark:from-emerald-950/30 dark:via-slate-900/60 dark:to-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-3.5 flex items-center gap-3.5 shadow-xs">
-        <div
-          class="w-12 h-12 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 p-1 flex items-center justify-center shrink-0 shadow-xs">
-
-      <div class="bg-gradient-to-br from-emerald-500/10 via-slate-50 to-slate-100 dark:from-emerald-950/30 dark:via-slate-900/60 dark:to-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-3.5 flex items-center gap-3.5 shadow-xs">
-        <div class="w-12 h-12 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 p-1 flex items-center justify-center shrink-0 shadow-xs">
-
-          <img src="assets/images/logo.png" alt="Excel Mastery Logo" class="w-full h-full object-contain" />
-        </div>
-        <div class="min-w-0 flex-1">
-          <div class="flex items-center gap-1.5">
-            <span class="text-xs font-bold text-slate-800 dark:text-slate-100">Excel Mastery Lab</span>
-            <span class="inline-block w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-          </div>
-          <p class="text-[11px] text-slate-500 dark:text-slate-400 leading-tight mt-0.5">
-            Complete scenario-based interactive formula training lab.
-          </p>
-        </div>
-      </div>
-    </aside>
-
-    <!-- RIGHT WORKSPACE: LIVE EXCEL SPREADSHEET GRID (8 Cols) -->
-    <section class="lg:col-span-8 flex flex-col gap-4">
-
-      <div
-        class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col overflow-hidden flex-1">
-
-        <!-- Spreadsheet Top Toolbar -->
-        <div
-          class="px-4 py-3 bg-slate-50 dark:bg-slate-800/60 border-b border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3">
-          <div class="flex items-center gap-2">
-            <span
-              class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-emerald-600/10 text-excel-700 dark:text-emerald-300 text-xs font-semibold">
-              <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
-              Live Formula Engine
-            </span>
-            <span id="workbookTitleBadge"
-              class="text-xs font-mono text-slate-500 dark:text-slate-400 truncate max-w-[180px] sm:max-w-[260px]">
-
-      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col overflow-hidden flex-1">
-
-        <!-- Spreadsheet Top Toolbar -->
-        <div class="px-4 py-3 bg-slate-50 dark:bg-slate-800/60 border-b border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3">
-          <div class="flex items-center gap-2">
-            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-emerald-600/10 text-excel-700 dark:text-emerald-300 text-xs font-semibold">
-              <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
-              Live Formula Engine
-            </span>
-            <span id="workbookTitleBadge" class="text-xs font-mono text-slate-500 dark:text-slate-400 truncate max-w-[180px] sm:max-w-[260px]">
-
-              Basic_SUM.xlsx
-            </span>
-          </div>
-
-          <div class="flex flex-wrap items-center gap-2">
-
-            <label for="xlsxUploadInput"
-              class="cursor-pointer inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-300 dark:border-slate-700 transition-colors">
-
-            <label
-              for="xlsxUploadInput"
-              class="cursor-pointer inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-300 dark:border-slate-700 transition-colors"
-            >
-
-              <i data-lucide="upload" class="w-3.5 h-3.5 text-excel-600 dark:text-emerald-400"></i>
-              <span>Upload .xlsx</span>
-              <input id="xlsxUploadInput" type="file" accept=".xlsx,.xlsm,.xls,.csv" class="hidden" />
-            </label>
-
-
-            <button id="resetGridBtn" type="button"
-              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-300 dark:border-slate-700 transition-colors">
-
-            <button
-              id="resetGridBtn"
-              type="button"
-              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-300 dark:border-slate-700 transition-colors"
-            >
-
-              <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
-              <span>Reset Sheet</span>
-            </button>
-
-
-            <button id="checkAnswerBtn" type="button"
-              class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-xl text-xs font-bold bg-excel-600 hover:bg-excel-700 text-white shadow-sm shadow-excel-600/25 transition-all">
-
-            <button
-              id="checkAnswerBtn"
-              type="button"
-              class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-xl text-xs font-bold bg-excel-600 hover:bg-excel-700 text-white shadow-sm shadow-excel-600/25 transition-all"
-            >
-
-              <i data-lucide="check" class="w-4 h-4"></i>
-              <span>Check Answer</span>
-            </button>
-          </div>
-        </div>
-
-        <!-- Custom Workbook Sheet Tabs (when user uploads an .xlsx) -->
-
-        <div id="uploadedSheetTabsBar"
-          class="hidden px-4 py-2 bg-slate-100 dark:bg-slate-950 border-b border-slate-200 dark:border-slate-800 flex items-center gap-1.5 overflow-x-auto">
-=======
-        <div id="uploadedSheetTabsBar" class="hidden px-4 py-2 bg-slate-100 dark:bg-slate-950 border-b border-slate-200 dark:border-slate-800 flex items-center gap-1.5 overflow-x-auto">
->>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
-          <!-- Sheet tabs injected dynamically -->
-        </div>
-
-        <!-- Excel Name Box + Cancel/Enter + fx Formula Bar -->
-<<<<<<< HEAD
-        <div
-          class="px-3 py-2 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 flex items-center gap-2">
-          <div id="nameBoxCellRef"
-            class="w-16 sm:w-20 px-2.5 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 font-mono text-xs font-bold text-center text-slate-700 dark:text-slate-200 shrink-0">
-=======
-        <div class="px-3 py-2 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 flex items-center gap-2">
-          <div
-            id="nameBoxCellRef"
-            class="w-16 sm:w-20 px-2.5 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 font-mono text-xs font-bold text-center text-slate-700 dark:text-slate-200 shrink-0"
-          >
->>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
-            C6
-          </div>
-
-          <div class="flex items-center gap-1 shrink-0">
-<<<<<<< HEAD
+                                        <div class="flex items-center gap-1 shrink-0">
+                                          <<<<<<< HEAD <button id="formulaCancelBtn" type="button"
+                                            title="Cancel edit (Esc)"
+                                            class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-bold text-slate-400 hover:text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition-colors">
+                                            &#10005;
+          </button>
+          <button id="formulaCommitBtn" type="button" title="Commit formula (Enter)"
+            class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-bold text-slate-400 hover:text-emerald-600 hover:bg-emerald-50 dark:hover:bg-emerald-950/40 transition-colors">
+            =======
             <button id="formulaCancelBtn" type="button" title="Cancel edit (Esc)"
               class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-bold text-slate-400 hover:text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition-colors">
               &#10005;
             </button>
             <button id="formulaCommitBtn" type="button" title="Commit formula (Enter)"
               class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-bold text-slate-400 hover:text-emerald-600 hover:bg-emerald-50 dark:hover:bg-emerald-950/40 transition-colors">
-=======
-            <button
-              id="formulaCancelBtn"
-              type="button"
-              title="Cancel edit (Esc)"
-              class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-bold text-slate-400 hover:text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition-colors"
-            >
-              &#10005;
-            </button>
-            <button
-              id="formulaCommitBtn"
-              type="button"
-              title="Commit formula (Enter)"
-              class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-bold text-slate-400 hover:text-emerald-600 hover:bg-emerald-50 dark:hover:bg-emerald-950/40 transition-colors"
-            >
->>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
+              >>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
               &#10003;
             </button>
-          </div>
+        </div>
 
-<<<<<<< HEAD
+        <<<<<<< HEAD <div
+          class="flex items-center gap-2 flex-1 px-3 py-1.5 rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 focus-within:border-excel-600 focus-within:ring-2 focus-within:ring-excel-600/20">
+          <span class="font-mono italic font-bold text-xs text-slate-400 select-none">fx</span>
+          <input id="formulaBarInput" type="text" autocomplete="off" spellcheck="false"
+            placeholder="Type = to see Excel formula autocomplete, then press Enter to calculate..."
+            class="w-full bg-transparent font-mono text-xs sm:text-sm text-slate-900 dark:text-slate-100 focus:outline-none" />
+          =======
           <div
             class="flex items-center gap-2 flex-1 px-3 py-1.5 rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 focus-within:border-excel-600 focus-within:ring-2 focus-within:ring-excel-600/20">
             <span class="font-mono italic font-bold text-xs text-slate-400 select-none">fx</span>
             <input id="formulaBarInput" type="text" autocomplete="off" spellcheck="false"
               placeholder="Type = to see Excel formula autocomplete, then press Enter to calculate..."
               class="w-full bg-transparent font-mono text-xs sm:text-sm text-slate-900 dark:text-slate-100 focus:outline-none" />
-=======
-          <div class="flex items-center gap-2 flex-1 px-3 py-1.5 rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 focus-within:border-excel-600 focus-within:ring-2 focus-within:ring-excel-600/20">
-            <span class="font-mono italic font-bold text-xs text-slate-400 select-none">fx</span>
-            <input
-              id="formulaBarInput"
-              type="text"
-              autocomplete="off"
-              spellcheck="false"
-              placeholder="Type = to see Excel formula autocomplete, then press Enter to calculate..."
-              class="w-full bg-transparent font-mono text-xs sm:text-sm text-slate-900 dark:text-slate-100 focus:outline-none"
-            />
->>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
+            >>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
           </div>
-        </div>
+      </div>
 
-        <!-- Scrollable Spreadsheet Grid Container -->
-<<<<<<< HEAD
-        <div id="gridScrollContainer" class="relative flex-1 overflow-auto max-h-[540px] bg-white dark:bg-[#0B0F0D]">
-=======
+      <!-- Scrollable Spreadsheet Grid Container -->
+      <<<<<<< HEAD <div id="gridScrollContainer"
+        class="relative flex-1 overflow-auto max-h-[540px] bg-white dark:bg-[#0B0F0D]">
+        =======
         <div id="gridScrollContainer" class="relative flex-1 overflow-auto max-h-[540px] bg-white dark:bg-slate-950">
->>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
+          >>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
           <table id="spreadsheetTable" class="excel-grid-table w-full text-xs sm:text-sm">
             <!-- Rendered dynamically -->
           </table>
@@ -993,186 +968,168 @@
           <div id="rangeOverlaysLayer" class="absolute inset-0 pointer-events-none"></div>
         </div>
 
-<<<<<<< HEAD
-        <!-- Excel Worksheet Tab Strip -->
-        <div
-          class="px-4 py-1.5 bg-slate-50 dark:bg-[#0F1512] border-t border-slate-200 dark:border-emerald-900/40 flex items-center gap-2">
-          <span
-            class="px-3 py-1 rounded-t-lg bg-white dark:bg-[#131A17] border-b-2 border-[#107c41] dark:border-emerald-400 text-xs font-bold text-[#0b5c30] dark:text-emerald-300 shadow-2xs">
-            Sales Data
-          </span>
-        </div>
-      </div>
-
-      <!-- Excel Bottom Status Bar -->
-      <div
-        class="px-4 py-2 bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500 dark:text-slate-400">
-        <div class="flex flex-wrap items-center gap-3">
-          <span class="font-semibold text-excel-700 dark:text-emerald-400">READY</span>
-          <span>Double-click cell to edit &bull; Drag ranges &bull; Drag corner handle to auto-fill &bull; Ctrl+C/V
-            &bull; Ctrl+Z/Y</span>
-        </div>
-        <div id="statusBarStats" class="font-mono font-medium text-slate-600 dark:text-slate-300">
-          <!-- Live Sum / Count stats -->
-        </div>
-      </div>
-      </div>
-
-      <!-- Floating Excel Function Autocomplete Popup -->
-      <div id="acPopup"
-        class="hidden fixed z-50 w-80 max-w-[92vw] rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-2xl overflow-hidden">
-        <div
-          class="px-3 py-1.5 bg-slate-100 dark:bg-slate-800 border-b border-slate-200 dark:border-slate-700 flex items-center justify-between text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-=======
-        <!-- Excel Bottom Status Bar -->
-        <div class="px-4 py-2 bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500 dark:text-slate-400">
-          <div class="flex flex-wrap items-center gap-3">
-            <span class="font-semibold text-excel-700 dark:text-emerald-400">READY</span>
-            <span>Double-click cell to edit &bull; Drag ranges &bull; Drag corner handle to auto-fill &bull; Ctrl+C/V &bull; Ctrl+Z/Y</span>
+        <<<<<<< HEAD <!-- Excel Worksheet Tab Strip -->
+          <div
+            class="px-4 py-1.5 bg-slate-50 dark:bg-[#0F1512] border-t border-slate-200 dark:border-emerald-900/40 flex items-center gap-2">
+            <span
+              class="px-3 py-1 rounded-t-lg bg-white dark:bg-[#131A17] border-b-2 border-[#107c41] dark:border-emerald-400 text-xs font-bold text-[#0b5c30] dark:text-emerald-300 shadow-2xs">
+              Sales Data
+            </span>
           </div>
-          <div id="statusBarStats" class="font-mono font-medium text-slate-600 dark:text-slate-300">
-            <!-- Live Sum / Count stats -->
           </div>
-        </div>
-      </div>
 
-      <!-- Floating Excel Function Autocomplete Popup -->
-      <div
-        id="acPopup"
-        class="hidden fixed z-50 w-80 max-w-[92vw] rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-2xl overflow-hidden"
-      >
-        <div class="px-3 py-1.5 bg-slate-100 dark:bg-slate-800 border-b border-slate-200 dark:border-slate-700 flex items-center justify-between text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
->>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
-          <span>Excel Functions</span>
-          <span>Click or Tab</span>
-        </div>
-        <div id="acList" class="max-h-48 overflow-y-auto divide-y divide-slate-100 dark:divide-slate-800">
-          <!-- Matching function rows -->
-        </div>
-<<<<<<< HEAD
-        <div id="acDescription"
-          class="px-3 py-2 bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 text-[11px] text-slate-600 dark:text-slate-300 leading-snug">
-=======
-        <div id="acDescription" class="px-3 py-2 bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 text-[11px] text-slate-600 dark:text-slate-300 leading-snug">
->>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
-          <!-- Function description -->
-        </div>
-      </div>
-
-      <!-- Floating Excel Parameter ScreenTip -->
-<<<<<<< HEAD
-      <div id="screenTipPopup"
-        class="hidden fixed z-50 max-w-[92vw] rounded-lg bg-amber-50/95 dark:bg-slate-800/95 backdrop-blur-xs border border-amber-300 dark:border-slate-600 shadow-lg px-3 py-2 text-xs font-mono text-slate-800 dark:text-slate-100 pointer-events-none">
-=======
-      <div
-        id="screenTipPopup"
-        class="hidden fixed z-50 max-w-[92vw] rounded-lg bg-amber-50/95 dark:bg-slate-800/95 backdrop-blur-xs border border-amber-300 dark:border-slate-600 shadow-lg px-3 py-2 text-xs font-mono text-slate-800 dark:text-slate-100 pointer-events-none"
-      >
->>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
-        <div id="screenTipSyntax" class="leading-relaxed"></div>
-        <div id="screenTipDesc" class="mt-1 font-sans text-[11px] text-slate-600 dark:text-slate-300"></div>
-      </div>
-
-      <!-- Prominent Floating Toast Notification for Check Answer Feedback -->
-<<<<<<< HEAD
-      <div id="resultToastPopup"
-        class="hidden fixed bottom-6 right-6 z-50 w-96 max-w-[92vw] rounded-2xl shadow-2xl border p-4 transition-all duration-200 backdrop-blur-md">
-=======
-      <div
-        id="resultToastPopup"
-        class="hidden fixed bottom-6 right-6 z-50 w-96 max-w-[92vw] rounded-2xl shadow-2xl border p-4 transition-all duration-200 backdrop-blur-md"
-      >
->>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
-        <div class="flex items-start gap-3">
-          <div id="resultToastIconWrap" class="w-9 h-9 rounded-xl flex items-center justify-center shrink-0">
-            <i id="resultToastIcon" data-lucide="check-circle-2" class="w-5 h-5"></i>
-          </div>
-          <div class="flex-1 min-w-0">
-            <div class="flex items-center justify-between gap-2">
-              <h4 id="resultToastTitle" class="text-sm font-bold tracking-tight">Answer Checked</h4>
-<<<<<<< HEAD
-              <button id="closeResultToastBtn" type="button"
-                class="p-1 rounded-lg opacity-60 hover:opacity-100 transition-opacity" title="Dismiss">
-=======
-              <button
-                id="closeResultToastBtn"
-                type="button"
-                class="p-1 rounded-lg opacity-60 hover:opacity-100 transition-opacity"
-                title="Dismiss"
-              >
->>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
-                <i data-lucide="x" class="w-4 h-4"></i>
-              </button>
+          <!-- Excel Bottom Status Bar -->
+          <div
+            class="px-4 py-2 bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500 dark:text-slate-400">
+            <div class="flex flex-wrap items-center gap-3">
+              <span class="font-semibold text-excel-700 dark:text-emerald-400">READY</span>
+              <span>Double-click cell to edit &bull; Drag ranges &bull; Drag corner handle to auto-fill &bull; Ctrl+C/V
+                &bull; Ctrl+Z/Y</span>
             </div>
-            <p id="resultToastBody" class="mt-1 text-xs leading-relaxed break-words"></p>
-            <div id="resultToastActions" class="hidden mt-3 flex items-center gap-2">
-<<<<<<< HEAD
-              <button id="toastNextStageBtn" type="button"
-                class="px-3 py-1.5 rounded-lg text-xs font-bold bg-excel-600 hover:bg-excel-700 text-white shadow-xs transition-colors">
-                Next Stage &rarr;
-              </button>
-              <button id="toastNextFormulaBtn" type="button"
-                class="px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-800 hover:bg-slate-700 text-white shadow-xs transition-colors">
-=======
-              <button
-                id="toastNextStageBtn"
-                type="button"
-                class="px-3 py-1.5 rounded-lg text-xs font-bold bg-excel-600 hover:bg-excel-700 text-white shadow-xs transition-colors"
-              >
-                Next Stage &rarr;
-              </button>
-              <button
-                id="toastNextFormulaBtn"
-                type="button"
-                class="px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-800 hover:bg-slate-700 text-white shadow-xs transition-colors"
-              >
->>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
-                Next Formula &rarr;
-              </button>
+            <div id="statusBarStats" class="font-mono font-medium text-slate-600 dark:text-slate-300">
+              <!-- Live Sum / Count stats -->
             </div>
           </div>
-        </div>
-      </div>
-    </section>
-  </main>
+          </div>
 
-<<<<<<< HEAD
-=======
-  <!-- ==================== FOOTER ==================== -->
-  <footer class="mt-auto border-t border-slate-200 dark:border-slate-800 bg-white/70 dark:bg-slate-900/70 backdrop-blur-md py-3.5 px-4 sm:px-6">
-    <div class="max-w-[1600px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500 dark:text-slate-400">
-      <div class="flex items-center gap-2">
-        <img src="assets/images/logo-icon.png" alt="Excel Formula Mastery Lab" class="w-4 h-4 object-contain" />
-        <span class="font-semibold text-slate-700 dark:text-slate-200">Excel Formula Mastery Lab</span>
-        <span class="text-slate-300 dark:text-slate-700">&bull;</span>
-        <span>Basic, Mid &amp; Advanced Formula Curriculum</span>
-      </div>
-      <div class="flex items-center gap-3 text-[11px]">
-        <span>Powered by HyperFormula &amp; SheetJS</span>
-        <span class="text-slate-300 dark:text-slate-700">&bull;</span>
-        <span class="text-emerald-600 dark:text-emerald-400 font-medium">81-Formula Curriculum</span>
-      </div>
-    </div>
-  </footer>
+          <!-- Floating Excel Function Autocomplete Popup -->
+          <div id="acPopup"
+            class="hidden fixed z-50 w-80 max-w-[92vw] rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-2xl overflow-hidden">
+            <div
+              class="px-3 py-1.5 bg-slate-100 dark:bg-slate-800 border-b border-slate-200 dark:border-slate-700 flex items-center justify-between text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+              =======
+              <!-- Excel Bottom Status Bar -->
+              <div
+                class="px-4 py-2 bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500 dark:text-slate-400">
+                <div class="flex flex-wrap items-center gap-3">
+                  <span class="font-semibold text-excel-700 dark:text-emerald-400">READY</span>
+                  <span>Double-click cell to edit &bull; Drag ranges &bull; Drag corner handle to auto-fill &bull;
+                    Ctrl+C/V &bull; Ctrl+Z/Y</span>
+                </div>
+                <div id="statusBarStats" class="font-mono font-medium text-slate-600 dark:text-slate-300">
+                  <!-- Live Sum / Count stats -->
+                </div>
+              </div>
+            </div>
 
->>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
-  <!-- ==================== APPLICATION SCRIPTS ==================== -->
-  <script src="assets/js/curriculum-data.js"></script>
-  <script src="assets/js/state.js"></script>
-  <script src="assets/js/dom.js"></script>
-  <script src="assets/js/helpers.js"></script>
-  <script src="assets/js/engine.js"></script>
-  <script src="assets/js/grid.js"></script>
-  <script src="assets/js/autocomplete.js"></script>
-  <script src="assets/js/shortcuts.js"></script>
-  <script src="assets/js/validator.js"></script>
-  <script src="assets/js/navigation.js"></script>
-  <script src="assets/js/events.js"></script>
-  <script src="assets/js/app.js"></script>
-</body>
-<<<<<<< HEAD
+            <!-- Floating Excel Function Autocomplete Popup -->
+            <div id="acPopup"
+              class="hidden fixed z-50 w-80 max-w-[92vw] rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-2xl overflow-hidden">
+              <div
+                class="px-3 py-1.5 bg-slate-100 dark:bg-slate-800 border-b border-slate-200 dark:border-slate-700 flex items-center justify-between text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                >>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
+                <span>Excel Functions</span>
+                <span>Click or Tab</span>
+              </div>
+              <div id="acList" class="max-h-48 overflow-y-auto divide-y divide-slate-100 dark:divide-slate-800">
+                <!-- Matching function rows -->
+              </div>
+              <<<<<<< HEAD <div id="acDescription"
+                class="px-3 py-2 bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 text-[11px] text-slate-600 dark:text-slate-300 leading-snug">
+                =======
+                <div id="acDescription"
+                  class="px-3 py-2 bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 text-[11px] text-slate-600 dark:text-slate-300 leading-snug">
+                  >>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
+                  <!-- Function description -->
+                </div>
+            </div>
 
-</html>
-=======
+            <!-- Floating Excel Parameter ScreenTip -->
+            <<<<<<< HEAD <div id="screenTipPopup"
+              class="hidden fixed z-50 max-w-[92vw] rounded-lg bg-amber-50/95 dark:bg-slate-800/95 backdrop-blur-xs border border-amber-300 dark:border-slate-600 shadow-lg px-3 py-2 text-xs font-mono text-slate-800 dark:text-slate-100 pointer-events-none">
+              =======
+              <div id="screenTipPopup"
+                class="hidden fixed z-50 max-w-[92vw] rounded-lg bg-amber-50/95 dark:bg-slate-800/95 backdrop-blur-xs border border-amber-300 dark:border-slate-600 shadow-lg px-3 py-2 text-xs font-mono text-slate-800 dark:text-slate-100 pointer-events-none">
+                >>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
+                <div id="screenTipSyntax" class="leading-relaxed"></div>
+                <div id="screenTipDesc" class="mt-1 font-sans text-[11px] text-slate-600 dark:text-slate-300"></div>
+              </div>
+
+              <!-- Prominent Floating Toast Notification for Check Answer Feedback -->
+              <<<<<<< HEAD <div id="resultToastPopup"
+                class="hidden fixed bottom-6 right-6 z-50 w-96 max-w-[92vw] rounded-2xl shadow-2xl border p-4 transition-all duration-200 backdrop-blur-md">
+                =======
+                <div id="resultToastPopup"
+                  class="hidden fixed bottom-6 right-6 z-50 w-96 max-w-[92vw] rounded-2xl shadow-2xl border p-4 transition-all duration-200 backdrop-blur-md">
+                  >>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
+                  <div class="flex items-start gap-3">
+                    <div id="resultToastIconWrap" class="w-9 h-9 rounded-xl flex items-center justify-center shrink-0">
+                      <i id="resultToastIcon" data-lucide="check-circle-2" class="w-5 h-5"></i>
+                    </div>
+                    <div class="flex-1 min-w-0">
+                      <div class="flex items-center justify-between gap-2">
+                        <h4 id="resultToastTitle" class="text-sm font-bold tracking-tight">Answer Checked</h4>
+                        <<<<<<< HEAD <button id="closeResultToastBtn" type="button"
+                          class="p-1 rounded-lg opacity-60 hover:opacity-100 transition-opacity" title="Dismiss">
+                          =======
+                          <button id="closeResultToastBtn" type="button"
+                            class="p-1 rounded-lg opacity-60 hover:opacity-100 transition-opacity" title="Dismiss">
+                            >>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
+                            <i data-lucide="x" class="w-4 h-4"></i>
+                          </button>
+                      </div>
+                      <p id="resultToastBody" class="mt-1 text-xs leading-relaxed break-words"></p>
+                      <div id="resultToastActions" class="hidden mt-3 flex items-center gap-2">
+                        <<<<<<< HEAD <button id="toastNextStageBtn" type="button"
+                          class="px-3 py-1.5 rounded-lg text-xs font-bold bg-excel-600 hover:bg-excel-700 text-white shadow-xs transition-colors">
+                          Next Stage &rarr;
+                          </button>
+                          <button id="toastNextFormulaBtn" type="button"
+                            class="px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-800 hover:bg-slate-700 text-white shadow-xs transition-colors">
+                            =======
+                            <button id="toastNextStageBtn" type="button"
+                              class="px-3 py-1.5 rounded-lg text-xs font-bold bg-excel-600 hover:bg-excel-700 text-white shadow-xs transition-colors">
+                              Next Stage &rarr;
+                            </button>
+                            <button id="toastNextFormulaBtn" type="button"
+                              class="px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-800 hover:bg-slate-700 text-white shadow-xs transition-colors">
+                              >>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
+                              Next Formula &rarr;
+                            </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                </section>
+                </main>
+
+                <<<<<<< HEAD=======<!--====================FOOTER====================-->
+                  <footer
+                    class="mt-auto border-t border-slate-200 dark:border-slate-800 bg-white/70 dark:bg-slate-900/70 backdrop-blur-md py-3.5 px-4 sm:px-6">
+                    <div
+                      class="max-w-[1600px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500 dark:text-slate-400">
+                      <div class="flex items-center gap-2">
+                        <img src="assets/images/logo-icon.png" alt="Excel Formula Mastery Lab"
+                          class="w-4 h-4 object-contain" />
+                        <span class="font-semibold text-slate-700 dark:text-slate-200">Excel Formula Mastery Lab</span>
+                        <span class="text-slate-300 dark:text-slate-700">&bull;</span>
+                        <span>Basic, Mid &amp; Advanced Formula Curriculum</span>
+                      </div>
+                      <div class="flex items-center gap-3 text-[11px]">
+                        <span>Powered by HyperFormula &amp; SheetJS</span>
+                        <span class="text-slate-300 dark:text-slate-700">&bull;</span>
+                        <span class="text-emerald-600 dark:text-emerald-400 font-medium">81-Formula Curriculum</span>
+                      </div>
+                    </div>
+                  </footer>
+
+                  >>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
+                  <!-- ==================== APPLICATION SCRIPTS ==================== -->
+                  <script src="assets/js/curriculum-data.js"></script>
+                  <script src="assets/js/state.js"></script>
+                  <script src="assets/js/dom.js"></script>
+                  <script src="assets/js/helpers.js"></script>
+                  <script src="assets/js/engine.js"></script>
+                  <script src="assets/js/grid.js"></script>
+                  <script src="assets/js/autocomplete.js"></script>
+                  <script src="assets/js/shortcuts.js"></script>
+                  <script src="assets/js/validator.js"></script>
+                  <script src="assets/js/navigation.js"></script>
+                  <script src="assets/js/events.js"></script>
+                  <script src="assets/js/app.js"></script>
+                  </body>
+                  <<<<<<< HEAD </html>
+                    =======
+
 </html>
 >>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
