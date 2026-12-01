@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 function setActiveView(viewName) {
   state.currentView = viewName;
   if (el.frontPageView) el.frontPageView.classList.toggle('hidden', viewName !== 'home');
@@ -269,6 +270,8 @@ function renderHistoryView() {
   });
 }
 
+=======
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
 // =========================================================================
 // 10. UI NAVIGATION & EXERCISE LOADING
 // =========================================================================
@@ -301,7 +304,10 @@ function renderTierTabs() {
       state.activeTier = btn.getAttribute('data-tier');
       state.activeCategory = 'All';
       state.searchQuery = '';
+<<<<<<< HEAD
       state.activeStage = 1;
+=======
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       if (el.formulaSearchInput) el.formulaSearchInput.value = '';
       const list = getFilteredExercises();
       if (list.length > 0) state.activeExerciseId = list[0].id;
@@ -324,7 +330,12 @@ function renderFormulaChipsAndDropdown() {
     el.categorySelect.innerHTML = categories
       .map(
         (c) =>
+<<<<<<< HEAD
           `<option value="${c}" ${c === state.activeCategory ? 'selected' : ''}>${c === 'All' ? `All Categories (${tierExercises.length})` : c
+=======
+          `<option value="${c}" ${c === state.activeCategory ? 'selected' : ''}>${
+            c === 'All' ? `All Categories (${tierExercises.length})` : c
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
           }</option>`
       )
       .join('');
@@ -357,11 +368,14 @@ function renderFormulaChipsAndDropdown() {
   }
 
   const curIdx = filtered.findIndex((e) => e.id === current.id);
+<<<<<<< HEAD
   if (el.formulaQuickSelect) {
     el.formulaQuickSelect.innerHTML = filtered
       .map((ex) => `<option value="${ex.id}" ${ex.id === current.id ? 'selected' : ''}>${ex.id}</option>`)
       .join('');
   }
+=======
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   if (el.formulaIndexCounter) {
     el.formulaIndexCounter.textContent =
       filtered.length > 0 ? `Formula ${Math.max(1, curIdx + 1)} of ${filtered.length}` : '0 of 0';
@@ -401,11 +415,19 @@ function renderStageSwitcher() {
     const checkmark = isDone ? ' ✓' : '';
 
     if (isCurrent) {
+<<<<<<< HEAD
       btn.className = 'py-1.5 px-2 rounded-full text-xs font-bold transition-all text-center bg-[#107c41] text-white shadow-xs';
     } else if (isDone) {
       btn.className = 'py-1.5 px-2 rounded-full text-xs font-bold transition-all text-center bg-emerald-50 dark:bg-emerald-950/60 text-excel-700 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-700 hover:border-excel-500';
     } else {
       btn.className = 'py-1.5 px-2 rounded-full text-xs font-bold transition-all text-center text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/50 dark:hover:bg-slate-700/50';
+=======
+      btn.className = 'py-1.5 px-2 rounded-lg text-xs font-bold transition-all text-center bg-excel-600 text-white shadow-xs';
+    } else if (isDone) {
+      btn.className = 'py-1.5 px-2 rounded-lg text-xs font-bold transition-all text-center bg-emerald-50 dark:bg-emerald-950/60 text-excel-700 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-700 hover:border-excel-500';
+    } else {
+      btn.className = 'py-1.5 px-2 rounded-lg text-xs font-bold transition-all text-center text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/50 dark:hover:bg-slate-700/50';
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     }
     btn.textContent = `${s}: ${['Normal', 'Medium', 'Hard'][s - 1]}${checkmark}`;
   });
@@ -424,6 +446,7 @@ function updateProgressAndBadges() {
   const doneStages = state.completedStages.size;
   el.progressCountText.textContent = `${doneFormulas} / ${totalFormulas} Mastered (${doneStages}/${totalStages} Stages)`;
   el.progressBarFill.style.width = `${Math.round((doneStages / totalStages) * 100)}%`;
+<<<<<<< HEAD
 }
 
 function getExerciseTargetLabel(ex) {
@@ -459,11 +482,22 @@ function renderProblemStatement(ex) {
   if (el.problemExpectedOutcome) {
     el.problemExpectedOutcome.textContent = formatExpectedOutcomeSummary(ex);
   }
+=======
+
+  const ex = getCurrentExercise();
+  const curStage = state.activeStage || 1;
+  const stageSolved = state.completedStages.has(`${ex.id}_${curStage}`);
+  el.solvedStatusBadge.textContent = stageSolved ? `Stage ${curStage} Solved ✓` : `Stage ${curStage} In Progress`;
+  el.solvedStatusBadge.className = stageSolved
+    ? 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300'
+    : 'text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400';
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
 }
 
 function renderStepByStepExplanation(ex) {
   if (!el.exerciseStepExplanation) return;
   const stageNum = state.activeStage || 1;
+<<<<<<< HEAD
   const isStageSolved =
     state.activeTier !== 'Sandbox' && state.completedStages.has(`${ex.id}_${stageNum}`);
 
@@ -477,6 +511,8 @@ function renderStepByStepExplanation(ex) {
     return;
   }
 
+=======
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   const sol = ex.solution || '';
   const targetA1 = ex.target ? cellCoordsToA1(ex.target.row, ex.target.col) : 'target cell';
   const expectedVal = formatDisplayValue(ex.expected !== undefined ? ex.expected : '');
@@ -495,8 +531,12 @@ function renderStepByStepExplanation(ex) {
   } else {
     // Structural pattern analysis
     const fnId = ex.id;
+<<<<<<< HEAD
     const rawPrompt = ex.problemStatement || ex.task || '';
     const cleanTask = rawPrompt.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+=======
+    const cleanTask = ex.task ? ex.task.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim() : '';
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
 
     if (stageNum === 1) {
       steps = [
@@ -576,6 +616,7 @@ function renderStepByStepExplanation(ex) {
     } else if (fnId === 'VLOOKUP') {
       if (stageNum === 1) {
         steps = [
+<<<<<<< HEAD
           { title: 'Step 1: Lookup Search Key', desc: `Select cell <strong>G2</strong>. <strong>F2</strong> holds the Emp ID to search in the employee directory.` },
           { title: 'Step 2: Table Array & Column Index', desc: `Table <code>$A$2:$D$6</code> holds Emp ID, Name, Department, and Salary. Index <code>4</code> returns Column 4 (Salary).` },
           { title: 'Step 3: Exact Match Mode & Fill', desc: `<code>FALSE</code> guarantees exact matching. Drag down through <strong>G4</strong> to populate all salaries.` }
@@ -591,6 +632,23 @@ function renderStepByStepExplanation(ex) {
           { title: 'Step 1: Order Valuation Lookup', desc: `<code>VLOOKUP(B2, $B$11:$D$15, 2, FALSE) * C2</code> calculates the order subtotal for recognized products.` },
           { title: 'Step 2: Error Shielding with IFNA', desc: `Wrap in <code>IFNA(..., 0)</code> to catch uncatalogued products like <em>Custom Integration</em> without raising an <code>#N/A</code> error.` },
           { title: 'Step 3: Clean Audit Output', desc: `Valid items output their total amount; missing items safely evaluate to <strong>0</strong> across <strong>D2:D5</strong>.` }
+=======
+          { title: 'Step 1: Lookup Search Key', desc: `Select cell <strong>D2</strong>. <strong>B2</strong> is the lookup SKU/product to search in the catalog.` },
+          { title: 'Step 2: Table Array & Column Index', desc: `Table <code>$A$10:$D$14</code> holds the catalog. Index <code>3</code> directs the lookup to return Column 3 (Unit Price).` },
+          { title: 'Step 3: Exact Match Mode', desc: `<code>FALSE</code> guarantees exact matching, returning the exact mapped unit price from the table.` }
+        ];
+      } else if (stageNum === 2) {
+        steps = [
+          { title: 'Step 1: Lookup Unit Rate', desc: `<code>VLOOKUP(B2, $A$10:$D$14, 3, FALSE)</code> looks up the item price from the rate card.` },
+          { title: 'Step 2: Multiply by Quantity', desc: `Multiplies the retrieved rate by quantity ordered in column C: <code>* C2</code>.` },
+          { title: 'Step 3: Auto-Fill Order Total', desc: `Drag-fill the formula down across all order lines to calculate total line item billing.` }
+        ];
+      } else if (stageNum === 3) {
+        steps = [
+          { title: 'Step 1: Order Valuation Lookup', desc: `<code>VLOOKUP(B2, $A$10:$D$14, 3, FALSE) * C2</code> calculates the order subtotal for recognized SKUs.` },
+          { title: 'Step 2: Error Shielding with IFNA', desc: `Wrap in <code>IFNA(..., 0)</code> to catch missing, decommissioned, or unrecognized SKUs without raising an <code>#N/A</code> error.` },
+          { title: 'Step 3: Clean Audit Output', desc: `Valid items output their total amount; missing items safely evaluate to <strong>0</strong>.` }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         ];
       }
     } else if (fnId === 'IF') {
@@ -689,19 +747,37 @@ function loadCurrentExercise() {
   updateProgressAndBadges();
 
   const ex = getCurrentExercise();
+<<<<<<< HEAD
   if (ex && ex.tier !== 'Sandbox') {
     state.lastVisited = { tier: state.activeTier, exerciseId: ex.id, stage: state.activeStage || 1 };
     savePersistedProgress();
   }
   el.tierPillBadge.textContent = ex.tier.toUpperCase();
+=======
+  el.tierPillBadge.textContent = ex.tier.toUpperCase();
+  el.categoryPillBadge.textContent = ex.category;
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   el.exerciseHeading.textContent = ex.id;
   el.exerciseExplanation.textContent = ex.explanation;
   el.exerciseSyntaxCode.textContent = ex.syntax;
   el.exerciseExampleCode.textContent = ex.example;
+<<<<<<< HEAD
   el.solutionFormulaText.textContent = ex.solution;
   el.workbookTitleBadge.textContent = `${ex.tier}_${ex.id}_Stage${state.activeStage || 1}.xlsx`;
 
   renderProblemStatement(ex);
+=======
+  el.targetCellBadge.textContent =
+    ex.tier === 'Sandbox'
+      ? 'Open Grid'
+      : ex.fillRange
+      ? `Target: ${cellCoordsToA1(ex.fillRange.rMin, ex.fillRange.cMin)}:${cellCoordsToA1(ex.fillRange.rMax, ex.fillRange.cMax)}`
+      : `Target: ${cellCoordsToA1(ex.target.row, ex.target.col)}`;
+  el.exerciseTaskHtml.innerHTML = ex.task;
+  el.solutionFormulaText.textContent = ex.solution;
+  el.workbookTitleBadge.textContent = `${ex.tier}_${ex.id}_Stage${state.activeStage || 1}.xlsx`;
+
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   renderStepByStepExplanation(ex);
 
   // Prepare clean dataset and ensure target cell / fill column is empty

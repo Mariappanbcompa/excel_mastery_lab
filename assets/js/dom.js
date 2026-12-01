@@ -2,6 +2,7 @@
 // 3. DOM REFERENCES
 // =========================================================================
 const el = {
+<<<<<<< HEAD
   navHomeBtn: document.getElementById('navHomeBtn'),
   navLabBtn: document.getElementById('navLabBtn'),
   navHistoryBtn: document.getElementById('navHistoryBtn'),
@@ -27,14 +28,22 @@ const el = {
   historyListContainer: document.getElementById('historyListContainer'),
 
   headerProgressBadge: document.getElementById('headerProgressBadge'),
+=======
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   tierTabsNav: document.getElementById('tierTabsNav'),
   progressCountText: document.getElementById('progressCountText'),
   progressBarFill: document.getElementById('progressBarFill'),
   themeToggleBtn: document.getElementById('themeToggleBtn'),
 
   tierPillBadge: document.getElementById('tierPillBadge'),
+<<<<<<< HEAD
   formulaSearchInput: document.getElementById('formulaSearchInput'),
   formulaQuickSelect: document.getElementById('formulaQuickSelect'),
+=======
+  categoryPillBadge: document.getElementById('categoryPillBadge'),
+  solvedStatusBadge: document.getElementById('solvedStatusBadge'),
+  formulaSearchInput: document.getElementById('formulaSearchInput'),
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   categorySelect: document.getElementById('categorySelect'),
   formulaChipsContainer: document.getElementById('formulaChipsContainer'),
   prevFormulaBtn: document.getElementById('prevFormulaBtn'),
@@ -45,6 +54,11 @@ const el = {
   exerciseExplanation: document.getElementById('exerciseExplanation'),
   exerciseSyntaxCode: document.getElementById('exerciseSyntaxCode'),
   exerciseExampleCode: document.getElementById('exerciseExampleCode'),
+<<<<<<< HEAD
+=======
+  targetCellBadge: document.getElementById('targetCellBadge'),
+  exerciseTaskHtml: document.getElementById('exerciseTaskHtml'),
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
 
   // 3-Stage Difficulty Switcher
   stageProgressBadge: document.getElementById('stageProgressBadge'),
@@ -54,6 +68,7 @@ const el = {
   stageBtn2: document.getElementById('stageBtn2'),
   stageBtn3: document.getElementById('stageBtn3'),
 
+<<<<<<< HEAD
   // Problem Statement & Step-by-Step Explanation
   problemStatementSection: document.getElementById('problemStatementSection'),
   problemTargetBadge: document.getElementById('problemTargetBadge'),
@@ -61,6 +76,9 @@ const el = {
   problemExpectedRow: document.getElementById('problemExpectedRow'),
   problemExpectedOutcome: document.getElementById('problemExpectedOutcome'),
   stepExplanationSection: document.getElementById('stepExplanationSection'),
+=======
+  // Step-by-Step Explanation
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   exerciseStepExplanation: document.getElementById('exerciseStepExplanation'),
   stepFormulaBadge: document.getElementById('stepFormulaBadge'),
 

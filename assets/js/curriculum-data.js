@@ -284,7 +284,11 @@ const ALL_EXERCISES = [
     "syntax": "=SUM(number1, [number2], ...)",
     "example": "=SUM(A1:A10)",
     "explanation": "Quarterly P&L Rollup: Adds numeric ranges and subtracts returns to calculate net revenue.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>SUM</code> in cell <strong>F7</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>F7</strong>, calculate total Net Revenue by summing Gross Revenue (<strong>D2:D6</strong>) and subtracting Returns (<strong>E2:E6</strong>) using <code>=SUM(D2:D6) - SUM(E2:E6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 6,
       "col": 5
@@ -353,7 +357,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Pure, direct single-function usage to sum numbers across a range.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>SUM</code> in cell <strong>F7</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>F7</strong>, calculate total Revenue across <strong>F2:F6</strong> using <code>=SUM(F2:F6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 6,
           "col": 5
@@ -431,14 +439,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>F7</strong>, calculate the total <strong>Revenue</strong> across orders <strong>F2:F6</strong>.",
         "expectedOutcome": "26,000"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Quarterly P&L Rollup: Sum regional gross revenue blocks and subtract returns.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>SUM</code> in cell <strong>F7</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>F7</strong>, calculate total Net Revenue by summing Gross Revenue (<strong>D2:D6</strong>) and subtracting Returns (<strong>E2:E6</strong>) using <code>=SUM(D2:D6) - SUM(E2:E6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 6,
           "col": 5
@@ -502,14 +518,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>F7</strong>, calculate total <strong>Net Revenue</strong> by summing Gross Revenue (<strong>D2:D6</strong>) and subtracting total Returns (<strong>E2:E6</strong>).",
         "expectedOutcome": "24,750"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Rolling Trailing Total: Combine SUM, OFFSET, and COUNTA to dynamically sum the latest 3 recorded months.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>SUM</code> in cell <strong>E2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>E2</strong>, dynamically sum the latest 3 recorded months (Apr-Jun) using <code>=SUM(OFFSET(B1, COUNTA(B2:B7)-2, 0, 3, 1))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 4
@@ -566,6 +590,7 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>E2</strong>, dynamically sum the latest 3 recorded months (Apr–Jun) in <strong>B2:B7</strong> by combining <code>SUM</code> with <code>OFFSET</code> (anchored at <strong>B1</strong>) and <code>COUNTA</code> so the window shifts automatically as months are added.",
         "expectedOutcome": "66,000"
@@ -573,6 +598,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>F7</strong>, calculate total <strong>Net Revenue</strong> by summing Gross Revenue (<strong>D2:D6</strong>) and subtracting total Returns (<strong>E2:E6</strong>).",
     "expectedOutcome": "24,750"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "ROUND",
@@ -585,7 +615,11 @@ const ALL_EXERCISES = [
     "syntax": "=ROUND(number, num_digits)",
     "example": "=ROUND(A1, 2)",
     "explanation": "GST & Invoice Rounding: Computes 18% GST tax on subtotals and rounds to 2 decimal places.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>ROUND</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>C2</strong>, calculate 18% GST on Subtotal <strong>B2</strong> rounded to 2 decimal places using <code>=ROUND(B2 * 0.18, 2)</code>, then drag the fill handle down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 2
@@ -629,7 +663,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of ROUND.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>ROUND</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, apply <code>ROUND</code> directly using <code>=ROUND(B2 * 0.18, 2)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -668,14 +706,22 @@ const ALL_EXERCISES = [
             2108.99,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, calculate <strong>18% GST</strong> (<code>0.18</code>) on the Subtotal in <strong>B2</strong> rounded to <strong>2 decimal places</strong>, then drag the fill handle down through <strong>C4</strong>.",
         "expectedOutcome": "224.22 (C2:C4 → 224.22, 160.98, 379.62)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "GST & Invoice Rounding: Computes 18% GST tax on subtotals and rounds to 2 decimal places.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>ROUND</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, calculate 18% GST on Subtotal <strong>B2</strong> rounded to 2 decimal places using <code>=ROUND(B2 * 0.18, 2)</code>, then drag the fill handle down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -714,14 +760,22 @@ const ALL_EXERCISES = [
             2108.99,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, calculate <strong>18% GST</strong> (<code>0.18</code>) on the Subtotal in <strong>B2</strong> rounded to <strong>2 decimal places</strong>, then drag the fill handle down through <strong>C4</strong>.",
         "expectedOutcome": "224.22 (C2:C4 → 224.22, 160.98, 379.62)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using ROUND.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>ROUND</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, calculate 18% GST on Subtotal <strong>B2</strong> rounded to 2 decimal places using <code>=ROUND(B2 * 0.18, 2)</code>, then drag the fill handle down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -760,6 +814,7 @@ const ALL_EXERCISES = [
             2108.99,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, calculate <strong>18% GST</strong> (<code>0.18</code>) on the Subtotal in <strong>B2</strong> rounded to <strong>2 decimal places</strong>, then drag the fill handle down through <strong>C4</strong>.",
         "expectedOutcome": "224.22 (C2:C4 → 224.22, 160.98, 379.62)"
@@ -767,6 +822,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>C2</strong>, calculate <strong>18% GST</strong> (<code>0.18</code>) on the Subtotal in <strong>B2</strong> rounded to <strong>2 decimal places</strong>, then drag the fill handle down through <strong>C4</strong>.",
     "expectedOutcome": "224.22 (C2:C4 → 224.22, 160.98, 379.62)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "RAND",
@@ -776,7 +836,11 @@ const ALL_EXERCISES = [
     "syntax": "=RAND()",
     "example": "=RAND()",
     "explanation": "A/B Test Traffic Splitter: Uses evenly distributed random decimals to assign variants 50/50.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>RAND</code> in cell <strong>C2</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>C2</strong>, assign incoming leads randomly to <code>\"Group A\"</code> or <code>\"Group B\"</code> based on a 50% split using <code>=IF(RAND()&lt;0.5, \"Group A\", \"Group B\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 2
@@ -799,7 +863,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of RAND.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>RAND</code> in cell <strong>C2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, apply <code>RAND</code> directly using <code>=IF(RAND()<0.5, \"Group A\", \"Group B\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -817,14 +885,22 @@ const ALL_EXERCISES = [
             "Search Ads",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, assign the lead randomly to <code>\"Group A\"</code> or <code>\"Group B\"</code> using a 50/50 split (<code>RAND() &lt; 0.5</code>).",
         "expectedOutcome": "\"Group A\" or \"Group B\""
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "A/B Test Traffic Splitter: Uses evenly distributed random decimals to assign variants 50/50.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>RAND</code> in cell <strong>C2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, assign incoming leads randomly to <code>\"Group A\"</code> or <code>\"Group B\"</code> based on a 50% split using <code>=IF(RAND()&lt;0.5, \"Group A\", \"Group B\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -842,14 +918,22 @@ const ALL_EXERCISES = [
             "Search Ads",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, assign the lead randomly to <code>\"Group A\"</code> or <code>\"Group B\"</code> using a 50/50 split (<code>RAND() &lt; 0.5</code>).",
         "expectedOutcome": "\"Group A\" or \"Group B\""
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using RAND.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>RAND</code> in cell <strong>C2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, assign incoming leads randomly to <code>\"Group A\"</code> or <code>\"Group B\"</code> based on a 50% split using <code>=IF(RAND()&lt;0.5, \"Group A\", \"Group B\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -867,6 +951,7 @@ const ALL_EXERCISES = [
             "Search Ads",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, assign the lead randomly to <code>\"Group A\"</code> or <code>\"Group B\"</code> using a 50/50 split (<code>RAND() &lt; 0.5</code>).",
         "expectedOutcome": "\"Group A\" or \"Group B\""
@@ -874,6 +959,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>C2</strong>, assign the lead randomly to <code>\"Group A\"</code> or <code>\"Group B\"</code> using a 50/50 split (<code>RAND() &lt; 0.5</code>).",
     "expectedOutcome": "\"Group A\" or \"Group B\""
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "RANDBETWEEN",
@@ -886,7 +976,11 @@ const ALL_EXERCISES = [
     "syntax": "=RANDBETWEEN(bottom, top)",
     "example": "=RANDBETWEEN(1, 100)",
     "explanation": "Dynamic 6-Digit OTP Generator: Produces a random security verification code with an auth prefix.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>RANDBETWEEN</code> in cell <strong>B2</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>B2</strong>, generate a random 6-digit verification code prefixed with <code>\"OTP-\"</code> using <code>=\"OTP-\" &amp; RANDBETWEEN(100000, 999999)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 1
@@ -907,7 +1001,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of RANDBETWEEN.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>RANDBETWEEN</code> in cell <strong>B2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, apply <code>RANDBETWEEN</code> directly using <code>=\"OTP-\" & RANDBETWEEN(100000, 999999)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -923,14 +1021,22 @@ const ALL_EXERCISES = [
             "USR-9021",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, generate a random 6-digit security token between <strong>100000</strong> and <strong>999999</strong> prefixed with <code>\"OTP-\"</code>.",
         "expectedOutcome": "\"OTP-XXXXXX\" (6-digit code)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Dynamic 6-Digit OTP Generator: Produces a random security verification code with an auth prefix.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>RANDBETWEEN</code> in cell <strong>B2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, generate a random 6-digit verification code prefixed with <code>\"OTP-\"</code> using <code>=\"OTP-\" &amp; RANDBETWEEN(100000, 999999)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -946,14 +1052,22 @@ const ALL_EXERCISES = [
             "USR-9021",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, generate a random 6-digit security token between <strong>100000</strong> and <strong>999999</strong> prefixed with <code>\"OTP-\"</code>.",
         "expectedOutcome": "\"OTP-XXXXXX\" (6-digit code)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using RANDBETWEEN.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>RANDBETWEEN</code> in cell <strong>B2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, generate a random 6-digit verification code prefixed with <code>\"OTP-\"</code> using <code>=\"OTP-\" &amp; RANDBETWEEN(100000, 999999)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -969,6 +1083,7 @@ const ALL_EXERCISES = [
             "USR-9021",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, generate a random 6-digit security token between <strong>100000</strong> and <strong>999999</strong> prefixed with <code>\"OTP-\"</code>.",
         "expectedOutcome": "\"OTP-XXXXXX\" (6-digit code)"
@@ -976,6 +1091,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>B2</strong>, generate a random 6-digit security token between <strong>100000</strong> and <strong>999999</strong> prefixed with <code>\"OTP-\"</code>.",
     "expectedOutcome": "\"OTP-XXXXXX\" (6-digit code)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "ROW",
@@ -987,7 +1107,11 @@ const ALL_EXERCISES = [
     "syntax": "=ROW([reference])",
     "example": "=ROW(A1)",
     "explanation": "Dynamic Auto-Numbered Invoice S.No: Generates serial line items (1, 2, 3...) robust against deletions.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>ROW</code> in cell <strong>A2</strong>, drag the fill handle down to <strong>A5</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>A2</strong>, generate an auto-incrementing serial number starting at 1 using <code>=ROW(A2) - ROW($A$1)</code>, then drag down to <strong>A5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 0
@@ -1042,7 +1166,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of ROW.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>ROW</code> in cell <strong>A2</strong>, drag the fill handle down to <strong>A5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>A2</strong>, apply <code>ROW</code> directly using <code>=ROW(A2) - ROW($A$1)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 0
@@ -1092,14 +1220,22 @@ const ALL_EXERCISES = [
             "Security Gateway",
             600
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>A2</strong>, generate a dynamic serial number starting at <strong>1</strong> using <code>ROW</code> relative to header row <strong>$A$1</strong>, then drag the fill handle down through <strong>A5</strong>.",
         "expectedOutcome": "1 (A2:A5 → 1, 2, 3, 4)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Dynamic Auto-Numbered Invoice S.No: Generates serial line items (1, 2, 3...) robust against deletions.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>ROW</code> in cell <strong>A2</strong>, drag the fill handle down to <strong>A5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>A2</strong>, generate an auto-incrementing serial number starting at 1 using <code>=ROW(A2) - ROW($A$1)</code>, then drag down to <strong>A5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 0
@@ -1149,14 +1285,22 @@ const ALL_EXERCISES = [
             "Security Gateway",
             600
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>A2</strong>, generate a dynamic serial number starting at <strong>1</strong> using <code>ROW</code> relative to header row <strong>$A$1</strong>, then drag the fill handle down through <strong>A5</strong>.",
         "expectedOutcome": "1 (A2:A5 → 1, 2, 3, 4)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using ROW.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>ROW</code> in cell <strong>A2</strong>, drag the fill handle down to <strong>A5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>A2</strong>, generate an auto-incrementing serial number starting at 1 using <code>=ROW(A2) - ROW($A$1)</code>, then drag down to <strong>A5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 0
@@ -1206,6 +1350,7 @@ const ALL_EXERCISES = [
             "Security Gateway",
             600
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>A2</strong>, generate a dynamic serial number starting at <strong>1</strong> using <code>ROW</code> relative to header row <strong>$A$1</strong>, then drag the fill handle down through <strong>A5</strong>.",
         "expectedOutcome": "1 (A2:A5 → 1, 2, 3, 4)"
@@ -1213,6 +1358,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>A2</strong>, generate a dynamic serial number starting at <strong>1</strong> using <code>ROW</code> relative to header row <strong>$A$1</strong>, then drag the fill handle down through <strong>A5</strong>.",
     "expectedOutcome": "1 (A2:A5 → 1, 2, 3, 4)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "COLUMN",
@@ -1224,7 +1374,11 @@ const ALL_EXERCISES = [
     "syntax": "=COLUMN([reference])",
     "example": "=COLUMN(A1)",
     "explanation": "Dynamic VLOOKUP Column Indexer: Automatically supplies column index numbers as formulas are copied.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>COLUMN</code> in cell <strong>B2</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>B2</strong>, dynamically look up the employee name from catalog <code>$A$10:$D$14</code> using <code>=VLOOKUP($A2, $A$10:$D$14, COLUMN(B1), FALSE)</code>, where <code>COLUMN(B1)</code> provides column index 2.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 1
@@ -1321,7 +1475,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of COLUMN.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>COLUMN</code> in cell <strong>B2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, apply <code>COLUMN</code> directly using <code>=VLOOKUP($A2, $A$10:$D$14, COLUMN(B1), FALSE)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -1413,14 +1571,22 @@ const ALL_EXERCISES = [
             "Engineering",
             105000
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, look up the employee Name for Emp ID in <strong>$A2</strong> from directory <strong>$A$10:$D$14</strong> (exact match), using <code>COLUMN(B1)</code> to supply column index 2 dynamically.",
         "expectedOutcome": "Sneha Menon"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Dynamic VLOOKUP Column Indexer: Automatically supplies column index numbers as formulas are copied.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>COLUMN</code> in cell <strong>B2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, dynamically look up the employee name from catalog <code>$A$10:$D$14</code> using <code>=VLOOKUP($A2, $A$10:$D$14, COLUMN(B1), FALSE)</code>, where <code>COLUMN(B1)</code> provides column index 2.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -1512,14 +1678,22 @@ const ALL_EXERCISES = [
             "Engineering",
             105000
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, look up the employee Name for Emp ID in <strong>$A2</strong> from directory <strong>$A$10:$D$14</strong> (exact match), using <code>COLUMN(B1)</code> to supply column index 2 dynamically.",
         "expectedOutcome": "Sneha Menon"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using COLUMN.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>COLUMN</code> in cell <strong>B2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, dynamically look up the employee name from catalog <code>$A$10:$D$14</code> using <code>=VLOOKUP($A2, $A$10:$D$14, COLUMN(B1), FALSE)</code>, where <code>COLUMN(B1)</code> provides column index 2.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -1611,6 +1785,7 @@ const ALL_EXERCISES = [
             "Engineering",
             105000
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, look up the employee Name for Emp ID in <strong>$A2</strong> from directory <strong>$A$10:$D$14</strong> (exact match), using <code>COLUMN(B1)</code> to supply column index 2 dynamically.",
         "expectedOutcome": "Sneha Menon"
@@ -1618,6 +1793,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>B2</strong>, look up the employee Name for Emp ID in <strong>$A2</strong> from directory <strong>$A$10:$D$14</strong> (exact match), using <code>COLUMN(B1)</code> to supply column index 2 dynamically.",
     "expectedOutcome": "Sneha Menon"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "IF",
@@ -1631,7 +1811,11 @@ const ALL_EXERCISES = [
     "syntax": "=IF(logical_test, value_if_true, [value_if_false])",
     "example": "=IF(A1>100, \"Bonus\", \"Standard\")",
     "explanation": "Tiered Bonus Eligibility: Awards a 10% commission bonus if Actual Sales exceed Target, else 0.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>IF</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D5</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>D2</strong>, calculate bonus: if Actual Sales (<strong>C2</strong>) exceed Target (<strong>B2</strong>), award <code>C2 * 0.10</code>, otherwise <code>0</code> using <code>=IF(C2>B2, C2*0.10, 0)</code>, then drag down to <strong>D5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 3
@@ -1686,7 +1870,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Basic conditional check to categorize revenue as High or Standard.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>IF</code> in cell <strong>H2</strong>, drag the fill handle down to <strong>H6</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>H2</strong>, output <code>\"High\"</code> if Revenue in <strong>F2</strong> is <code>&gt;= 5000</code>, else <code>\"Standard\"</code> using <code>=IF(F2>=5000, \"High\", \"Standard\")</code>, then drag down to <strong>H6</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 7
@@ -1777,14 +1965,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>H2</strong>, classify Revenue in <strong>F2</strong> as <code>\"High\"</code> if it is <code>&gt;= 5000</code>, otherwise <code>\"Standard\"</code>, then drag the fill handle down through <strong>H6</strong>.",
         "expectedOutcome": "Standard (H2:H6 → Standard, High, High, High, Standard)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Tiered Bonus Eligibility: Awards a 10% commission if Actual Sales exceed Target.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>IF</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, award 10% bonus (<code>C2 * 0.10</code>) if Actual Sales exceed Target, otherwise <code>0</code> using <code>=IF(C2>B2, C2*0.10, 0)</code>, then drag down to <strong>D5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -1834,14 +2030,22 @@ const ALL_EXERCISES = [
             60000,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, award a <strong>10%</strong> bonus on Actual Sales (<strong>C2</strong>) when Actual Sales strictly exceed Target Revenue (<strong>B2</strong>), otherwise return <strong>0</strong>, then drag down through <strong>D5</strong>.",
         "expectedOutcome": "6,500 (D2:D5 → 6,500, 0, 5,200, 0)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Nested Multi-Tier Underwriting: Evaluate Credit Score >= 720 and DTI < 0.35 with combined AND.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>IF</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, evaluate loan approval: output <code>\"Approved\"</code> only if Credit Score is <code>&gt;= 720</code> AND DTI is <code>&lt; 0.35</code>, else <code>\"Review\"</code> using <code>=IF(AND(B2>=720, C2<0.35), \"Approved\", \"Review\")</code>, then drag down to <strong>D5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -1891,6 +2095,7 @@ const ALL_EXERCISES = [
             0.33,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, evaluate loan approval: return <code>\"Approved\"</code> only when Credit Score (<strong>B2</strong>) is <code>&gt;= 720</code> AND DTI Ratio (<strong>C2</strong>) is <code>&lt; 0.35</code>, otherwise return <code>\"Review\"</code>, then drag down through <strong>D5</strong>.",
         "expectedOutcome": "Approved (D2:D5 → Approved, Review, Review, Approved)"
@@ -1898,6 +2103,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>D2</strong>, award a <strong>10%</strong> bonus on Actual Sales (<strong>C2</strong>) when Actual Sales strictly exceed Target Revenue (<strong>B2</strong>), otherwise return <strong>0</strong>, then drag down through <strong>D5</strong>.",
     "expectedOutcome": "6,500 (D2:D5 → 6,500, 0, 5,200, 0)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "AND",
@@ -1911,7 +2121,11 @@ const ALL_EXERCISES = [
     "syntax": "=AND(logical1, [logical2], ...)",
     "example": "=AND(A1>50, B1=\"Approved\")",
     "explanation": "Loan Underwriting Approval: Approves applicants only when Credit Score >= 720 AND DTI < 0.35.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>AND</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D5</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>D2</strong>, evaluate loan approval: output <code>\"Approved\"</code> only if Credit Score is <code>&gt;= 720</code> AND DTI is <code>&lt; 0.35</code>, else <code>\"Review\"</code> using <code>=IF(AND(B2>=720, C2<0.35), \"Approved\", \"Review\")</code>, then drag down to <strong>D5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 3
@@ -1966,7 +2180,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of AND.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>AND</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, apply <code>AND</code> directly using <code>=IF(AND(B2>=720, C2<0.35), \"Approved\", \"Review\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -2016,14 +2234,22 @@ const ALL_EXERCISES = [
             0.33,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, evaluate loan underwriting using <code>AND</code> inside <code>IF</code>: output <code>\"Approved\"</code> only when Credit Score (<strong>B2</strong>) is <code>&gt;= 720</code> AND DTI Ratio (<strong>C2</strong>) is <code>&lt; 0.35</code>, otherwise <code>\"Review\"</code>, then drag down through <strong>D5</strong>.",
         "expectedOutcome": "Approved (D2:D5 → Approved, Review, Review, Approved)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Loan Underwriting Approval: Approves applicants only when Credit Score >= 720 AND DTI < 0.35.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>AND</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, evaluate loan approval: output <code>\"Approved\"</code> only if Credit Score is <code>&gt;= 720</code> AND DTI is <code>&lt; 0.35</code>, else <code>\"Review\"</code> using <code>=IF(AND(B2>=720, C2<0.35), \"Approved\", \"Review\")</code>, then drag down to <strong>D5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -2073,14 +2299,22 @@ const ALL_EXERCISES = [
             0.33,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, evaluate loan underwriting using <code>AND</code> inside <code>IF</code>: output <code>\"Approved\"</code> only when Credit Score (<strong>B2</strong>) is <code>&gt;= 720</code> AND DTI Ratio (<strong>C2</strong>) is <code>&lt; 0.35</code>, otherwise <code>\"Review\"</code>, then drag down through <strong>D5</strong>.",
         "expectedOutcome": "Approved (D2:D5 → Approved, Review, Review, Approved)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using AND.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>AND</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, evaluate loan approval: output <code>\"Approved\"</code> only if Credit Score is <code>&gt;= 720</code> AND DTI is <code>&lt; 0.35</code>, else <code>\"Review\"</code> using <code>=IF(AND(B2>=720, C2<0.35), \"Approved\", \"Review\")</code>, then drag down to <strong>D5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -2130,6 +2364,7 @@ const ALL_EXERCISES = [
             0.33,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, evaluate loan underwriting using <code>AND</code> inside <code>IF</code>: output <code>\"Approved\"</code> only when Credit Score (<strong>B2</strong>) is <code>&gt;= 720</code> AND DTI Ratio (<strong>C2</strong>) is <code>&lt; 0.35</code>, otherwise <code>\"Review\"</code>, then drag down through <strong>D5</strong>.",
         "expectedOutcome": "Approved (D2:D5 → Approved, Review, Review, Approved)"
@@ -2137,6 +2372,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>D2</strong>, evaluate loan underwriting using <code>AND</code> inside <code>IF</code>: output <code>\"Approved\"</code> only when Credit Score (<strong>B2</strong>) is <code>&gt;= 720</code> AND DTI Ratio (<strong>C2</strong>) is <code>&lt; 0.35</code>, otherwise <code>\"Review\"</code>, then drag down through <strong>D5</strong>.",
     "expectedOutcome": "Approved (D2:D5 → Approved, Review, Review, Approved)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "OR",
@@ -2150,7 +2390,11 @@ const ALL_EXERCISES = [
     "syntax": "=OR(logical1, [logical2], ...)",
     "example": "=OR(A1=\"Delayed\", B1=\"VIP\")",
     "explanation": "Escalation Alert Trigger: Flags customer orders for routing if Status is Delayed OR Tier is VIP.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>OR</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D5</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>D2</strong>, flag support routing: mark <code>\"Escalate\"</code> if Delivery Status is <code>\"Delayed\"</code> OR Customer Tier is <code>\"VIP\"</code>, else <code>\"Normal\"</code> using <code>=IF(OR(B2=\"Delayed\", C2=\"VIP\"), \"Escalate\", \"Normal\")</code>, then drag down to <strong>D5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 3
@@ -2205,7 +2449,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of OR.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>OR</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, apply <code>OR</code> directly using <code>=IF(OR(B2=\"Delayed\", C2=\"VIP\"), \"Escalate\", \"Normal\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -2255,14 +2503,22 @@ const ALL_EXERCISES = [
             "Standard",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, route support orders using <code>OR</code> inside <code>IF</code>: output <code>\"Escalate\"</code> if Delivery Status (<strong>B2</strong>) is <code>\"Delayed\"</code> OR Customer Tier (<strong>C2</strong>) is <code>\"VIP\"</code>, otherwise <code>\"Normal\"</code>, then drag down through <strong>D5</strong>.",
         "expectedOutcome": "Normal (D2:D5 → Normal, Escalate, Escalate, Normal)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Escalation Alert Trigger: Flags customer orders for routing if Status is Delayed OR Tier is VIP.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>OR</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, flag support routing: mark <code>\"Escalate\"</code> if Delivery Status is <code>\"Delayed\"</code> OR Customer Tier is <code>\"VIP\"</code>, else <code>\"Normal\"</code> using <code>=IF(OR(B2=\"Delayed\", C2=\"VIP\"), \"Escalate\", \"Normal\")</code>, then drag down to <strong>D5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -2312,14 +2568,22 @@ const ALL_EXERCISES = [
             "Standard",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, route support orders using <code>OR</code> inside <code>IF</code>: output <code>\"Escalate\"</code> if Delivery Status (<strong>B2</strong>) is <code>\"Delayed\"</code> OR Customer Tier (<strong>C2</strong>) is <code>\"VIP\"</code>, otherwise <code>\"Normal\"</code>, then drag down through <strong>D5</strong>.",
         "expectedOutcome": "Normal (D2:D5 → Normal, Escalate, Escalate, Normal)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using OR.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>OR</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, flag support routing: mark <code>\"Escalate\"</code> if Delivery Status is <code>\"Delayed\"</code> OR Customer Tier is <code>\"VIP\"</code>, else <code>\"Normal\"</code> using <code>=IF(OR(B2=\"Delayed\", C2=\"VIP\"), \"Escalate\", \"Normal\")</code>, then drag down to <strong>D5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -2369,6 +2633,7 @@ const ALL_EXERCISES = [
             "Standard",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, route support orders using <code>OR</code> inside <code>IF</code>: output <code>\"Escalate\"</code> if Delivery Status (<strong>B2</strong>) is <code>\"Delayed\"</code> OR Customer Tier (<strong>C2</strong>) is <code>\"VIP\"</code>, otherwise <code>\"Normal\"</code>, then drag down through <strong>D5</strong>.",
         "expectedOutcome": "Normal (D2:D5 → Normal, Escalate, Escalate, Normal)"
@@ -2376,6 +2641,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>D2</strong>, route support orders using <code>OR</code> inside <code>IF</code>: output <code>\"Escalate\"</code> if Delivery Status (<strong>B2</strong>) is <code>\"Delayed\"</code> OR Customer Tier (<strong>C2</strong>) is <code>\"VIP\"</code>, otherwise <code>\"Normal\"</code>, then drag down through <strong>D5</strong>.",
     "expectedOutcome": "Normal (D2:D5 → Normal, Escalate, Escalate, Normal)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "NOT",
@@ -2387,7 +2657,11 @@ const ALL_EXERCISES = [
     "syntax": "=NOT(logical)",
     "example": "=NOT(A1=\"Cancelled\")",
     "explanation": "Active Subscriber Filter: Calculates renewal fees for all accounts whose status is NOT Cancelled.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>NOT</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D5</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>D2</strong>, bill renewal fee in <strong>C2</strong> only if Subscription Status in <strong>B2</strong> is NOT <code>\"Cancelled\"</code> using <code>=IF(NOT(B2=\"Cancelled\"), C2, 0)</code>, then drag down to <strong>D5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 3
@@ -2442,7 +2716,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of NOT.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>NOT</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, apply <code>NOT</code> directly using <code>=IF(NOT(B2=\"Cancelled\"), C2, 0)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -2492,14 +2770,22 @@ const ALL_EXERCISES = [
             4500,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, bill the Monthly Plan Fee (<strong>C2</strong>) only if Subscription Status (<strong>B2</strong>) is NOT <code>\"Cancelled\"</code> (otherwise output <strong>0</strong>), then drag down through <strong>D5</strong>.",
         "expectedOutcome": "2,500 (D2:D5 → 2,500, 0, 3,200, 0)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Active Subscriber Filter: Calculates renewal fees for all accounts whose status is NOT Cancelled.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>NOT</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, bill renewal fee in <strong>C2</strong> only if Subscription Status in <strong>B2</strong> is NOT <code>\"Cancelled\"</code> using <code>=IF(NOT(B2=\"Cancelled\"), C2, 0)</code>, then drag down to <strong>D5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -2549,14 +2835,22 @@ const ALL_EXERCISES = [
             4500,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, bill the Monthly Plan Fee (<strong>C2</strong>) only if Subscription Status (<strong>B2</strong>) is NOT <code>\"Cancelled\"</code> (otherwise output <strong>0</strong>), then drag down through <strong>D5</strong>.",
         "expectedOutcome": "2,500 (D2:D5 → 2,500, 0, 3,200, 0)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using NOT.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>NOT</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, bill renewal fee in <strong>C2</strong> only if Subscription Status in <strong>B2</strong> is NOT <code>\"Cancelled\"</code> using <code>=IF(NOT(B2=\"Cancelled\"), C2, 0)</code>, then drag down to <strong>D5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -2606,6 +2900,7 @@ const ALL_EXERCISES = [
             4500,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, bill the Monthly Plan Fee (<strong>C2</strong>) only if Subscription Status (<strong>B2</strong>) is NOT <code>\"Cancelled\"</code> (otherwise output <strong>0</strong>), then drag down through <strong>D5</strong>.",
         "expectedOutcome": "2,500 (D2:D5 → 2,500, 0, 3,200, 0)"
@@ -2613,6 +2908,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>D2</strong>, bill the Monthly Plan Fee (<strong>C2</strong>) only if Subscription Status (<strong>B2</strong>) is NOT <code>\"Cancelled\"</code> (otherwise output <strong>0</strong>), then drag down through <strong>D5</strong>.",
     "expectedOutcome": "2,500 (D2:D5 → 2,500, 0, 3,200, 0)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "TRIM",
@@ -2624,7 +2924,11 @@ const ALL_EXERCISES = [
     "syntax": "=TRIM(text)",
     "example": "=TRIM(A1)",
     "explanation": "CRM Contact Deduplication: Strips messy leading/trailing spaces and standardizes name casing.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>TRIM</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>B2</strong>, clean erratic spaces in customer name <strong>A2</strong> and standardize in proper case using <code>=PROPER(TRIM(A2))</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 1
@@ -2664,7 +2968,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of TRIM.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TRIM</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, apply <code>TRIM</code> directly using <code>=PROPER(TRIM(A2))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -2699,14 +3007,22 @@ const ALL_EXERCISES = [
             "  clean  code   ",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, strip extra leading, trailing, and repeated spaces from Raw CRM Entry (<strong>A2</strong>) and format it in Proper Title Case, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "Excel Mastery (B2:B4 → Excel Mastery, Hello World, Clean Code)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "CRM Contact Deduplication: Strips messy leading/trailing spaces and standardizes name casing.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TRIM</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, clean erratic spaces in customer name <strong>A2</strong> and standardize in proper case using <code>=PROPER(TRIM(A2))</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -2741,14 +3057,22 @@ const ALL_EXERCISES = [
             "  clean  code   ",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, strip extra leading, trailing, and repeated spaces from Raw CRM Entry (<strong>A2</strong>) and format it in Proper Title Case, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "Excel Mastery (B2:B4 → Excel Mastery, Hello World, Clean Code)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using TRIM.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TRIM</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, clean erratic spaces in customer name <strong>A2</strong> and standardize in proper case using <code>=PROPER(TRIM(A2))</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -2783,6 +3107,7 @@ const ALL_EXERCISES = [
             "  clean  code   ",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, strip extra leading, trailing, and repeated spaces from Raw CRM Entry (<strong>A2</strong>) and format it in Proper Title Case, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "Excel Mastery (B2:B4 → Excel Mastery, Hello World, Clean Code)"
@@ -2790,6 +3115,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>B2</strong>, strip extra leading, trailing, and repeated spaces from Raw CRM Entry (<strong>A2</strong>) and format it in Proper Title Case, then drag down through <strong>B4</strong>.",
     "expectedOutcome": "Excel Mastery (B2:B4 → Excel Mastery, Hello World, Clean Code)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "CLEAN",
@@ -2801,7 +3131,11 @@ const ALL_EXERCISES = [
     "syntax": "=CLEAN(text)",
     "example": "=CLEAN(A1)",
     "explanation": "ERP Log Sanitizer: Removes non-printable characters and excess spaces from imported ERP text.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>CLEAN</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>B2</strong>, strip non-printable characters and surrounding whitespace from ERP log <strong>A2</strong> using <code>=TRIM(CLEAN(A2))</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 1
@@ -2841,7 +3175,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of CLEAN.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>CLEAN</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, apply <code>CLEAN</code> directly using <code>=TRIM(CLEAN(A2))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -2876,14 +3214,22 @@ const ALL_EXERCISES = [
             "Secure\u0001Data",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, remove non-printable control characters and surrounding whitespace from Imported Raw Log (<strong>A2</strong>), then drag down through <strong>B4</strong>.",
         "expectedOutcome": "HelloWorld (B2:B4 → HelloWorld, CleanCode, SecureData)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "ERP Log Sanitizer: Removes non-printable characters and excess spaces from imported ERP text.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>CLEAN</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, strip non-printable characters and surrounding whitespace from ERP log <strong>A2</strong> using <code>=TRIM(CLEAN(A2))</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -2918,14 +3264,22 @@ const ALL_EXERCISES = [
             "Secure\u0001Data",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, remove non-printable control characters and surrounding whitespace from Imported Raw Log (<strong>A2</strong>), then drag down through <strong>B4</strong>.",
         "expectedOutcome": "HelloWorld (B2:B4 → HelloWorld, CleanCode, SecureData)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using CLEAN.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>CLEAN</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, strip non-printable characters and surrounding whitespace from ERP log <strong>A2</strong> using <code>=TRIM(CLEAN(A2))</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -2960,6 +3314,7 @@ const ALL_EXERCISES = [
             "Secure\u0001Data",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, remove non-printable control characters and surrounding whitespace from Imported Raw Log (<strong>A2</strong>), then drag down through <strong>B4</strong>.",
         "expectedOutcome": "HelloWorld (B2:B4 → HelloWorld, CleanCode, SecureData)"
@@ -2967,6 +3322,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>B2</strong>, remove non-printable control characters and surrounding whitespace from Imported Raw Log (<strong>A2</strong>), then drag down through <strong>B4</strong>.",
     "expectedOutcome": "HelloWorld (B2:B4 → HelloWorld, CleanCode, SecureData)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "LEFT",
@@ -2979,7 +3339,11 @@ const ALL_EXERCISES = [
     "syntax": "=LEFT(text, [num_chars])",
     "example": "=LEFT(A1, 3)",
     "explanation": "Department Code Extractor: Evaluates badge prefixes to classify employee department.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>LEFT</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>B2</strong>, inspect employee badge <strong>A2</strong>: if the first 3 characters are <code>\"FIN\"</code>, output <code>\"Finance\"</code>, else <code>\"Operations\"</code> using <code>=IF(LEFT(A2, 3)=\"FIN\", \"Finance\", \"Operations\")</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 1
@@ -3019,7 +3383,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of LEFT.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>LEFT</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, apply <code>LEFT</code> directly using <code>=IF(LEFT(A2, 3)=\"FIN\", \"Finance\", \"Operations\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -3054,14 +3422,22 @@ const ALL_EXERCISES = [
             "FIN-3320",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, inspect Employee Badge (<strong>A2</strong>): if its first 3 characters equal <code>\"FIN\"</code>, output <code>\"Finance\"</code>, otherwise <code>\"Operations\"</code>, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "Finance (B2:B4 → Finance, Operations, Finance)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Department Code Extractor: Evaluates badge prefixes to classify employee department.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>LEFT</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, inspect employee badge <strong>A2</strong>: if the first 3 characters are <code>\"FIN\"</code>, output <code>\"Finance\"</code>, else <code>\"Operations\"</code> using <code>=IF(LEFT(A2, 3)=\"FIN\", \"Finance\", \"Operations\")</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -3096,14 +3472,22 @@ const ALL_EXERCISES = [
             "FIN-3320",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, inspect Employee Badge (<strong>A2</strong>): if its first 3 characters equal <code>\"FIN\"</code>, output <code>\"Finance\"</code>, otherwise <code>\"Operations\"</code>, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "Finance (B2:B4 → Finance, Operations, Finance)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using LEFT.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>LEFT</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, inspect employee badge <strong>A2</strong>: if the first 3 characters are <code>\"FIN\"</code>, output <code>\"Finance\"</code>, else <code>\"Operations\"</code> using <code>=IF(LEFT(A2, 3)=\"FIN\", \"Finance\", \"Operations\")</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -3138,6 +3522,7 @@ const ALL_EXERCISES = [
             "FIN-3320",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, inspect Employee Badge (<strong>A2</strong>): if its first 3 characters equal <code>\"FIN\"</code>, output <code>\"Finance\"</code>, otherwise <code>\"Operations\"</code>, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "Finance (B2:B4 → Finance, Operations, Finance)"
@@ -3145,6 +3530,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>B2</strong>, inspect Employee Badge (<strong>A2</strong>): if its first 3 characters equal <code>\"FIN\"</code>, output <code>\"Finance\"</code>, otherwise <code>\"Operations\"</code>, then drag down through <strong>B4</strong>.",
     "expectedOutcome": "Finance (B2:B4 → Finance, Operations, Finance)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "RIGHT",
@@ -3157,7 +3547,11 @@ const ALL_EXERCISES = [
     "syntax": "=RIGHT(text, [num_chars])",
     "example": "=RIGHT(A1, 4)",
     "explanation": "Fiscal Year Suffix Extractor: Extracts the 4-digit contract expiry year as an audited number.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>RIGHT</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>B2</strong>, pull the 4-digit numeric expiration year from contract ID in <strong>A2</strong> using <code>=VALUE(RIGHT(A2, 4))</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 1
@@ -3197,7 +3591,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of RIGHT.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>RIGHT</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, apply <code>RIGHT</code> directly using <code>=VALUE(RIGHT(A2, 4))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -3232,14 +3630,22 @@ const ALL_EXERCISES = [
             "CTR-DEL-2025",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, extract the 4-digit contract expiry year from the right side of Contract ID (<strong>A2</strong>) as a numeric value, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "2026 (B2:B4 → 2026, 2028, 2025)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Fiscal Year Suffix Extractor: Extracts the 4-digit contract expiry year as an audited number.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>RIGHT</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, pull the 4-digit numeric expiration year from contract ID in <strong>A2</strong> using <code>=VALUE(RIGHT(A2, 4))</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -3274,14 +3680,22 @@ const ALL_EXERCISES = [
             "CTR-DEL-2025",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, extract the 4-digit contract expiry year from the right side of Contract ID (<strong>A2</strong>) as a numeric value, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "2026 (B2:B4 → 2026, 2028, 2025)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using RIGHT.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>RIGHT</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, pull the 4-digit numeric expiration year from contract ID in <strong>A2</strong> using <code>=VALUE(RIGHT(A2, 4))</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -3316,6 +3730,7 @@ const ALL_EXERCISES = [
             "CTR-DEL-2025",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, extract the 4-digit contract expiry year from the right side of Contract ID (<strong>A2</strong>) as a numeric value, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "2026 (B2:B4 → 2026, 2028, 2025)"
@@ -3323,6 +3738,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>B2</strong>, extract the 4-digit contract expiry year from the right side of Contract ID (<strong>A2</strong>) as a numeric value, then drag down through <strong>B4</strong>.",
     "expectedOutcome": "2026 (B2:B4 → 2026, 2028, 2025)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "MID",
@@ -3336,7 +3756,11 @@ const ALL_EXERCISES = [
     "syntax": "=MID(text, start_num, num_chars)",
     "example": "=MID(A1, 5, 4)",
     "explanation": "Product Batch Parser: Extracts 4-digit manufacturing plant code starting from character position 5.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>MID</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>B2</strong>, extract the 4-digit plant code from position 5 of product code in <strong>A2</strong> using <code>=MID(A2, 5, 4)</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 1
@@ -3376,7 +3800,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of MID.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>MID</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, apply <code>MID</code> directly using <code>=MID(A2, 5, 4)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -3411,14 +3839,22 @@ const ALL_EXERCISES = [
             "PRD-9531-GER",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, extract the 4-character Plant Code starting at character position <strong>5</strong> of Product Serial (<strong>A2</strong>), then drag down through <strong>B4</strong>.",
         "expectedOutcome": "4092 (B2:B4 → 4092, 8104, 9531)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Product Batch Parser: Extracts 4-digit manufacturing plant code starting from character position 5.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>MID</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, extract the 4-digit plant code from position 5 of product code in <strong>A2</strong> using <code>=MID(A2, 5, 4)</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -3453,14 +3889,22 @@ const ALL_EXERCISES = [
             "PRD-9531-GER",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, extract the 4-character Plant Code starting at character position <strong>5</strong> of Product Serial (<strong>A2</strong>), then drag down through <strong>B4</strong>.",
         "expectedOutcome": "4092 (B2:B4 → 4092, 8104, 9531)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using MID.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>MID</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, extract the 4-digit plant code from position 5 of product code in <strong>A2</strong> using <code>=MID(A2, 5, 4)</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -3495,6 +3939,7 @@ const ALL_EXERCISES = [
             "PRD-9531-GER",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, extract the 4-character Plant Code starting at character position <strong>5</strong> of Product Serial (<strong>A2</strong>), then drag down through <strong>B4</strong>.",
         "expectedOutcome": "4092 (B2:B4 → 4092, 8104, 9531)"
@@ -3502,6 +3947,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>B2</strong>, extract the 4-character Plant Code starting at character position <strong>5</strong> of Product Serial (<strong>A2</strong>), then drag down through <strong>B4</strong>.",
     "expectedOutcome": "4092 (B2:B4 → 4092, 8104, 9531)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "UPPER",
@@ -3513,7 +3963,11 @@ const ALL_EXERCISES = [
     "syntax": "=UPPER(text)",
     "example": "=UPPER(A1)",
     "explanation": "Standardized Coupon Code Generator: Combines cleaned customer last name with promo year in all-caps.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>UPPER</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>C2</strong>, build an uppercase discount voucher from customer last name in <strong>B2</strong> and promo year using <code>=UPPER(TRIM(B2)) & \"2026\"</code>, then drag down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 2
@@ -3557,7 +4011,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of UPPER.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>UPPER</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, apply <code>UPPER</code> directly using <code>=UPPER(TRIM(B2)) & \"2026\"</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -3596,14 +4054,22 @@ const ALL_EXERCISES = [
             "nair",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, trim Last Name (<strong>B2</strong>), convert it to uppercase, and append promo year <code>\"2026\"</code> to form the Voucher Code, then drag down through <strong>C4</strong>.",
         "expectedOutcome": "SHARMA2026 (C2:C4 → SHARMA2026, VERMA2026, NAIR2026)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Standardized Coupon Code Generator: Combines cleaned customer last name with promo year in all-caps.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>UPPER</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, build an uppercase discount voucher from customer last name in <strong>B2</strong> and promo year using <code>=UPPER(TRIM(B2)) & \"2026\"</code>, then drag down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -3642,14 +4108,22 @@ const ALL_EXERCISES = [
             "nair",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, trim Last Name (<strong>B2</strong>), convert it to uppercase, and append promo year <code>\"2026\"</code> to form the Voucher Code, then drag down through <strong>C4</strong>.",
         "expectedOutcome": "SHARMA2026 (C2:C4 → SHARMA2026, VERMA2026, NAIR2026)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using UPPER.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>UPPER</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, build an uppercase discount voucher from customer last name in <strong>B2</strong> and promo year using <code>=UPPER(TRIM(B2)) & \"2026\"</code>, then drag down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -3688,6 +4162,7 @@ const ALL_EXERCISES = [
             "nair",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, trim Last Name (<strong>B2</strong>), convert it to uppercase, and append promo year <code>\"2026\"</code> to form the Voucher Code, then drag down through <strong>C4</strong>.",
         "expectedOutcome": "SHARMA2026 (C2:C4 → SHARMA2026, VERMA2026, NAIR2026)"
@@ -3695,6 +4170,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>C2</strong>, trim Last Name (<strong>B2</strong>), convert it to uppercase, and append promo year <code>\"2026\"</code> to form the Voucher Code, then drag down through <strong>C4</strong>.",
     "expectedOutcome": "SHARMA2026 (C2:C4 → SHARMA2026, VERMA2026, NAIR2026)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "LOWER",
@@ -3706,7 +4186,11 @@ const ALL_EXERCISES = [
     "syntax": "=LOWER(text)",
     "example": "=LOWER(A1)",
     "explanation": "Corporate Email Generator: Assembles standardized lowercase corporate emails from name components.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>LOWER</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>C2</strong>, generate standardized enterprise email address <code>firstname.lastname@corp.com</code> from <strong>A2</strong> and <strong>B2</strong> in lowercase using <code>=LOWER(TRIM(A2) & \".\" & TRIM(B2) & \"@corp.com\")</code>, then drag down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 2
@@ -3750,7 +4234,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of LOWER.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>LOWER</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, apply <code>LOWER</code> directly using <code>=LOWER(TRIM(A2) & \".\" & TRIM(B2) & \"@corp.com\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -3789,14 +4277,22 @@ const ALL_EXERCISES = [
             "Nair",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, generate a lowercase corporate email in the format <code>firstname.lastname@corp.com</code> from trimmed First Name (<strong>A2</strong>) and Last Name (<strong>B2</strong>), then drag down through <strong>C4</strong>.",
         "expectedOutcome": "ananya.sharma@corp.com (3 emails in C2:C4)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Corporate Email Generator: Assembles standardized lowercase corporate emails from name components.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>LOWER</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, generate standardized enterprise email address <code>firstname.lastname@corp.com</code> from <strong>A2</strong> and <strong>B2</strong> in lowercase using <code>=LOWER(TRIM(A2) & \".\" & TRIM(B2) & \"@corp.com\")</code>, then drag down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -3835,14 +4331,22 @@ const ALL_EXERCISES = [
             "Nair",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, generate a lowercase corporate email in the format <code>firstname.lastname@corp.com</code> from trimmed First Name (<strong>A2</strong>) and Last Name (<strong>B2</strong>), then drag down through <strong>C4</strong>.",
         "expectedOutcome": "ananya.sharma@corp.com (3 emails in C2:C4)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using LOWER.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>LOWER</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, generate standardized enterprise email address <code>firstname.lastname@corp.com</code> from <strong>A2</strong> and <strong>B2</strong> in lowercase using <code>=LOWER(TRIM(A2) & \".\" & TRIM(B2) & \"@corp.com\")</code>, then drag down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -3881,6 +4385,7 @@ const ALL_EXERCISES = [
             "Nair",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, generate a lowercase corporate email in the format <code>firstname.lastname@corp.com</code> from trimmed First Name (<strong>A2</strong>) and Last Name (<strong>B2</strong>), then drag down through <strong>C4</strong>.",
         "expectedOutcome": "ananya.sharma@corp.com (3 emails in C2:C4)"
@@ -3888,6 +4393,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>C2</strong>, generate a lowercase corporate email in the format <code>firstname.lastname@corp.com</code> from trimmed First Name (<strong>A2</strong>) and Last Name (<strong>B2</strong>), then drag down through <strong>C4</strong>.",
     "expectedOutcome": "ananya.sharma@corp.com (3 emails in C2:C4)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "PROPER",
@@ -3899,7 +4409,11 @@ const ALL_EXERCISES = [
     "syntax": "=PROPER(text)",
     "example": "=PROPER(A1)",
     "explanation": "Customer Name Formatter: Normalizes all-caps or all-lowercase CRM entries into proper title case.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>PROPER</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>B2</strong>, normalize raw customer name in <strong>A2</strong> into proper title casing while stripping excess whitespace using <code>=PROPER(TRIM(A2))</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 1
@@ -3939,7 +4453,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of PROPER.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>PROPER</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, apply <code>PROPER</code> directly using <code>=PROPER(TRIM(A2))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -3974,14 +4492,22 @@ const ALL_EXERCISES = [
             "  priya   nair  ",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, trim excess spaces from Raw CRM Entry (<strong>A2</strong>) and convert it to Proper Title Case, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "Ananya Sharma (B2:B4 → Ananya Sharma, Rohan Verma, Priya Nair)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Customer Name Formatter: Normalizes all-caps or all-lowercase CRM entries into proper title case.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>PROPER</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, normalize raw customer name in <strong>A2</strong> into proper title casing while stripping excess whitespace using <code>=PROPER(TRIM(A2))</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -4016,14 +4542,22 @@ const ALL_EXERCISES = [
             "  priya   nair  ",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, trim excess spaces from Raw CRM Entry (<strong>A2</strong>) and convert it to Proper Title Case, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "Ananya Sharma (B2:B4 → Ananya Sharma, Rohan Verma, Priya Nair)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using PROPER.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>PROPER</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, normalize raw customer name in <strong>A2</strong> into proper title casing while stripping excess whitespace using <code>=PROPER(TRIM(A2))</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -4058,6 +4592,7 @@ const ALL_EXERCISES = [
             "  priya   nair  ",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, trim excess spaces from Raw CRM Entry (<strong>A2</strong>) and convert it to Proper Title Case, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "Ananya Sharma (B2:B4 → Ananya Sharma, Rohan Verma, Priya Nair)"
@@ -4065,6 +4600,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>B2</strong>, trim excess spaces from Raw CRM Entry (<strong>A2</strong>) and convert it to Proper Title Case, then drag down through <strong>B4</strong>.",
     "expectedOutcome": "Ananya Sharma (B2:B4 → Ananya Sharma, Rohan Verma, Priya Nair)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "CONCAT",
@@ -4078,7 +4618,11 @@ const ALL_EXERCISES = [
     "syntax": "=CONCAT(text1, [text2], ...)",
     "example": "=CONCAT(A1, \" \", B1)",
     "explanation": "Full Shipping Address Builder: Combines Street, City, and PIN code into a formatted address string.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>CONCAT</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>D2</strong>, concatenate Street (<strong>A2</strong>), City (<strong>B2</strong>), and PIN code (<strong>C2</strong>) into a single shipping address using <code>=CONCAT(A2, \", \", B2, \" - \", C2)</code>, then drag down to <strong>D4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 3
@@ -4126,7 +4670,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of CONCAT.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>CONCAT</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, apply <code>CONCAT</code> directly using <code>=CONCAT(A2, \", \", B2, \" - \", C2)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -4169,14 +4717,22 @@ const ALL_EXERCISES = [
             "110001",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, combine Street Address (<strong>A2</strong>), City (<strong>B2</strong>), and PIN Code (<strong>C2</strong>) formatted as <code>&lt;Street&gt;, &lt;City&gt; - &lt;PIN&gt;</code>, then drag down through <strong>D4</strong>.",
         "expectedOutcome": "101 Indiranagar, Bengaluru - 560038"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Full Shipping Address Builder: Combines Street, City, and PIN code into a formatted address string.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>CONCAT</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, concatenate Street (<strong>A2</strong>), City (<strong>B2</strong>), and PIN code (<strong>C2</strong>) into a single shipping address using <code>=CONCAT(A2, \", \", B2, \" - \", C2)</code>, then drag down to <strong>D4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -4219,14 +4775,22 @@ const ALL_EXERCISES = [
             "110001",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, combine Street Address (<strong>A2</strong>), City (<strong>B2</strong>), and PIN Code (<strong>C2</strong>) formatted as <code>&lt;Street&gt;, &lt;City&gt; - &lt;PIN&gt;</code>, then drag down through <strong>D4</strong>.",
         "expectedOutcome": "101 Indiranagar, Bengaluru - 560038"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using CONCAT.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>CONCAT</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, concatenate Street (<strong>A2</strong>), City (<strong>B2</strong>), and PIN code (<strong>C2</strong>) into a single shipping address using <code>=CONCAT(A2, \", \", B2, \" - \", C2)</code>, then drag down to <strong>D4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -4269,6 +4833,7 @@ const ALL_EXERCISES = [
             "110001",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, combine Street Address (<strong>A2</strong>), City (<strong>B2</strong>), and PIN Code (<strong>C2</strong>) formatted as <code>&lt;Street&gt;, &lt;City&gt; - &lt;PIN&gt;</code>, then drag down through <strong>D4</strong>.",
         "expectedOutcome": "101 Indiranagar, Bengaluru - 560038"
@@ -4276,6 +4841,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>D2</strong>, combine Street Address (<strong>A2</strong>), City (<strong>B2</strong>), and PIN Code (<strong>C2</strong>) formatted as <code>&lt;Street&gt;, &lt;City&gt; - &lt;PIN&gt;</code>, then drag down through <strong>D4</strong>.",
     "expectedOutcome": "101 Indiranagar, Bengaluru - 560038"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "REPT",
@@ -4288,7 +4858,11 @@ const ALL_EXERCISES = [
     "syntax": "=REPT(text, number_times)",
     "example": "=REPT(\"*\", 5)",
     "explanation": "In-Cell Progress Bar: Visualizes project completion percentage (0%-100%) using repeated block glyphs.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>REPT</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>C2</strong>, render an in-cell progress bar repeating solid blocks <code>\"█\"</code> scaled to the progress rate in <strong>B2</strong> using <code>=REPT(\"█\", ROUND(B2*10, 0))</code>, then drag down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 2
@@ -4332,7 +4906,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of REPT.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>REPT</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, apply <code>REPT</code> directly using <code>=REPT(\"█\", ROUND(B2*10, 0))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -4371,14 +4949,22 @@ const ALL_EXERCISES = [
             1,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, build an in-cell progress bar by repeating the solid block glyph <code>\"█\"</code> scaled to Completion % (<strong>B2</strong>) out of 10 (<code>ROUND(B2*10, 0)</code>), then drag down through <strong>C4</strong>.",
         "expectedOutcome": "████████ (C2: 8, C3: 5, C4: 10 blocks)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "In-Cell Progress Bar: Visualizes project completion percentage (0%-100%) using repeated block glyphs.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>REPT</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, render an in-cell progress bar repeating solid blocks <code>\"█\"</code> scaled to the progress rate in <strong>B2</strong> using <code>=REPT(\"█\", ROUND(B2*10, 0))</code>, then drag down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -4417,14 +5003,22 @@ const ALL_EXERCISES = [
             1,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, build an in-cell progress bar by repeating the solid block glyph <code>\"█\"</code> scaled to Completion % (<strong>B2</strong>) out of 10 (<code>ROUND(B2*10, 0)</code>), then drag down through <strong>C4</strong>.",
         "expectedOutcome": "████████ (C2: 8, C3: 5, C4: 10 blocks)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using REPT.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>REPT</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, render an in-cell progress bar repeating solid blocks <code>\"█\"</code> scaled to the progress rate in <strong>B2</strong> using <code>=REPT(\"█\", ROUND(B2*10, 0))</code>, then drag down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -4463,6 +5057,7 @@ const ALL_EXERCISES = [
             1,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, build an in-cell progress bar by repeating the solid block glyph <code>\"█\"</code> scaled to Completion % (<strong>B2</strong>) out of 10 (<code>ROUND(B2*10, 0)</code>), then drag down through <strong>C4</strong>.",
         "expectedOutcome": "████████ (C2: 8, C3: 5, C4: 10 blocks)"
@@ -4470,6 +5065,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>C2</strong>, build an in-cell progress bar by repeating the solid block glyph <code>\"█\"</code> scaled to Completion % (<strong>B2</strong>) out of 10 (<code>ROUND(B2*10, 0)</code>), then drag down through <strong>C4</strong>.",
     "expectedOutcome": "████████ (C2: 8, C3: 5, C4: 10 blocks)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "TODAY",
@@ -4479,7 +5079,11 @@ const ALL_EXERCISES = [
     "syntax": "=TODAY()",
     "example": "=TODAY()",
     "explanation": "Invoice Aging Bucket: Computes overdue days from Due Date against live today date without negatives.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>TODAY</code> in cell <strong>C2</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>C2</strong>, calculate overdue aging days from Due Date in <strong>B2</strong> against <code>TODAY()</code>, bounded at 0 using <code>=MAX(0, TODAY() - B2)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 2
@@ -4502,7 +5106,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of TODAY.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TODAY</code> in cell <strong>C2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, apply <code>TODAY</code> directly using <code>=MAX(0, TODAY() - B2)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -4520,14 +5128,22 @@ const ALL_EXERCISES = [
             "2026-01-15",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, calculate overdue aging days by subtracting Due Date (<strong>B2</strong>) from <code>TODAY()</code>, bounded at a minimum of <strong>0</strong>.",
         "expectedOutcome": "Numeric count of overdue days (≥ 0)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Invoice Aging Bucket: Computes overdue days from Due Date against live today date without negatives.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TODAY</code> in cell <strong>C2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, calculate overdue aging days from Due Date in <strong>B2</strong> against <code>TODAY()</code>, bounded at 0 using <code>=MAX(0, TODAY() - B2)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -4545,14 +5161,22 @@ const ALL_EXERCISES = [
             "2026-01-15",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, calculate overdue aging days by subtracting Due Date (<strong>B2</strong>) from <code>TODAY()</code>, bounded at a minimum of <strong>0</strong>.",
         "expectedOutcome": "Numeric count of overdue days (≥ 0)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using TODAY.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TODAY</code> in cell <strong>C2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, calculate overdue aging days from Due Date in <strong>B2</strong> against <code>TODAY()</code>, bounded at 0 using <code>=MAX(0, TODAY() - B2)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -4570,6 +5194,7 @@ const ALL_EXERCISES = [
             "2026-01-15",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, calculate overdue aging days by subtracting Due Date (<strong>B2</strong>) from <code>TODAY()</code>, bounded at a minimum of <strong>0</strong>.",
         "expectedOutcome": "Numeric count of overdue days (≥ 0)"
@@ -4577,6 +5202,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>C2</strong>, calculate overdue aging days by subtracting Due Date (<strong>B2</strong>) from <code>TODAY()</code>, bounded at a minimum of <strong>0</strong>.",
     "expectedOutcome": "Numeric count of overdue days (≥ 0)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "NOW",
@@ -4586,7 +5216,11 @@ const ALL_EXERCISES = [
     "syntax": "=NOW()",
     "example": "=NOW()",
     "explanation": "SLA Breach Timer: Compares ticket creation timestamp against NOW() to flag breach status.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>NOW</code> in cell <strong>C2</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>C2</strong>, check if elapsed hours since creation timestamp in <strong>B2</strong> exceed 4 hours using <code>=IF((NOW()-B2)*24 > 4, \"SLA Breached\", \"On Track\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 2
@@ -4609,7 +5243,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of NOW.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>NOW</code> in cell <strong>C2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, apply <code>NOW</code> directly using <code>=IF((NOW()-B2)*24 > 4, \"SLA Breached\", \"On Track\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -4627,14 +5265,22 @@ const ALL_EXERCISES = [
             "2026-02-01 08:00",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, check if elapsed hours since Creation Timestamp (<strong>B2</strong>) compared to <code>NOW()</code> exceed <strong>4</strong> hours (<code>(NOW()-B2)*24 &gt; 4</code>): output <code>\"SLA Breached\"</code> if exceeded, else <code>\"On Track\"</code>.",
         "expectedOutcome": "\"SLA Breached\" or \"On Track\""
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "SLA Breach Timer: Compares ticket creation timestamp against NOW() to flag breach status.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>NOW</code> in cell <strong>C2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, check if elapsed hours since creation timestamp in <strong>B2</strong> exceed 4 hours using <code>=IF((NOW()-B2)*24 > 4, \"SLA Breached\", \"On Track\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -4652,14 +5298,22 @@ const ALL_EXERCISES = [
             "2026-02-01 08:00",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, check if elapsed hours since Creation Timestamp (<strong>B2</strong>) compared to <code>NOW()</code> exceed <strong>4</strong> hours (<code>(NOW()-B2)*24 &gt; 4</code>): output <code>\"SLA Breached\"</code> if exceeded, else <code>\"On Track\"</code>.",
         "expectedOutcome": "\"SLA Breached\" or \"On Track\""
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using NOW.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>NOW</code> in cell <strong>C2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, check if elapsed hours since creation timestamp in <strong>B2</strong> exceed 4 hours using <code>=IF((NOW()-B2)*24 > 4, \"SLA Breached\", \"On Track\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -4677,6 +5331,7 @@ const ALL_EXERCISES = [
             "2026-02-01 08:00",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, check if elapsed hours since Creation Timestamp (<strong>B2</strong>) compared to <code>NOW()</code> exceed <strong>4</strong> hours (<code>(NOW()-B2)*24 &gt; 4</code>): output <code>\"SLA Breached\"</code> if exceeded, else <code>\"On Track\"</code>.",
         "expectedOutcome": "\"SLA Breached\" or \"On Track\""
@@ -4684,6 +5339,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>C2</strong>, check if elapsed hours since Creation Timestamp (<strong>B2</strong>) compared to <code>NOW()</code> exceed <strong>4</strong> hours (<code>(NOW()-B2)*24 &gt; 4</code>): output <code>\"SLA Breached\"</code> if exceeded, else <code>\"On Track\"</code>.",
     "expectedOutcome": "\"SLA Breached\" or \"On Track\""
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "DAY",
@@ -4695,7 +5355,11 @@ const ALL_EXERCISES = [
     "syntax": "=DAY(serial_number)",
     "example": "=DAY(A1)",
     "explanation": "Mid-Month Billing Cycle Check: Identifies invoices issued on or after the 15th to assign billing cycle.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>DAY</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>B2</strong>, assign invoice in <strong>A2</strong> to <code>\"Cycle B\"</code> if issued on or after day 15 of the month, else <code>\"Cycle A\"</code> using <code>=IF(DAY(A2)>=15, \"Cycle B\", \"Cycle A\")</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 1
@@ -4735,7 +5399,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of DAY.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>DAY</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, apply <code>DAY</code> directly using <code>=IF(DAY(A2)>=15, \"Cycle B\", \"Cycle A\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -4770,14 +5438,22 @@ const ALL_EXERCISES = [
             "2026-03-29",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, assign Invoice Date (<strong>A2</strong>) to <code>\"Cycle B\"</code> if the day of the month is <code>&gt;= 15</code>, otherwise <code>\"Cycle A\"</code>, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "Cycle A (B2:B4 → Cycle A, Cycle B, Cycle B)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Mid-Month Billing Cycle Check: Identifies invoices issued on or after the 15th to assign billing cycle.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>DAY</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, assign invoice in <strong>A2</strong> to <code>\"Cycle B\"</code> if issued on or after day 15 of the month, else <code>\"Cycle A\"</code> using <code>=IF(DAY(A2)>=15, \"Cycle B\", \"Cycle A\")</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -4812,14 +5488,22 @@ const ALL_EXERCISES = [
             "2026-03-29",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, assign Invoice Date (<strong>A2</strong>) to <code>\"Cycle B\"</code> if the day of the month is <code>&gt;= 15</code>, otherwise <code>\"Cycle A\"</code>, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "Cycle A (B2:B4 → Cycle A, Cycle B, Cycle B)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using DAY.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>DAY</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, assign invoice in <strong>A2</strong> to <code>\"Cycle B\"</code> if issued on or after day 15 of the month, else <code>\"Cycle A\"</code> using <code>=IF(DAY(A2)>=15, \"Cycle B\", \"Cycle A\")</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -4854,6 +5538,7 @@ const ALL_EXERCISES = [
             "2026-03-29",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, assign Invoice Date (<strong>A2</strong>) to <code>\"Cycle B\"</code> if the day of the month is <code>&gt;= 15</code>, otherwise <code>\"Cycle A\"</code>, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "Cycle A (B2:B4 → Cycle A, Cycle B, Cycle B)"
@@ -4861,6 +5546,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>B2</strong>, assign Invoice Date (<strong>A2</strong>) to <code>\"Cycle B\"</code> if the day of the month is <code>&gt;= 15</code>, otherwise <code>\"Cycle A\"</code>, then drag down through <strong>B4</strong>.",
     "expectedOutcome": "Cycle A (B2:B4 → Cycle A, Cycle B, Cycle B)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "MONTH",
@@ -4872,7 +5562,11 @@ const ALL_EXERCISES = [
     "syntax": "=MONTH(serial_number)",
     "example": "=MONTH(A1)",
     "explanation": "Q1-Q4 Quarter Classifier: Extracts month number from transaction dates to determine fiscal quarter.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>MONTH</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>B2</strong>, map order date in <strong>A2</strong> to its fiscal quarter (Q1-Q4) using <code>=\"Q\" & ROUNDUP(MONTH(A2)/3, 0)</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 1
@@ -4912,7 +5606,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of MONTH.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>MONTH</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, apply <code>MONTH</code> directly using <code>=\"Q\" & ROUNDUP(MONTH(A2)/3, 0)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -4947,14 +5645,22 @@ const ALL_EXERCISES = [
             "2026-11-10",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, map Order Date (<strong>A2</strong>) to its fiscal quarter label (<code>\"Q1\"</code>–<code>\"Q4\"</code>) using its month number, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "Q1 (B2:B4 → Q1, Q2, Q4)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Q1-Q4 Quarter Classifier: Extracts month number from transaction dates to determine fiscal quarter.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>MONTH</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, map order date in <strong>A2</strong> to its fiscal quarter (Q1-Q4) using <code>=\"Q\" & ROUNDUP(MONTH(A2)/3, 0)</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -4989,14 +5695,22 @@ const ALL_EXERCISES = [
             "2026-11-10",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, map Order Date (<strong>A2</strong>) to its fiscal quarter label (<code>\"Q1\"</code>–<code>\"Q4\"</code>) using its month number, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "Q1 (B2:B4 → Q1, Q2, Q4)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using MONTH.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>MONTH</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, map order date in <strong>A2</strong> to its fiscal quarter (Q1-Q4) using <code>=\"Q\" & ROUNDUP(MONTH(A2)/3, 0)</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -5031,6 +5745,7 @@ const ALL_EXERCISES = [
             "2026-11-10",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, map Order Date (<strong>A2</strong>) to its fiscal quarter label (<code>\"Q1\"</code>–<code>\"Q4\"</code>) using its month number, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "Q1 (B2:B4 → Q1, Q2, Q4)"
@@ -5038,6 +5753,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>B2</strong>, map Order Date (<strong>A2</strong>) to its fiscal quarter label (<code>\"Q1\"</code>–<code>\"Q4\"</code>) using its month number, then drag down through <strong>B4</strong>.",
     "expectedOutcome": "Q1 (B2:B4 → Q1, Q2, Q4)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "YEAR",
@@ -5049,7 +5769,11 @@ const ALL_EXERCISES = [
     "syntax": "=YEAR(serial_number)",
     "example": "=YEAR(A1)",
     "explanation": "YoY Cohort Filter: Includes transaction revenue only if the booking occurred in fiscal year 2026.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>YEAR</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C5</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>C2</strong>, recognize revenue from <strong>B2</strong> only if the transaction year in <strong>A2</strong> is 2026, otherwise 0 using <code>=IF(YEAR(A2)=2026, B2, 0)</code>, then drag down to <strong>C5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 2
@@ -5099,7 +5823,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of YEAR.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>YEAR</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, apply <code>YEAR</code> directly using <code>=IF(YEAR(A2)=2026, B2, 0)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -5144,14 +5872,22 @@ const ALL_EXERCISES = [
             30000,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, recognize Gross Booking (<strong>B2</strong>) only if the Transaction Date (<strong>A2</strong>) is in year <strong>2026</strong> (otherwise <strong>0</strong>), then drag down through <strong>C5</strong>.",
         "expectedOutcome": "45,000 (C2:C5 → 45,000, 0, 82,000, 0)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "YoY Cohort Filter: Includes transaction revenue only if the booking occurred in fiscal year 2026.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>YEAR</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, recognize revenue from <strong>B2</strong> only if the transaction year in <strong>A2</strong> is 2026, otherwise 0 using <code>=IF(YEAR(A2)=2026, B2, 0)</code>, then drag down to <strong>C5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -5196,14 +5932,22 @@ const ALL_EXERCISES = [
             30000,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, recognize Gross Booking (<strong>B2</strong>) only if the Transaction Date (<strong>A2</strong>) is in year <strong>2026</strong> (otherwise <strong>0</strong>), then drag down through <strong>C5</strong>.",
         "expectedOutcome": "45,000 (C2:C5 → 45,000, 0, 82,000, 0)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using YEAR.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>YEAR</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, recognize revenue from <strong>B2</strong> only if the transaction year in <strong>A2</strong> is 2026, otherwise 0 using <code>=IF(YEAR(A2)=2026, B2, 0)</code>, then drag down to <strong>C5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -5248,6 +5992,7 @@ const ALL_EXERCISES = [
             30000,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, recognize Gross Booking (<strong>B2</strong>) only if the Transaction Date (<strong>A2</strong>) is in year <strong>2026</strong> (otherwise <strong>0</strong>), then drag down through <strong>C5</strong>.",
         "expectedOutcome": "45,000 (C2:C5 → 45,000, 0, 82,000, 0)"
@@ -5255,6 +6000,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>C2</strong>, recognize Gross Booking (<strong>B2</strong>) only if the Transaction Date (<strong>A2</strong>) is in year <strong>2026</strong> (otherwise <strong>0</strong>), then drag down through <strong>C5</strong>.",
     "expectedOutcome": "45,000 (C2:C5 → 45,000, 0, 82,000, 0)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "MIN",
@@ -5268,7 +6018,11 @@ const ALL_EXERCISES = [
     "syntax": "=MIN(number1, [number2], ...)",
     "example": "=MIN(A1:A10)",
     "explanation": "Lowest Vendor Bid Highlight: Calculates vendor quote variance against the lowest market bid.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>MIN</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C6</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>C2</strong>, calculate quote variance against the lowest vendor bid in <code>$B$2:$B$6</code> using <code>=B2 - MIN($B$2:$B$6)</code>, then drag down to <strong>C6</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 2
@@ -5324,7 +6078,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of MIN.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>MIN</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C6</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, apply <code>MIN</code> directly using <code>=B2 - MIN($B$2:$B$6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -5375,14 +6133,22 @@ const ALL_EXERCISES = [
             1500,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, calculate each vendor bid's variance above the lowest bid in <strong>$B$2:$B$6</strong>, then drag down through <strong>C6</strong>.",
         "expectedOutcome": "250 (C2:C6 → 250, 0, 400, 150, 300)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Lowest Vendor Bid Highlight: Calculates vendor quote variance against the lowest market bid.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>MIN</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C6</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, calculate quote variance against the lowest vendor bid in <code>$B$2:$B$6</code> using <code>=B2 - MIN($B$2:$B$6)</code>, then drag down to <strong>C6</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -5433,14 +6199,22 @@ const ALL_EXERCISES = [
             1500,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, calculate each vendor bid's variance above the lowest bid in <strong>$B$2:$B$6</strong>, then drag down through <strong>C6</strong>.",
         "expectedOutcome": "250 (C2:C6 → 250, 0, 400, 150, 300)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using MIN.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>MIN</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C6</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, calculate quote variance against the lowest vendor bid in <code>$B$2:$B$6</code> using <code>=B2 - MIN($B$2:$B$6)</code>, then drag down to <strong>C6</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -5491,6 +6265,7 @@ const ALL_EXERCISES = [
             1500,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, calculate each vendor bid's variance above the lowest bid in <strong>$B$2:$B$6</strong>, then drag down through <strong>C6</strong>.",
         "expectedOutcome": "250 (C2:C6 → 250, 0, 400, 150, 300)"
@@ -5498,6 +6273,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>C2</strong>, calculate each vendor bid's variance above the lowest bid in <strong>$B$2:$B$6</strong>, then drag down through <strong>C6</strong>.",
     "expectedOutcome": "250 (C2:C6 → 250, 0, 400, 150, 300)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "MAX",
@@ -5511,7 +6291,11 @@ const ALL_EXERCISES = [
     "syntax": "=MAX(number1, [number2], ...)",
     "example": "=MAX(A1:A10)",
     "explanation": "% of Peak Performance: Expresses each sales rep revenue as a percentage of the team top performer.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>MAX</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C6</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>C2</strong>, express rep revenue in <strong>B2</strong> as a ratio of the team peak revenue in <code>$B$2:$B$6</code> using <code>=B2 / MAX($B$2:$B$6)</code>, then drag down to <strong>C6</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 2
@@ -5567,7 +6351,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of MAX.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>MAX</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C6</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, apply <code>MAX</code> directly using <code>=B2 / MAX($B$2:$B$6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -5618,14 +6406,22 @@ const ALL_EXERCISES = [
             75000,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, express each rep's Quarterly Revenue (<strong>B2</strong>) as a ratio of the team's peak revenue in <strong>$B$2:$B$6</strong>, then drag down through <strong>C6</strong>.",
         "expectedOutcome": "0.8 (C2:C6 → 0.8, 1, 0.6, 0.9, 0.75)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "% of Peak Performance: Expresses each sales rep revenue as a percentage of the team top performer.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>MAX</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C6</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, express rep revenue in <strong>B2</strong> as a ratio of the team peak revenue in <code>$B$2:$B$6</code> using <code>=B2 / MAX($B$2:$B$6)</code>, then drag down to <strong>C6</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -5676,14 +6472,22 @@ const ALL_EXERCISES = [
             75000,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, express each rep's Quarterly Revenue (<strong>B2</strong>) as a ratio of the team's peak revenue in <strong>$B$2:$B$6</strong>, then drag down through <strong>C6</strong>.",
         "expectedOutcome": "0.8 (C2:C6 → 0.8, 1, 0.6, 0.9, 0.75)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using MAX.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>MAX</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C6</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, express rep revenue in <strong>B2</strong> as a ratio of the team peak revenue in <code>$B$2:$B$6</code> using <code>=B2 / MAX($B$2:$B$6)</code>, then drag down to <strong>C6</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -5734,6 +6538,7 @@ const ALL_EXERCISES = [
             75000,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, express each rep's Quarterly Revenue (<strong>B2</strong>) as a ratio of the team's peak revenue in <strong>$B$2:$B$6</strong>, then drag down through <strong>C6</strong>.",
         "expectedOutcome": "0.8 (C2:C6 → 0.8, 1, 0.6, 0.9, 0.75)"
@@ -5741,6 +6546,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>C2</strong>, express each rep's Quarterly Revenue (<strong>B2</strong>) as a ratio of the team's peak revenue in <strong>$B$2:$B$6</strong>, then drag down through <strong>C6</strong>.",
     "expectedOutcome": "0.8 (C2:C6 → 0.8, 1, 0.6, 0.9, 0.75)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "AVERAGE",
@@ -5754,7 +6564,11 @@ const ALL_EXERCISES = [
     "syntax": "=AVERAGE(number1, [number2], ...)",
     "example": "=AVERAGE(A1:A10)",
     "explanation": "Above-Average Performance Flag: Identifies retail store outlets beating regional average sales.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>AVERAGE</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C6</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>C2</strong>, flag stores whose sales exceed the regional average of <code>$B$2:$B$6</code> as <code>\"Outperformer\"</code>, else <code>\"Below Avg\"</code> using <code>=IF(B2 > AVERAGE($B$2:$B$6), \"Outperformer\", \"Below Avg\")</code>, then drag down to <strong>C6</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 2
@@ -5810,7 +6624,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of AVERAGE.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>AVERAGE</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C6</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, apply <code>AVERAGE</code> directly using <code>=IF(B2 > AVERAGE($B$2:$B$6), \"Outperformer\", \"Below Avg\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -5861,14 +6679,22 @@ const ALL_EXERCISES = [
             65000,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, flag each store in <strong>B2</strong> as <code>\"Outperformer\"</code> if Monthly Sales strictly exceed the regional average of <strong>$B$2:$B$6</strong>, otherwise <code>\"Below Avg\"</code>, then drag down through <strong>C6</strong>.",
         "expectedOutcome": "Below Avg (C2:C6 → Below Avg, Outperformer, Outperformer, Below Avg, Outperformer)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Above-Average Performance Flag: Identifies retail store outlets beating regional average sales.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>AVERAGE</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C6</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, flag stores whose sales exceed the regional average of <code>$B$2:$B$6</code> as <code>\"Outperformer\"</code>, else <code>\"Below Avg\"</code> using <code>=IF(B2 > AVERAGE($B$2:$B$6), \"Outperformer\", \"Below Avg\")</code>, then drag down to <strong>C6</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -5919,14 +6745,22 @@ const ALL_EXERCISES = [
             65000,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, flag each store in <strong>B2</strong> as <code>\"Outperformer\"</code> if Monthly Sales strictly exceed the regional average of <strong>$B$2:$B$6</strong>, otherwise <code>\"Below Avg\"</code>, then drag down through <strong>C6</strong>.",
         "expectedOutcome": "Below Avg (C2:C6 → Below Avg, Outperformer, Outperformer, Below Avg, Outperformer)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using AVERAGE.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>AVERAGE</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C6</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, flag stores whose sales exceed the regional average of <code>$B$2:$B$6</code> as <code>\"Outperformer\"</code>, else <code>\"Below Avg\"</code> using <code>=IF(B2 > AVERAGE($B$2:$B$6), \"Outperformer\", \"Below Avg\")</code>, then drag down to <strong>C6</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -5977,6 +6811,7 @@ const ALL_EXERCISES = [
             65000,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, flag each store in <strong>B2</strong> as <code>\"Outperformer\"</code> if Monthly Sales strictly exceed the regional average of <strong>$B$2:$B$6</strong>, otherwise <code>\"Below Avg\"</code>, then drag down through <strong>C6</strong>.",
         "expectedOutcome": "Below Avg (C2:C6 → Below Avg, Outperformer, Outperformer, Below Avg, Outperformer)"
@@ -5984,6 +6819,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>C2</strong>, flag each store in <strong>B2</strong> as <code>\"Outperformer\"</code> if Monthly Sales strictly exceed the regional average of <strong>$B$2:$B$6</strong>, otherwise <code>\"Below Avg\"</code>, then drag down through <strong>C6</strong>.",
     "expectedOutcome": "Below Avg (C2:C6 → Below Avg, Outperformer, Outperformer, Below Avg, Outperformer)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "COUNT",
@@ -5997,7 +6837,11 @@ const ALL_EXERCISES = [
     "syntax": "=COUNT(value1, [value2], ...)",
     "example": "=COUNT(A1:A10)",
     "explanation": "Numeric Audit Completion %: Computes inspection progress dividing completed numeric scores by total rows.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>COUNT</code> in cell <strong>B8</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>B8</strong>, calculate the numeric audit completion percentage dividing completed scores (<strong>B2:B6</strong>) by total items (<strong>A2:A6</strong>) using <code>=COUNT(B2:B6) / COUNTA(A2:A6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 7,
       "col": 1
@@ -6042,7 +6886,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of COUNT.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>COUNT</code> in cell <strong>B8</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B8</strong>, apply <code>COUNT</code> directly using <code>=COUNT(B2:B6) / COUNTA(A2:A6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 7,
           "col": 1
@@ -6082,14 +6930,22 @@ const ALL_EXERCISES = [
             "Audit Completion %",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B8</strong>, calculate the numeric audit completion rate by dividing the count of numeric scores in <strong>B2:B6</strong> by the count of all non-empty checkpoints in <strong>A2:A6</strong>.",
         "expectedOutcome": "0.8 (80%)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Numeric Audit Completion %: Computes inspection progress dividing completed numeric scores by total rows.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>COUNT</code> in cell <strong>B8</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B8</strong>, calculate the numeric audit completion percentage dividing completed scores (<strong>B2:B6</strong>) by total items (<strong>A2:A6</strong>) using <code>=COUNT(B2:B6) / COUNTA(A2:A6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 7,
           "col": 1
@@ -6129,14 +6985,22 @@ const ALL_EXERCISES = [
             "Audit Completion %",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B8</strong>, calculate the numeric audit completion rate by dividing the count of numeric scores in <strong>B2:B6</strong> by the count of all non-empty checkpoints in <strong>A2:A6</strong>.",
         "expectedOutcome": "0.8 (80%)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using COUNT.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>COUNT</code> in cell <strong>B8</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B8</strong>, calculate the numeric audit completion percentage dividing completed scores (<strong>B2:B6</strong>) by total items (<strong>A2:A6</strong>) using <code>=COUNT(B2:B6) / COUNTA(A2:A6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 7,
           "col": 1
@@ -6176,6 +7040,7 @@ const ALL_EXERCISES = [
             "Audit Completion %",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B8</strong>, calculate the numeric audit completion rate by dividing the count of numeric scores in <strong>B2:B6</strong> by the count of all non-empty checkpoints in <strong>A2:A6</strong>.",
         "expectedOutcome": "0.8 (80%)"
@@ -6183,6 +7048,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>B8</strong>, calculate the numeric audit completion rate by dividing the count of numeric scores in <strong>B2:B6</strong> by the count of all non-empty checkpoints in <strong>A2:A6</strong>.",
     "expectedOutcome": "0.8 (80%)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "COUNTA",
@@ -6196,7 +7066,11 @@ const ALL_EXERCISES = [
     "syntax": "=COUNTA(value1, [value2], ...)",
     "example": "=COUNTA(A1:A10)",
     "explanation": "Active Headcount Counter: Counts all non-empty registered personnel rows in the roster.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>COUNTA</code> in cell <strong>B8</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>B8</strong>, count total registered active staff members listed in roster column <strong>A2:A6</strong> using <code>=COUNTA(A2:A6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 7,
       "col": 1
@@ -6241,7 +7115,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of COUNTA.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>COUNTA</code> in cell <strong>B8</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B8</strong>, apply <code>COUNTA</code> directly using <code>=COUNTA(A2:A6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 7,
           "col": 1
@@ -6281,14 +7159,22 @@ const ALL_EXERCISES = [
             "Total Active Staff",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B8</strong>, count all non-empty registered staff entries in <strong>A2:A6</strong>.",
         "expectedOutcome": "5"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Active Headcount Counter: Counts all non-empty registered personnel rows in the roster.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>COUNTA</code> in cell <strong>B8</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B8</strong>, count total registered active staff members listed in roster column <strong>A2:A6</strong> using <code>=COUNTA(A2:A6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 7,
           "col": 1
@@ -6328,14 +7214,22 @@ const ALL_EXERCISES = [
             "Total Active Staff",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B8</strong>, count all non-empty registered staff entries in <strong>A2:A6</strong>.",
         "expectedOutcome": "5"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using COUNTA.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>COUNTA</code> in cell <strong>B8</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B8</strong>, count total registered active staff members listed in roster column <strong>A2:A6</strong> using <code>=COUNTA(A2:A6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 7,
           "col": 1
@@ -6375,6 +7269,7 @@ const ALL_EXERCISES = [
             "Total Active Staff",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B8</strong>, count all non-empty registered staff entries in <strong>A2:A6</strong>.",
         "expectedOutcome": "5"
@@ -6382,6 +7277,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>B8</strong>, count all non-empty registered staff entries in <strong>A2:A6</strong>.",
     "expectedOutcome": "5"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "COUNTBLANK",
@@ -6393,7 +7293,11 @@ const ALL_EXERCISES = [
     "syntax": "=COUNTBLANK(range)",
     "example": "=COUNTBLANK(A1:A10)",
     "explanation": "Data Completeness Alert: Alerts when mandatory onboarding phone numbers or details are missing.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>COUNTBLANK</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>D2</strong>, audit contact completeness: output <code>\"Missing Data\"</code> if any phone numbers in <strong>C2:C6</strong> are blank, else <code>\"Complete\"</code> using <code>=IF(COUNTBLANK(C2:C6)>0, \"Missing Data\", \"Complete\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 3
@@ -6442,7 +7346,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of COUNTBLANK.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>COUNTBLANK</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, apply <code>COUNTBLANK</code> directly using <code>=IF(COUNTBLANK(C2:C6)>0, \"Missing Data\", \"Complete\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -6486,14 +7394,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, audit onboarding completeness: output <code>\"Missing Data\"</code> if any Phone Number in <strong>C2:C6</strong> is blank, otherwise <code>\"Complete\"</code>.",
         "expectedOutcome": "Missing Data"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Data Completeness Alert: Alerts when mandatory onboarding phone numbers or details are missing.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>COUNTBLANK</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, audit contact completeness: output <code>\"Missing Data\"</code> if any phone numbers in <strong>C2:C6</strong> are blank, else <code>\"Complete\"</code> using <code>=IF(COUNTBLANK(C2:C6)>0, \"Missing Data\", \"Complete\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -6537,14 +7453,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, audit onboarding completeness: output <code>\"Missing Data\"</code> if any Phone Number in <strong>C2:C6</strong> is blank, otherwise <code>\"Complete\"</code>.",
         "expectedOutcome": "Missing Data"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using COUNTBLANK.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>COUNTBLANK</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, audit contact completeness: output <code>\"Missing Data\"</code> if any phone numbers in <strong>C2:C6</strong> are blank, else <code>\"Complete\"</code> using <code>=IF(COUNTBLANK(C2:C6)>0, \"Missing Data\", \"Complete\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -6588,6 +7512,7 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, audit onboarding completeness: output <code>\"Missing Data\"</code> if any Phone Number in <strong>C2:C6</strong> is blank, otherwise <code>\"Complete\"</code>.",
         "expectedOutcome": "Missing Data"
@@ -6595,6 +7520,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>D2</strong>, audit onboarding completeness: output <code>\"Missing Data\"</code> if any Phone Number in <strong>C2:C6</strong> is blank, otherwise <code>\"Complete\"</code>.",
     "expectedOutcome": "Missing Data"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "ISNUMBER",
@@ -6606,7 +7536,11 @@ const ALL_EXERCISES = [
     "syntax": "=ISNUMBER(value)",
     "example": "=ISNUMBER(A1)",
     "explanation": "Keyword Match Boolean Converter: Converts SEARCH findings into a reliable TRUE/FALSE classification flag.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>ISNUMBER</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D6</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>D2</strong>, convert search results for keyword <code>\"Cloud\"</code> in Category <strong>C2</strong> into a boolean flag using <code>=ISNUMBER(SEARCH(\"Cloud\", C2))</code>, then drag down to <strong>D6</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 3
@@ -6668,7 +7602,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of ISNUMBER.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>ISNUMBER</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D6</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, apply <code>ISNUMBER</code> directly using <code>=ISNUMBER(SEARCH(\"Cloud\", C2))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -6725,14 +7663,22 @@ const ALL_EXERCISES = [
             "Networking Switch Hardware",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, return <code>TRUE</code> if Category (<strong>C2</strong>) contains the keyword <code>\"Cloud\"</code> (case-insensitive) and <code>FALSE</code> otherwise, then drag down through <strong>D6</strong>.",
         "expectedOutcome": "TRUE (D2:D6 → TRUE, TRUE, FALSE, TRUE, FALSE)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Keyword Match Boolean Converter: Converts SEARCH findings into a reliable TRUE/FALSE classification flag.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>ISNUMBER</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D6</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, convert search results for keyword <code>\"Cloud\"</code> in Category <strong>C2</strong> into a boolean flag using <code>=ISNUMBER(SEARCH(\"Cloud\", C2))</code>, then drag down to <strong>D6</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -6789,14 +7735,22 @@ const ALL_EXERCISES = [
             "Networking Switch Hardware",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, return <code>TRUE</code> if Category (<strong>C2</strong>) contains the keyword <code>\"Cloud\"</code> (case-insensitive) and <code>FALSE</code> otherwise, then drag down through <strong>D6</strong>.",
         "expectedOutcome": "TRUE (D2:D6 → TRUE, TRUE, FALSE, TRUE, FALSE)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using ISNUMBER.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>ISNUMBER</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D6</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, convert search results for keyword <code>\"Cloud\"</code> in Category <strong>C2</strong> into a boolean flag using <code>=ISNUMBER(SEARCH(\"Cloud\", C2))</code>, then drag down to <strong>D6</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -6853,6 +7807,7 @@ const ALL_EXERCISES = [
             "Networking Switch Hardware",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, return <code>TRUE</code> if Category (<strong>C2</strong>) contains the keyword <code>\"Cloud\"</code> (case-insensitive) and <code>FALSE</code> otherwise, then drag down through <strong>D6</strong>.",
         "expectedOutcome": "TRUE (D2:D6 → TRUE, TRUE, FALSE, TRUE, FALSE)"
@@ -6860,6 +7815,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>D2</strong>, return <code>TRUE</code> if Category (<strong>C2</strong>) contains the keyword <code>\"Cloud\"</code> (case-insensitive) and <code>FALSE</code> otherwise, then drag down through <strong>D6</strong>.",
     "expectedOutcome": "TRUE (D2:D6 → TRUE, TRUE, FALSE, TRUE, FALSE)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "ISTEXT",
@@ -6871,7 +7831,11 @@ const ALL_EXERCISES = [
     "syntax": "=ISTEXT(value)",
     "example": "=ISTEXT(A1)",
     "explanation": "Text Input Validation: Verifies that country entries contain valid alphabetical text, else flags invalid.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>ISTEXT</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C5</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>C2</strong>, validate Country in <strong>B2</strong>: if valid text, output in uppercase, otherwise return <code>\"Invalid Region\"</code> using <code>=IF(ISTEXT(B2), UPPER(B2), \"Invalid Region\")</code>, then drag down to <strong>C5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 2
@@ -6921,7 +7885,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of ISTEXT.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>ISTEXT</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, apply <code>ISTEXT</code> directly using <code>=IF(ISTEXT(B2), UPPER(B2), \"Invalid Region\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -6966,14 +7934,22 @@ const ALL_EXERCISES = [
             "Germany",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, validate Country Entry (<strong>B2</strong>): if it is valid text, return it in uppercase; otherwise return <code>\"Invalid Region\"</code>, then drag down through <strong>C5</strong>.",
         "expectedOutcome": "INDIA (C2:C5 → INDIA, SINGAPORE, Invalid Region, GERMANY)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Text Input Validation: Verifies that country entries contain valid alphabetical text, else flags invalid.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>ISTEXT</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, validate Country in <strong>B2</strong>: if valid text, output in uppercase, otherwise return <code>\"Invalid Region\"</code> using <code>=IF(ISTEXT(B2), UPPER(B2), \"Invalid Region\")</code>, then drag down to <strong>C5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -7018,14 +7994,22 @@ const ALL_EXERCISES = [
             "Germany",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, validate Country Entry (<strong>B2</strong>): if it is valid text, return it in uppercase; otherwise return <code>\"Invalid Region\"</code>, then drag down through <strong>C5</strong>.",
         "expectedOutcome": "INDIA (C2:C5 → INDIA, SINGAPORE, Invalid Region, GERMANY)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using ISTEXT.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>ISTEXT</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, validate Country in <strong>B2</strong>: if valid text, output in uppercase, otherwise return <code>\"Invalid Region\"</code> using <code>=IF(ISTEXT(B2), UPPER(B2), \"Invalid Region\")</code>, then drag down to <strong>C5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -7070,6 +8054,7 @@ const ALL_EXERCISES = [
             "Germany",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, validate Country Entry (<strong>B2</strong>): if it is valid text, return it in uppercase; otherwise return <code>\"Invalid Region\"</code>, then drag down through <strong>C5</strong>.",
         "expectedOutcome": "INDIA (C2:C5 → INDIA, SINGAPORE, Invalid Region, GERMANY)"
@@ -7077,6 +8062,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>C2</strong>, validate Country Entry (<strong>B2</strong>): if it is valid text, return it in uppercase; otherwise return <code>\"Invalid Region\"</code>, then drag down through <strong>C5</strong>.",
     "expectedOutcome": "INDIA (C2:C5 → INDIA, SINGAPORE, Invalid Region, GERMANY)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "ISNONTEXT",
@@ -7088,7 +8078,11 @@ const ALL_EXERCISES = [
     "syntax": "=ISNONTEXT(value)",
     "example": "=ISNONTEXT(A1)",
     "explanation": "Numeric/Blank Guardrail: Flags entries where required text descriptions were erroneously filled with numbers.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>ISNONTEXT</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C5</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>C2</strong>, guard against non-text errors: if Customer Notes in <strong>B2</strong> is non-text (numeric or blank), flag <code>\"Invalid Text\"</code>, else <code>\"OK\"</code> using <code>=IF(ISNONTEXT(B2), \"Invalid Text\", \"OK\")</code>, then drag down to <strong>C5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 2
@@ -7138,7 +8132,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of ISNONTEXT.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>ISNONTEXT</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, apply <code>ISNONTEXT</code> directly using <code>=IF(ISNONTEXT(B2), \"Invalid Text\", \"OK\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -7183,14 +8181,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, guard against non-text notes: if Customer Notes (<strong>B2</strong>) is non-text (numeric or blank), return <code>\"Invalid Text\"</code>, otherwise <code>\"OK\"</code>, then drag down through <strong>C5</strong>.",
         "expectedOutcome": "OK (C2:C5 → OK, Invalid Text, OK, Invalid Text)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Numeric/Blank Guardrail: Flags entries where required text descriptions were erroneously filled with numbers.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>ISNONTEXT</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, guard against non-text errors: if Customer Notes in <strong>B2</strong> is non-text (numeric or blank), flag <code>\"Invalid Text\"</code>, else <code>\"OK\"</code> using <code>=IF(ISNONTEXT(B2), \"Invalid Text\", \"OK\")</code>, then drag down to <strong>C5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -7235,14 +8241,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, guard against non-text notes: if Customer Notes (<strong>B2</strong>) is non-text (numeric or blank), return <code>\"Invalid Text\"</code>, otherwise <code>\"OK\"</code>, then drag down through <strong>C5</strong>.",
         "expectedOutcome": "OK (C2:C5 → OK, Invalid Text, OK, Invalid Text)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using ISNONTEXT.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>ISNONTEXT</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, guard against non-text errors: if Customer Notes in <strong>B2</strong> is non-text (numeric or blank), flag <code>\"Invalid Text\"</code>, else <code>\"OK\"</code> using <code>=IF(ISNONTEXT(B2), \"Invalid Text\", \"OK\")</code>, then drag down to <strong>C5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -7287,6 +8301,7 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, guard against non-text notes: if Customer Notes (<strong>B2</strong>) is non-text (numeric or blank), return <code>\"Invalid Text\"</code>, otherwise <code>\"OK\"</code>, then drag down through <strong>C5</strong>.",
         "expectedOutcome": "OK (C2:C5 → OK, Invalid Text, OK, Invalid Text)"
@@ -7294,6 +8309,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>C2</strong>, guard against non-text notes: if Customer Notes (<strong>B2</strong>) is non-text (numeric or blank), return <code>\"Invalid Text\"</code>, otherwise <code>\"OK\"</code>, then drag down through <strong>C5</strong>.",
     "expectedOutcome": "OK (C2:C5 → OK, Invalid Text, OK, Invalid Text)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "ISNA",
@@ -7305,7 +8325,11 @@ const ALL_EXERCISES = [
     "syntax": "=ISNA(value)",
     "example": "=ISNA(A1)",
     "explanation": "Missing SKU Flag: Detects lookup #N/A errors to trigger automated replenishment workflows.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>ISNA</code> in cell <strong>F2</strong>, drag the fill handle down to <strong>F4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>F2</strong>, check if the SKU in <strong>E2</strong> is missing from master price list <code>$A$2:$B$6</code>: if missing, output <code>\"New SKU Needed\"</code>, else <code>\"Exists\"</code> using <code>=IF(ISNA(VLOOKUP(E2, $A$2:$B$6, 2, FALSE)), \"New SKU Needed\", \"Exists\")</code>, then drag down to <strong>F4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 5
@@ -7377,7 +8401,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of ISNA.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>ISNA</code> in cell <strong>F2</strong>, drag the fill handle down to <strong>F4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>F2</strong>, apply <code>ISNA</code> directly using <code>=IF(ISNA(VLOOKUP(E2, $A$2:$B$6, 2, FALSE)), \"New SKU Needed\", \"Exists\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 5
@@ -7444,14 +8472,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>F2</strong>, check if Audit SKU (<strong>E2</strong>) is missing (<code>#N/A</code>) from catalog <strong>$A$2:$B$6</strong> (exact match): output <code>\"New SKU Needed\"</code> if missing, else <code>\"Exists\"</code>, then drag down through <strong>F4</strong>.",
         "expectedOutcome": "Exists (F2:F4 → Exists, New SKU Needed, Exists)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Missing SKU Flag: Detects lookup #N/A errors to trigger automated replenishment workflows.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>ISNA</code> in cell <strong>F2</strong>, drag the fill handle down to <strong>F4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>F2</strong>, check if the SKU in <strong>E2</strong> is missing from master price list <code>$A$2:$B$6</code>: if missing, output <code>\"New SKU Needed\"</code>, else <code>\"Exists\"</code> using <code>=IF(ISNA(VLOOKUP(E2, $A$2:$B$6, 2, FALSE)), \"New SKU Needed\", \"Exists\")</code>, then drag down to <strong>F4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 5
@@ -7518,14 +8554,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>F2</strong>, check if Audit SKU (<strong>E2</strong>) is missing (<code>#N/A</code>) from catalog <strong>$A$2:$B$6</strong> (exact match): output <code>\"New SKU Needed\"</code> if missing, else <code>\"Exists\"</code>, then drag down through <strong>F4</strong>.",
         "expectedOutcome": "Exists (F2:F4 → Exists, New SKU Needed, Exists)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using ISNA.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>ISNA</code> in cell <strong>F2</strong>, drag the fill handle down to <strong>F4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>F2</strong>, check if the SKU in <strong>E2</strong> is missing from master price list <code>$A$2:$B$6</code>: if missing, output <code>\"New SKU Needed\"</code>, else <code>\"Exists\"</code> using <code>=IF(ISNA(VLOOKUP(E2, $A$2:$B$6, 2, FALSE)), \"New SKU Needed\", \"Exists\")</code>, then drag down to <strong>F4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 5
@@ -7592,6 +8636,7 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>F2</strong>, check if Audit SKU (<strong>E2</strong>) is missing (<code>#N/A</code>) from catalog <strong>$A$2:$B$6</strong> (exact match): output <code>\"New SKU Needed\"</code> if missing, else <code>\"Exists\"</code>, then drag down through <strong>F4</strong>.",
         "expectedOutcome": "Exists (F2:F4 → Exists, New SKU Needed, Exists)"
@@ -7599,6 +8644,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>F2</strong>, check if Audit SKU (<strong>E2</strong>) is missing (<code>#N/A</code>) from catalog <strong>$A$2:$B$6</strong> (exact match): output <code>\"New SKU Needed\"</code> if missing, else <code>\"Exists\"</code>, then drag down through <strong>F4</strong>.",
     "expectedOutcome": "Exists (F2:F4 → Exists, New SKU Needed, Exists)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "ISERROR",
@@ -7610,7 +8660,11 @@ const ALL_EXERCISES = [
     "syntax": "=ISERROR(value)",
     "example": "=ISERROR(A1)",
     "explanation": "Data Quality Error Counter: Evaluates formula calculations and safeguards against error publication.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>ISERROR</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D5</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>D2</strong>, evaluate revenue per unit <code>B2 / C2</code>: if an error occurs, output <code>\"Check Inputs\"</code>, else return the calculated quotient using <code>=IF(ISERROR(B2/C2), \"Check Inputs\", B2/C2)</code>, then drag down to <strong>D5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 3
@@ -7665,7 +8719,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of ISERROR.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>ISERROR</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, apply <code>ISERROR</code> directly using <code>=IF(ISERROR(B2/C2), \"Check Inputs\", B2/C2)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -7715,14 +8773,22 @@ const ALL_EXERCISES = [
             "N/A",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, calculate unit rate <strong>B2 / C2</strong>; if an error occurs (such as division by zero or text), return <code>\"Check Inputs\"</code>, otherwise return the quotient, then drag down through <strong>D5</strong>.",
         "expectedOutcome": "200 (D2:D5 → 200, Check Inputs, 250, Check Inputs)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Data Quality Error Counter: Evaluates formula calculations and safeguards against error publication.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>ISERROR</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, evaluate revenue per unit <code>B2 / C2</code>: if an error occurs, output <code>\"Check Inputs\"</code>, else return the calculated quotient using <code>=IF(ISERROR(B2/C2), \"Check Inputs\", B2/C2)</code>, then drag down to <strong>D5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -7772,14 +8838,22 @@ const ALL_EXERCISES = [
             "N/A",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, calculate unit rate <strong>B2 / C2</strong>; if an error occurs (such as division by zero or text), return <code>\"Check Inputs\"</code>, otherwise return the quotient, then drag down through <strong>D5</strong>.",
         "expectedOutcome": "200 (D2:D5 → 200, Check Inputs, 250, Check Inputs)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using ISERROR.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>ISERROR</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, evaluate revenue per unit <code>B2 / C2</code>: if an error occurs, output <code>\"Check Inputs\"</code>, else return the calculated quotient using <code>=IF(ISERROR(B2/C2), \"Check Inputs\", B2/C2)</code>, then drag down to <strong>D5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -7829,6 +8903,7 @@ const ALL_EXERCISES = [
             "N/A",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, calculate unit rate <strong>B2 / C2</strong>; if an error occurs (such as division by zero or text), return <code>\"Check Inputs\"</code>, otherwise return the quotient, then drag down through <strong>D5</strong>.",
         "expectedOutcome": "200 (D2:D5 → 200, Check Inputs, 250, Check Inputs)"
@@ -7836,6 +8911,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>D2</strong>, calculate unit rate <strong>B2 / C2</strong>; if an error occurs (such as division by zero or text), return <code>\"Check Inputs\"</code>, otherwise return the quotient, then drag down through <strong>D5</strong>.",
     "expectedOutcome": "200 (D2:D5 → 200, Check Inputs, 250, Check Inputs)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "SUMIF",
@@ -7849,7 +8929,11 @@ const ALL_EXERCISES = [
     "syntax": "=SUMIF(range, criteria, [sum_range])",
     "example": "=SUMIF(A1:A10, \"Cloud\", B1:B10)",
     "explanation": "Category Expense Audit: Sums all ledger transactions tagged with a specific operational category.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>SUMIF</code> in cell <strong>F7</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>F7</strong>, audit total revenue across all orders where Category is <code>\"Cloud\"</code> using <code>=SUMIF(C2:C6, \"Cloud\", F2:F6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 6,
       "col": 5
@@ -7932,7 +9016,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Category Expense Audit: Sum all revenue tagged \"Cloud\" across the ledger.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>SUMIF</code> in cell <strong>F7</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>F7</strong>, audit total revenue across all orders where Category is <code>\"Cloud\"</code> using <code>=SUMIF(C2:C6, \"Cloud\", F2:F6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 6,
           "col": 5
@@ -8010,14 +9098,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>F7</strong>, sum total Revenue (<strong>F2:F6</strong>) for all orders where Category (<strong>C2:C6</strong>) equals <code>\"Cloud\"</code>.",
         "expectedOutcome": "17,000"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Variance Comparison: Calculate regional difference by subtracting North sum from South sum.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>SUMIF</code> in cell <strong>F7</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>F7</strong>, calculate the revenue variance between South and North regions using <code>=SUMIF(B2:B6, \"South\", F2:F6) - SUMIF(B2:B6, \"North\", F2:F6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 6,
           "col": 5
@@ -8095,14 +9191,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>F7</strong>, calculate the revenue difference between the <code>\"South\"</code> region and the <code>\"North\"</code> region across Region (<strong>B2:B6</strong>) and Revenue (<strong>F2:F6</strong>).",
         "expectedOutcome": "8,500"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Dynamic Wildcard Audit: Sum revenue for items matching cleaned search text with wildcards.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>SUMIF</code> in cell <strong>D8</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D8</strong>, sum revenue for records matching the trimmed search keyword in <strong>D2</strong> using <code>=SUMIF(C2:C6, \"*\"&TRIM(D2)&\"*\", F2:F6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 7,
           "col": 3
@@ -8174,6 +9278,7 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D8</strong>, sum Revenue (<strong>F2:F6</strong>) for all rows whose Category (<strong>C2:C6</strong>) contains the trimmed search keyword in <strong>D2</strong> (using wildcard matching).",
         "expectedOutcome": "17,000"
@@ -8181,6 +9286,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>F7</strong>, calculate the revenue difference between the <code>\"South\"</code> region and the <code>\"North\"</code> region across Region (<strong>B2:B6</strong>) and Revenue (<strong>F2:F6</strong>).",
     "expectedOutcome": "8,500"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "SUMIFS",
@@ -8195,7 +9305,11 @@ const ALL_EXERCISES = [
     "syntax": "=SUMIFS(sum_range, criteria_range1, criteria1, ...)",
     "example": "=SUMIFS(A1:A10, B1:B10, \"South\", C1:C10, \"Paid\")",
     "explanation": "Multi-Criteria Sales Commission: Sums revenue for high-volume paid transactions matching several conditions.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>SUMIFS</code> in cell <strong>F7</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>F7</strong>, calculate total commissionable revenue summing Revenue (<strong>F2:F6</strong>) where Region is <code>\"South\"</code>, Status is <code>\"Paid\"</code>, and Units are <code>&gt;= 20</code> using <code>=SUMIFS(F2:F6, B2:B6, \"South\", G2:G6, \"Paid\", D2:D6, \">=20\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 6,
       "col": 5
@@ -8278,7 +9392,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Multi-criteria summing matching both Region and Category.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>SUMIFS</code> in cell <strong>F7</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>F7</strong>, sum Revenue where Region is <code>\"South\"</code> and Category is <code>\"Cloud\"</code> using <code>=SUMIFS(F2:F6, B2:B6, \"South\", C2:C6, \"Cloud\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 6,
           "col": 5
@@ -8356,14 +9474,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>F7</strong>, sum Revenue (<strong>F2:F6</strong>) where Region (<strong>B2:B6</strong>) is <code>\"South\"</code> AND Category (<strong>C2:C6</strong>) is <code>\"Cloud\"</code>.",
         "expectedOutcome": "7,500"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Dynamic Threshold Sum: Sum revenue for South region exceeding minimum unit threshold.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>SUMIFS</code> in cell <strong>F7</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>F7</strong>, sum Revenue where Region is <code>\"South\"</code> and Units are <code>&gt;= 20</code> using <code>=SUMIFS(F2:F6, B2:B6, \"South\", D2:D6, \">=20\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 6,
           "col": 5
@@ -8441,14 +9567,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>F7</strong>, sum Revenue (<strong>F2:F6</strong>) where Region (<strong>B2:B6</strong>) is <code>\"South\"</code> AND Units (<strong>D2:D6</strong>) are <code>&gt;= 20</code>.",
         "expectedOutcome": "7,500"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-Condition Commission Audit: Match Region, Paid status, and high-volume unit quota.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>SUMIFS</code> in cell <strong>F7</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>F7</strong>, calculate eligible commission revenue summing Revenue (<strong>F2:F6</strong>) where Region is <code>\"South\"</code>, Status is <code>\"Paid\"</code>, and Units are <code>&gt;= 20</code> using <code>=SUMIFS(F2:F6, B2:B6, \"South\", G2:G6, \"Paid\", D2:D6, \">=20\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 6,
           "col": 5
@@ -8526,6 +9660,7 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>F7</strong>, sum commission-eligible Revenue (<strong>F2:F6</strong>) where Region (<strong>B2:B6</strong>) is <code>\"South\"</code>, Status (<strong>G2:G6</strong>) is <code>\"Paid\"</code>, AND Units (<strong>D2:D6</strong>) are <code>&gt;= 20</code>.",
         "expectedOutcome": "7,500"
@@ -8533,6 +9668,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>F7</strong>, sum Revenue (<strong>F2:F6</strong>) where Region (<strong>B2:B6</strong>) is <code>\"South\"</code> AND Units (<strong>D2:D6</strong>) are <code>&gt;= 20</code>.",
     "expectedOutcome": "7,500"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "NUMBERVALUE",
@@ -8546,7 +9686,11 @@ const ALL_EXERCISES = [
     "syntax": "=NUMBERVALUE(text, [decimal_separator], [group_separator])",
     "example": "=NUMBERVALUE(A1, \",\", \".\")",
     "explanation": "European Bank Statement Cleanup: Parses European formatted currency text and applies tax calculations.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>NUMBERVALUE</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>C2</strong>, parse the European text amount in <strong>B2</strong> into a real number and add 18% GST using <code>=NUMBERVALUE(B2, \",\", \".\") * 1.18</code>, then drag down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 2
@@ -8590,7 +9734,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of NUMBERVALUE.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>NUMBERVALUE</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, apply <code>NUMBERVALUE</code> directly using <code>=NUMBERVALUE(B2, \",\", \".\") * 1.18</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -8629,14 +9777,22 @@ const ALL_EXERCISES = [
             "3.800,00",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, parse the European text amount in <strong>B2</strong> (decimal separator <code>\",\"</code>, group separator <code>\".\"</code>) into a real number and multiply by <strong>1.18</strong> (18% GST), then drag down through <strong>C4</strong>.",
         "expectedOutcome": "1,711.94 (C2:C4 → 1711.94, 2950.59, 4484)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "European Bank Statement Cleanup: Parses European formatted currency text and applies tax calculations.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>NUMBERVALUE</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, parse the European text amount in <strong>B2</strong> into a real number and add 18% GST using <code>=NUMBERVALUE(B2, \",\", \".\") * 1.18</code>, then drag down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -8675,14 +9831,22 @@ const ALL_EXERCISES = [
             "3.800,00",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, parse the European text amount in <strong>B2</strong> (decimal separator <code>\",\"</code>, group separator <code>\".\"</code>) into a real number and multiply by <strong>1.18</strong> (18% GST), then drag down through <strong>C4</strong>.",
         "expectedOutcome": "1,711.94 (C2:C4 → 1711.94, 2950.59, 4484)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using NUMBERVALUE.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>NUMBERVALUE</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, parse the European text amount in <strong>B2</strong> into a real number and add 18% GST using <code>=NUMBERVALUE(B2, \",\", \".\") * 1.18</code>, then drag down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -8721,6 +9885,7 @@ const ALL_EXERCISES = [
             "3.800,00",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, parse the European text amount in <strong>B2</strong> (decimal separator <code>\",\"</code>, group separator <code>\".\"</code>) into a real number and multiply by <strong>1.18</strong> (18% GST), then drag down through <strong>C4</strong>.",
         "expectedOutcome": "1,711.94 (C2:C4 → 1711.94, 2950.59, 4484)"
@@ -8728,6 +9893,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>C2</strong>, parse the European text amount in <strong>B2</strong> (decimal separator <code>\",\"</code>, group separator <code>\".\"</code>) into a real number and multiply by <strong>1.18</strong> (18% GST), then drag down through <strong>C4</strong>.",
     "expectedOutcome": "1,711.94 (C2:C4 → 1711.94, 2950.59, 4484)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "CHAR",
@@ -8739,7 +9909,11 @@ const ALL_EXERCISES = [
     "syntax": "=CHAR(number)",
     "example": "=CHAR(10)",
     "explanation": "Multi-Line Mailing Label Builder: Inserts ASCII control characters like line break CHAR(10) between address parts.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>CHAR</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D3</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>D2</strong>, generate a multi-line shipping label combining Name (<strong>A2</strong>), Street (<strong>B2</strong>), and City (<strong>C2</strong>) separated by line breaks using <code>=A2 & CHAR(10) & B2 & CHAR(10) & C2</code>, then drag down to <strong>D3</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 3
@@ -8780,7 +9954,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of CHAR.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>CHAR</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D3</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, apply <code>CHAR</code> directly using <code>=A2 & CHAR(10) & B2 & CHAR(10) & C2</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -8816,14 +9994,22 @@ const ALL_EXERCISES = [
             "Mumbai 400020",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, build a multi-line shipping label combining Name (<strong>A2</strong>), Street Address (<strong>B2</strong>), and City &amp; PIN (<strong>C2</strong>) separated by line breaks (<code>CHAR(10)</code>), then drag down through <strong>D3</strong>.",
         "expectedOutcome": "3-line label for Ananya Sharma (D2:D3)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Multi-Line Mailing Label Builder: Inserts ASCII control characters like line break CHAR(10) between address parts.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>CHAR</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D3</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, generate a multi-line shipping label combining Name (<strong>A2</strong>), Street (<strong>B2</strong>), and City (<strong>C2</strong>) separated by line breaks using <code>=A2 & CHAR(10) & B2 & CHAR(10) & C2</code>, then drag down to <strong>D3</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -8859,14 +10045,22 @@ const ALL_EXERCISES = [
             "Mumbai 400020",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, build a multi-line shipping label combining Name (<strong>A2</strong>), Street Address (<strong>B2</strong>), and City &amp; PIN (<strong>C2</strong>) separated by line breaks (<code>CHAR(10)</code>), then drag down through <strong>D3</strong>.",
         "expectedOutcome": "3-line label for Ananya Sharma (D2:D3)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using CHAR.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>CHAR</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D3</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, generate a multi-line shipping label combining Name (<strong>A2</strong>), Street (<strong>B2</strong>), and City (<strong>C2</strong>) separated by line breaks using <code>=A2 & CHAR(10) & B2 & CHAR(10) & C2</code>, then drag down to <strong>D3</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -8902,6 +10096,7 @@ const ALL_EXERCISES = [
             "Mumbai 400020",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, build a multi-line shipping label combining Name (<strong>A2</strong>), Street Address (<strong>B2</strong>), and City &amp; PIN (<strong>C2</strong>) separated by line breaks (<code>CHAR(10)</code>), then drag down through <strong>D3</strong>.",
         "expectedOutcome": "3-line label for Ananya Sharma (D2:D3)"
@@ -8909,6 +10104,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>D2</strong>, build a multi-line shipping label combining Name (<strong>A2</strong>), Street Address (<strong>B2</strong>), and City &amp; PIN (<strong>C2</strong>) separated by line breaks (<code>CHAR(10)</code>), then drag down through <strong>D3</strong>.",
     "expectedOutcome": "3-line label for Ananya Sharma (D2:D3)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "UNICODE",
@@ -8920,7 +10120,11 @@ const ALL_EXERCISES = [
     "syntax": "=UNICODE(text)",
     "example": "=UNICODE(A1)",
     "explanation": "Data Encoding Validator: Verifies the exact starting Unicode code point of imported SKU data.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>UNICODE</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>B2</strong>, inspect the character encoding of the leading letter of SKU in <strong>A2</strong> using <code>=UNICODE(LEFT(A2, 1))</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 1
@@ -8960,7 +10164,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of UNICODE.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>UNICODE</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, apply <code>UNICODE</code> directly using <code>=UNICODE(LEFT(A2, 1))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -8995,14 +10203,22 @@ const ALL_EXERCISES = [
             "ORD-0099",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, return the Unicode code point of the first character of Product SKU (<strong>A2</strong>), then drag down through <strong>B4</strong>.",
         "expectedOutcome": "83 (B2:B4 → 83, 73, 79)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Data Encoding Validator: Verifies the exact starting Unicode code point of imported SKU data.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>UNICODE</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, inspect the character encoding of the leading letter of SKU in <strong>A2</strong> using <code>=UNICODE(LEFT(A2, 1))</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -9037,14 +10253,22 @@ const ALL_EXERCISES = [
             "ORD-0099",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, return the Unicode code point of the first character of Product SKU (<strong>A2</strong>), then drag down through <strong>B4</strong>.",
         "expectedOutcome": "83 (B2:B4 → 83, 73, 79)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using UNICODE.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>UNICODE</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, inspect the character encoding of the leading letter of SKU in <strong>A2</strong> using <code>=UNICODE(LEFT(A2, 1))</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -9079,6 +10303,7 @@ const ALL_EXERCISES = [
             "ORD-0099",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, return the Unicode code point of the first character of Product SKU (<strong>A2</strong>), then drag down through <strong>B4</strong>.",
         "expectedOutcome": "83 (B2:B4 → 83, 73, 79)"
@@ -9086,6 +10311,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>B2</strong>, return the Unicode code point of the first character of Product SKU (<strong>A2</strong>), then drag down through <strong>B4</strong>.",
     "expectedOutcome": "83 (B2:B4 → 83, 73, 79)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "UNICHAR",
@@ -9097,7 +10327,11 @@ const ALL_EXERCISES = [
     "syntax": "=UNICHAR(number)",
     "example": "=UNICHAR(9733)",
     "explanation": "KPI Status Star Rating: Generates graphical Unicode rating stars (★) based on customer review scores.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>UNICHAR</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>C2</strong>, render dynamic visual star rating glyphs (code 9733) repeated according to the CSAT score in <strong>B2</strong> using <code>=REPT(UNICHAR(9733), B2)</code>, then drag down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 2
@@ -9141,7 +10375,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of UNICHAR.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>UNICHAR</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, apply <code>UNICHAR</code> directly using <code>=REPT(UNICHAR(9733), B2)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -9180,14 +10418,22 @@ const ALL_EXERCISES = [
             3,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, render a star rating by repeating Unicode star <code>9733</code> (★) according to the CSAT Rating in <strong>B2</strong>, then drag down through <strong>C4</strong>.",
         "expectedOutcome": "★★★★★ (C2:C4 → 5, 4, 3 stars)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "KPI Status Star Rating: Generates graphical Unicode rating stars (★) based on customer review scores.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>UNICHAR</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, render dynamic visual star rating glyphs (code 9733) repeated according to the CSAT score in <strong>B2</strong> using <code>=REPT(UNICHAR(9733), B2)</code>, then drag down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -9226,14 +10472,22 @@ const ALL_EXERCISES = [
             3,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, render a star rating by repeating Unicode star <code>9733</code> (★) according to the CSAT Rating in <strong>B2</strong>, then drag down through <strong>C4</strong>.",
         "expectedOutcome": "★★★★★ (C2:C4 → 5, 4, 3 stars)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using UNICHAR.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>UNICHAR</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, render dynamic visual star rating glyphs (code 9733) repeated according to the CSAT score in <strong>B2</strong> using <code>=REPT(UNICHAR(9733), B2)</code>, then drag down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -9272,6 +10526,7 @@ const ALL_EXERCISES = [
             3,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, render a star rating by repeating Unicode star <code>9733</code> (★) according to the CSAT Rating in <strong>B2</strong>, then drag down through <strong>C4</strong>.",
         "expectedOutcome": "★★★★★ (C2:C4 → 5, 4, 3 stars)"
@@ -9279,6 +10534,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>C2</strong>, render a star rating by repeating Unicode star <code>9733</code> (★) according to the CSAT Rating in <strong>B2</strong>, then drag down through <strong>C4</strong>.",
     "expectedOutcome": "★★★★★ (C2:C4 → 5, 4, 3 stars)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "HYPERLINK",
@@ -9291,7 +10551,11 @@ const ALL_EXERCISES = [
     "syntax": "=HYPERLINK(link_location, [friendly_name])",
     "example": "=HYPERLINK(\"https://corp.com\", \"Open Portal\")",
     "explanation": "Dynamic Support Ticket Launcher: Constructs clickable ticket management links from base URL and ticket ID.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>HYPERLINK</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C3</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>C2</strong>, create an interactive web link to ticket <strong>A2</strong> with friendly label <code>\"Open TCK-1042\"</code> using <code>=HYPERLINK(\"https://helpdesk.io/\" & A2, \"Open \" & A2)</code>, then drag down to <strong>C3</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 2
@@ -9329,7 +10593,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of HYPERLINK.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>HYPERLINK</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C3</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, apply <code>HYPERLINK</code> directly using <code>=HYPERLINK(\"https://helpdesk.io/\" & A2, \"Open \" & A2)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -9362,14 +10630,22 @@ const ALL_EXERCISES = [
             "P2 - Moderate",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, create a clickable hyperlink to <code>\"https://helpdesk.io/\" &amp; A2</code> with friendly label <code>\"Open \" &amp; A2</code>, then drag down through <strong>C3</strong>.",
         "expectedOutcome": "Open TCK-1042 (C2:C3 → Open TCK-1042, Open TCK-2089)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Dynamic Support Ticket Launcher: Constructs clickable ticket management links from base URL and ticket ID.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>HYPERLINK</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C3</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, create an interactive web link to ticket <strong>A2</strong> with friendly label <code>\"Open TCK-1042\"</code> using <code>=HYPERLINK(\"https://helpdesk.io/\" & A2, \"Open \" & A2)</code>, then drag down to <strong>C3</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -9402,14 +10678,22 @@ const ALL_EXERCISES = [
             "P2 - Moderate",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, create a clickable hyperlink to <code>\"https://helpdesk.io/\" &amp; A2</code> with friendly label <code>\"Open \" &amp; A2</code>, then drag down through <strong>C3</strong>.",
         "expectedOutcome": "Open TCK-1042 (C2:C3 → Open TCK-1042, Open TCK-2089)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using HYPERLINK.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>HYPERLINK</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C3</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, create an interactive web link to ticket <strong>A2</strong> with friendly label <code>\"Open TCK-1042\"</code> using <code>=HYPERLINK(\"https://helpdesk.io/\" & A2, \"Open \" & A2)</code>, then drag down to <strong>C3</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -9442,6 +10726,7 @@ const ALL_EXERCISES = [
             "P2 - Moderate",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, create a clickable hyperlink to <code>\"https://helpdesk.io/\" &amp; A2</code> with friendly label <code>\"Open \" &amp; A2</code>, then drag down through <strong>C3</strong>.",
         "expectedOutcome": "Open TCK-1042 (C2:C3 → Open TCK-1042, Open TCK-2089)"
@@ -9449,6 +10734,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>C2</strong>, create a clickable hyperlink to <code>\"https://helpdesk.io/\" &amp; A2</code> with friendly label <code>\"Open \" &amp; A2</code>, then drag down through <strong>C3</strong>.",
     "expectedOutcome": "Open TCK-1042 (C2:C3 → Open TCK-1042, Open TCK-2089)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "IFERROR",
@@ -9461,7 +10751,11 @@ const ALL_EXERCISES = [
     "syntax": "=IFERROR(value, value_if_error)",
     "example": "=IFERROR(A1/B1, 0)",
     "explanation": "Safe Unit Margin Calculator: Safeguards gross margin computations against division by zero.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>IFERROR</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D5</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>D2</strong>, compute profit margin <code>(Revenue - Cost) / Revenue</code> safely suppressing <code>#DIV/0!</code> errors with <code>0</code> on zero-revenue products using <code>=IFERROR((B2-C2)/B2, 0)</code>, then drag down to <strong>D5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 3
@@ -9516,7 +10810,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of IFERROR.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>IFERROR</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, apply <code>IFERROR</code> directly using <code>=IFERROR((B2-C2)/B2, 0)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -9566,14 +10864,22 @@ const ALL_EXERCISES = [
             1200,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, compute Net Margin <code>(B2 - C2) / B2</code> while replacing any <code>#DIV/0!</code> errors on zero-revenue rows with <strong>0</strong>, then drag down through <strong>D5</strong>.",
         "expectedOutcome": "0.36 (D2:D5 → 0.36, 0, 0.4, 0)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Safe Unit Margin Calculator: Safeguards gross margin computations against division by zero.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>IFERROR</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, compute profit margin <code>(Revenue - Cost) / Revenue</code> safely suppressing <code>#DIV/0!</code> errors with <code>0</code> on zero-revenue products using <code>=IFERROR((B2-C2)/B2, 0)</code>, then drag down to <strong>D5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -9623,14 +10929,22 @@ const ALL_EXERCISES = [
             1200,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, compute Net Margin <code>(B2 - C2) / B2</code> while replacing any <code>#DIV/0!</code> errors on zero-revenue rows with <strong>0</strong>, then drag down through <strong>D5</strong>.",
         "expectedOutcome": "0.36 (D2:D5 → 0.36, 0, 0.4, 0)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using IFERROR.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>IFERROR</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, compute profit margin <code>(Revenue - Cost) / Revenue</code> safely suppressing <code>#DIV/0!</code> errors with <code>0</code> on zero-revenue products using <code>=IFERROR((B2-C2)/B2, 0)</code>, then drag down to <strong>D5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -9680,6 +10994,7 @@ const ALL_EXERCISES = [
             1200,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, compute Net Margin <code>(B2 - C2) / B2</code> while replacing any <code>#DIV/0!</code> errors on zero-revenue rows with <strong>0</strong>, then drag down through <strong>D5</strong>.",
         "expectedOutcome": "0.36 (D2:D5 → 0.36, 0, 0.4, 0)"
@@ -9687,6 +11002,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>D2</strong>, compute Net Margin <code>(B2 - C2) / B2</code> while replacing any <code>#DIV/0!</code> errors on zero-revenue rows with <strong>0</strong>, then drag down through <strong>D5</strong>.",
     "expectedOutcome": "0.36 (D2:D5 → 0.36, 0, 0.4, 0)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "IFNA",
@@ -9699,7 +11019,11 @@ const ALL_EXERCISES = [
     "syntax": "=IFNA(value, value_if_na)",
     "example": "=IFNA(VLOOKUP(A1, B:C, 2, FALSE), \"Not Found\")",
     "explanation": "Graceful HR Directory Lookup: Traps lookup #N/A results to output friendly default roles.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>IFNA</code> in cell <strong>F2</strong>, drag the fill handle down to <strong>F4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>F2</strong>, look up the Staff ID in <strong>E2</strong> against directory <code>$A$2:$C$6</code>; if missing, return <code>\"Contractor\"</code> instead of <code>#N/A</code> using <code>=IFNA(VLOOKUP(E2, $A$2:$C$6, 2, FALSE), \"Contractor\")</code>, then drag down to <strong>F4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 5
@@ -9771,7 +11095,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of IFNA.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>IFNA</code> in cell <strong>F2</strong>, drag the fill handle down to <strong>F4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>F2</strong>, apply <code>IFNA</code> directly using <code>=IFNA(VLOOKUP(E2, $A$2:$C$6, 2, FALSE), \"Contractor\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 5
@@ -9838,14 +11166,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>F2</strong>, look up Lookup ID (<strong>E2</strong>) in directory <strong>$A$2:$C$6</strong> to return Official Name (column 2, exact match); if not found (<code>#N/A</code>), return <code>\"Contractor\"</code>, then drag down through <strong>F4</strong>.",
         "expectedOutcome": "Divya Rao (F2:F4 → Divya Rao, Contractor, Aarav Patel)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Graceful HR Directory Lookup: Traps lookup #N/A results to output friendly default roles.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>IFNA</code> in cell <strong>F2</strong>, drag the fill handle down to <strong>F4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>F2</strong>, look up the Staff ID in <strong>E2</strong> against directory <code>$A$2:$C$6</code>; if missing, return <code>\"Contractor\"</code> instead of <code>#N/A</code> using <code>=IFNA(VLOOKUP(E2, $A$2:$C$6, 2, FALSE), \"Contractor\")</code>, then drag down to <strong>F4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 5
@@ -9912,14 +11248,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>F2</strong>, look up Lookup ID (<strong>E2</strong>) in directory <strong>$A$2:$C$6</strong> to return Official Name (column 2, exact match); if not found (<code>#N/A</code>), return <code>\"Contractor\"</code>, then drag down through <strong>F4</strong>.",
         "expectedOutcome": "Divya Rao (F2:F4 → Divya Rao, Contractor, Aarav Patel)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using IFNA.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>IFNA</code> in cell <strong>F2</strong>, drag the fill handle down to <strong>F4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>F2</strong>, look up the Staff ID in <strong>E2</strong> against directory <code>$A$2:$C$6</code>; if missing, return <code>\"Contractor\"</code> instead of <code>#N/A</code> using <code>=IFNA(VLOOKUP(E2, $A$2:$C$6, 2, FALSE), \"Contractor\")</code>, then drag down to <strong>F4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 5
@@ -9986,6 +11330,7 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>F2</strong>, look up Lookup ID (<strong>E2</strong>) in directory <strong>$A$2:$C$6</strong> to return Official Name (column 2, exact match); if not found (<code>#N/A</code>), return <code>\"Contractor\"</code>, then drag down through <strong>F4</strong>.",
         "expectedOutcome": "Divya Rao (F2:F4 → Divya Rao, Contractor, Aarav Patel)"
@@ -9993,6 +11338,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>F2</strong>, look up Lookup ID (<strong>E2</strong>) in directory <strong>$A$2:$C$6</strong> to return Official Name (column 2, exact match); if not found (<code>#N/A</code>), return <code>\"Contractor\"</code>, then drag down through <strong>F4</strong>.",
     "expectedOutcome": "Divya Rao (F2:F4 → Divya Rao, Contractor, Aarav Patel)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "SWITCH",
@@ -10009,7 +11359,11 @@ const ALL_EXERCISES = [
     "syntax": "=SWITCH(expression, val1, result1, [val2], [result2], ..., [default])",
     "example": "=SWITCH(A1, \"North\", 1, \"South\", 2, 0)",
     "explanation": "Regional Tax Rate Mapper: Matches state codes to specific tax brackets and calculates tax totals.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>SWITCH</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D5</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>D2</strong>, calculate sales tax by mapping state in <strong>B2</strong> (<code>\"TN\"</code>: 18%, <code>\"KA\"</code>: 18%, <code>\"MH\"</code>: 12%, default: 5%) multiplied by Subtotal in <strong>C2</strong> using <code>=C2 * SWITCH(B2, \"TN\", 0.18, \"KA\", 0.18, \"MH\", 0.12, 0.05)</code>, then drag down to <strong>D5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 3
@@ -10064,7 +11418,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of SWITCH.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>SWITCH</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, apply <code>SWITCH</code> directly using <code>=C2 * SWITCH(B2, \"TN\", 0.18, \"KA\", 0.18, \"MH\", 0.12, 0.05)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -10114,14 +11472,22 @@ const ALL_EXERCISES = [
             8000,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, multiply Subtotal (<strong>C2</strong>) by the regional tax rate mapped from State Code (<strong>B2</strong>): <code>\"TN\"</code> → <code>0.18</code>, <code>\"KA\"</code> → <code>0.18</code>, <code>\"MH\"</code> → <code>0.12</code>, default → <code>0.05</code>, then drag down through <strong>D5</strong>.",
         "expectedOutcome": "1,800 (D2:D5 → 1,800, 3,600, 1,800, 400)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Regional Tax Rate Mapper: Matches state codes to specific tax brackets and calculates tax totals.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>SWITCH</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, calculate sales tax by mapping state in <strong>B2</strong> (<code>\"TN\"</code>: 18%, <code>\"KA\"</code>: 18%, <code>\"MH\"</code>: 12%, default: 5%) multiplied by Subtotal in <strong>C2</strong> using <code>=C2 * SWITCH(B2, \"TN\", 0.18, \"KA\", 0.18, \"MH\", 0.12, 0.05)</code>, then drag down to <strong>D5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -10171,14 +11537,22 @@ const ALL_EXERCISES = [
             8000,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, multiply Subtotal (<strong>C2</strong>) by the regional tax rate mapped from State Code (<strong>B2</strong>): <code>\"TN\"</code> → <code>0.18</code>, <code>\"KA\"</code> → <code>0.18</code>, <code>\"MH\"</code> → <code>0.12</code>, default → <code>0.05</code>, then drag down through <strong>D5</strong>.",
         "expectedOutcome": "1,800 (D2:D5 → 1,800, 3,600, 1,800, 400)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using SWITCH.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>SWITCH</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, calculate sales tax by mapping state in <strong>B2</strong> (<code>\"TN\"</code>: 18%, <code>\"KA\"</code>: 18%, <code>\"MH\"</code>: 12%, default: 5%) multiplied by Subtotal in <strong>C2</strong> using <code>=C2 * SWITCH(B2, \"TN\", 0.18, \"KA\", 0.18, \"MH\", 0.12, 0.05)</code>, then drag down to <strong>D5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -10228,6 +11602,7 @@ const ALL_EXERCISES = [
             8000,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, multiply Subtotal (<strong>C2</strong>) by the regional tax rate mapped from State Code (<strong>B2</strong>): <code>\"TN\"</code> → <code>0.18</code>, <code>\"KA\"</code> → <code>0.18</code>, <code>\"MH\"</code> → <code>0.12</code>, default → <code>0.05</code>, then drag down through <strong>D5</strong>.",
         "expectedOutcome": "1,800 (D2:D5 → 1,800, 3,600, 1,800, 400)"
@@ -10235,6 +11610,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>D2</strong>, multiply Subtotal (<strong>C2</strong>) by the regional tax rate mapped from State Code (<strong>B2</strong>): <code>\"TN\"</code> → <code>0.18</code>, <code>\"KA\"</code> → <code>0.18</code>, <code>\"MH\"</code> → <code>0.12</code>, default → <code>0.05</code>, then drag down through <strong>D5</strong>.",
     "expectedOutcome": "1,800 (D2:D5 → 1,800, 3,600, 1,800, 400)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "TEXT",
@@ -10247,7 +11627,11 @@ const ALL_EXERCISES = [
     "syntax": "=TEXT(value, format_text)",
     "example": "=TEXT(A1, \"$#,##0\")",
     "explanation": "Executive Summary Sentence: Embeds formatted currency numbers into narrative business KPI statements.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>TEXT</code> in cell <strong>C2</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>C2</strong>, build an executive KPI sentence combining closed revenue in <strong>A2</strong> formatted with currency commas using <code>=\"Q4 Revenue closed at \" & TEXT(A2, \"$#,##0\") & \" with 99.8% SLA.\"</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 2
@@ -10270,7 +11654,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of TEXT.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TEXT</code> in cell <strong>C2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, apply <code>TEXT</code> directly using <code>=\"Q4 Revenue closed at \" & TEXT(A2, \"$#,##0\") & \" with 99.8% SLA.\"</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -10288,14 +11676,22 @@ const ALL_EXERCISES = [
             2000000,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, format Quarter Closed Revenue (<strong>A2</strong>) with <code>\"$#,##0\"</code> inside the exact headline: <code>\"Q4 Revenue closed at &lt;A2&gt; with 99.8% SLA.\"</code>.",
         "expectedOutcome": "Q4 Revenue closed at $2,450,000 with 99.8% SLA."
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Executive Summary Sentence: Embeds formatted currency numbers into narrative business KPI statements.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TEXT</code> in cell <strong>C2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, build an executive KPI sentence combining closed revenue in <strong>A2</strong> formatted with currency commas using <code>=\"Q4 Revenue closed at \" & TEXT(A2, \"$#,##0\") & \" with 99.8% SLA.\"</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -10313,14 +11709,22 @@ const ALL_EXERCISES = [
             2000000,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, format Quarter Closed Revenue (<strong>A2</strong>) with <code>\"$#,##0\"</code> inside the exact headline: <code>\"Q4 Revenue closed at &lt;A2&gt; with 99.8% SLA.\"</code>.",
         "expectedOutcome": "Q4 Revenue closed at $2,450,000 with 99.8% SLA."
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using TEXT.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TEXT</code> in cell <strong>C2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, build an executive KPI sentence combining closed revenue in <strong>A2</strong> formatted with currency commas using <code>=\"Q4 Revenue closed at \" & TEXT(A2, \"$#,##0\") & \" with 99.8% SLA.\"</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -10338,6 +11742,7 @@ const ALL_EXERCISES = [
             2000000,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, format Quarter Closed Revenue (<strong>A2</strong>) with <code>\"$#,##0\"</code> inside the exact headline: <code>\"Q4 Revenue closed at &lt;A2&gt; with 99.8% SLA.\"</code>.",
         "expectedOutcome": "Q4 Revenue closed at $2,450,000 with 99.8% SLA."
@@ -10345,6 +11750,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>C2</strong>, format Quarter Closed Revenue (<strong>A2</strong>) with <code>\"$#,##0\"</code> inside the exact headline: <code>\"Q4 Revenue closed at &lt;A2&gt; with 99.8% SLA.\"</code>.",
     "expectedOutcome": "Q4 Revenue closed at $2,450,000 with 99.8% SLA."
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "FIND",
@@ -10358,7 +11768,11 @@ const ALL_EXERCISES = [
     "syntax": "=FIND(find_text, within_text, [start_num])",
     "example": "=FIND(\"@\", A1)",
     "explanation": "Domain Length Calculator: Locates the @ delimiter in email addresses to measure user handle length.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>FIND</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>B2</strong>, determine the character length of the username handle in email <strong>A2</strong> by locating <code>\"@\"</code> using <code>=FIND(\"@\", A2) - 1</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 1
@@ -10398,7 +11812,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of FIND.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>FIND</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, apply <code>FIND</code> directly using <code>=FIND(\"@\", A2) - 1</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -10433,14 +11851,22 @@ const ALL_EXERCISES = [
             "priya@corp.com",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, calculate the character length of the username before <code>\"@\"</code> in Corporate Email Address (<strong>A2</strong>), then drag down through <strong>B4</strong>.",
         "expectedOutcome": "6 (B2:B4 → 6, 5, 5)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Domain Length Calculator: Locates the @ delimiter in email addresses to measure user handle length.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>FIND</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, determine the character length of the username handle in email <strong>A2</strong> by locating <code>\"@\"</code> using <code>=FIND(\"@\", A2) - 1</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -10475,14 +11901,22 @@ const ALL_EXERCISES = [
             "priya@corp.com",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, calculate the character length of the username before <code>\"@\"</code> in Corporate Email Address (<strong>A2</strong>), then drag down through <strong>B4</strong>.",
         "expectedOutcome": "6 (B2:B4 → 6, 5, 5)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using FIND.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>FIND</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, determine the character length of the username handle in email <strong>A2</strong> by locating <code>\"@\"</code> using <code>=FIND(\"@\", A2) - 1</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -10517,6 +11951,7 @@ const ALL_EXERCISES = [
             "priya@corp.com",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, calculate the character length of the username before <code>\"@\"</code> in Corporate Email Address (<strong>A2</strong>), then drag down through <strong>B4</strong>.",
         "expectedOutcome": "6 (B2:B4 → 6, 5, 5)"
@@ -10524,6 +11959,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>B2</strong>, calculate the character length of the username before <code>\"@\"</code> in Corporate Email Address (<strong>A2</strong>), then drag down through <strong>B4</strong>.",
     "expectedOutcome": "6 (B2:B4 → 6, 5, 5)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "SEARCH",
@@ -10537,7 +11977,11 @@ const ALL_EXERCISES = [
     "syntax": "=SEARCH(find_text, within_text, [start_num])",
     "example": "=SEARCH(\"urgent\", A1)",
     "explanation": "Keyword Ticket Classifier: Detects urgency terms case-insensitively to assign support ticket tier.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>SEARCH</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>B2</strong>, classify ticket <strong>A2</strong> as <code>\"High Priority\"</code> if it contains <code>\"urgent\"</code> (case-insensitive), else <code>\"Standard\"</code> using <code>=IF(ISNUMBER(SEARCH(\"urgent\", A2)), \"High Priority\", \"Standard\")</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 1
@@ -10577,7 +12021,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of SEARCH.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>SEARCH</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, apply <code>SEARCH</code> directly using <code>=IF(ISNUMBER(SEARCH(\"urgent\", A2)), \"High Priority\", \"Standard\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -10612,14 +12060,22 @@ const ALL_EXERCISES = [
             "System alert: Urgent CPU threshold",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, classify Support Ticket Subject (<strong>A2</strong>) as <code>\"High Priority\"</code> if it contains <code>\"urgent\"</code> (case-insensitive), otherwise <code>\"Standard\"</code>, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "High Priority (B2:B4 → High Priority, Standard, High Priority)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Keyword Ticket Classifier: Detects urgency terms case-insensitively to assign support ticket tier.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>SEARCH</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, classify ticket <strong>A2</strong> as <code>\"High Priority\"</code> if it contains <code>\"urgent\"</code> (case-insensitive), else <code>\"Standard\"</code> using <code>=IF(ISNUMBER(SEARCH(\"urgent\", A2)), \"High Priority\", \"Standard\")</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -10654,14 +12110,22 @@ const ALL_EXERCISES = [
             "System alert: Urgent CPU threshold",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, classify Support Ticket Subject (<strong>A2</strong>) as <code>\"High Priority\"</code> if it contains <code>\"urgent\"</code> (case-insensitive), otherwise <code>\"Standard\"</code>, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "High Priority (B2:B4 → High Priority, Standard, High Priority)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using SEARCH.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>SEARCH</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, classify ticket <strong>A2</strong> as <code>\"High Priority\"</code> if it contains <code>\"urgent\"</code> (case-insensitive), else <code>\"Standard\"</code> using <code>=IF(ISNUMBER(SEARCH(\"urgent\", A2)), \"High Priority\", \"Standard\")</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -10696,6 +12160,7 @@ const ALL_EXERCISES = [
             "System alert: Urgent CPU threshold",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, classify Support Ticket Subject (<strong>A2</strong>) as <code>\"High Priority\"</code> if it contains <code>\"urgent\"</code> (case-insensitive), otherwise <code>\"Standard\"</code>, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "High Priority (B2:B4 → High Priority, Standard, High Priority)"
@@ -10703,6 +12168,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>B2</strong>, classify Support Ticket Subject (<strong>A2</strong>) as <code>\"High Priority\"</code> if it contains <code>\"urgent\"</code> (case-insensitive), otherwise <code>\"Standard\"</code>, then drag down through <strong>B4</strong>.",
     "expectedOutcome": "High Priority (B2:B4 → High Priority, Standard, High Priority)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "REPLACE",
@@ -10717,7 +12187,11 @@ const ALL_EXERCISES = [
     "syntax": "=REPLACE(old_text, start_num, num_chars, new_text)",
     "example": "=REPLACE(A1, 1, 3, \"ORD\")",
     "explanation": "PCI-DSS Credit Card Masking: Masks confidential payment digits 5 through 13 with XXXX-XXXX.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>REPLACE</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>B2</strong>, mask the middle 9 characters of the card number in <strong>A2</strong> with <code>\"XXXX-XXXX\"</code> for PCI compliance using <code>=REPLACE(A2, 6, 9, \"XXXX-XXXX\")</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 1
@@ -10757,7 +12231,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of REPLACE.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>REPLACE</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, apply <code>REPLACE</code> directly using <code>=REPLACE(A2, 6, 9, \"XXXX-XXXX\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -10792,14 +12270,22 @@ const ALL_EXERCISES = [
             "3782-9901-2244-4567",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, mask the middle 9 characters starting at position <strong>6</strong> of Unmasked Card Number (<strong>A2</strong>) with <code>\"XXXX-XXXX\"</code>, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "4111-XXXX-XXXX-1234 (masked cards in B2:B4)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "PCI-DSS Credit Card Masking: Masks confidential payment digits 5 through 13 with XXXX-XXXX.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>REPLACE</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, mask the middle 9 characters of the card number in <strong>A2</strong> with <code>\"XXXX-XXXX\"</code> for PCI compliance using <code>=REPLACE(A2, 6, 9, \"XXXX-XXXX\")</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -10834,14 +12320,22 @@ const ALL_EXERCISES = [
             "3782-9901-2244-4567",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, mask the middle 9 characters starting at position <strong>6</strong> of Unmasked Card Number (<strong>A2</strong>) with <code>\"XXXX-XXXX\"</code>, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "4111-XXXX-XXXX-1234 (masked cards in B2:B4)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using REPLACE.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>REPLACE</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, mask the middle 9 characters of the card number in <strong>A2</strong> with <code>\"XXXX-XXXX\"</code> for PCI compliance using <code>=REPLACE(A2, 6, 9, \"XXXX-XXXX\")</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -10876,6 +12370,7 @@ const ALL_EXERCISES = [
             "3782-9901-2244-4567",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, mask the middle 9 characters starting at position <strong>6</strong> of Unmasked Card Number (<strong>A2</strong>) with <code>\"XXXX-XXXX\"</code>, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "4111-XXXX-XXXX-1234 (masked cards in B2:B4)"
@@ -10883,6 +12378,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>B2</strong>, mask the middle 9 characters starting at position <strong>6</strong> of Unmasked Card Number (<strong>A2</strong>) with <code>\"XXXX-XXXX\"</code>, then drag down through <strong>B4</strong>.",
     "expectedOutcome": "4111-XXXX-XXXX-1234 (masked cards in B2:B4)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "SUBSTITUTE",
@@ -10897,7 +12397,11 @@ const ALL_EXERCISES = [
     "syntax": "=SUBSTITUTE(text, old_text, new_text, [instance_num])",
     "example": "=SUBSTITUTE(A1, \" \", \"-\")",
     "explanation": "URL Slug Generator: Replaces spaces with hyphens in product titles and lowercases for web URLs.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>SUBSTITUTE</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>B2</strong>, generate a lowercase hyphenated web URL slug from product title <strong>A2</strong> using <code>=LOWER(SUBSTITUTE(TRIM(A2), \" \", \"-\"))</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 1
@@ -10937,7 +12441,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of SUBSTITUTE.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>SUBSTITUTE</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, apply <code>SUBSTITUTE</code> directly using <code>=LOWER(SUBSTITUTE(TRIM(A2), \" \", \"-\"))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -10972,14 +12480,22 @@ const ALL_EXERCISES = [
             "Database Cluster V2",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, trim Product Catalog Title (<strong>A2</strong>), replace spaces with hyphens (<code>\"-\"</code>), and convert the result to lowercase to generate an SEO URL slug, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "excel-mastery-pro (B2:B4 slugs)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "URL Slug Generator: Replaces spaces with hyphens in product titles and lowercases for web URLs.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>SUBSTITUTE</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, generate a lowercase hyphenated web URL slug from product title <strong>A2</strong> using <code>=LOWER(SUBSTITUTE(TRIM(A2), \" \", \"-\"))</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -11014,14 +12530,22 @@ const ALL_EXERCISES = [
             "Database Cluster V2",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, trim Product Catalog Title (<strong>A2</strong>), replace spaces with hyphens (<code>\"-\"</code>), and convert the result to lowercase to generate an SEO URL slug, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "excel-mastery-pro (B2:B4 slugs)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using SUBSTITUTE.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>SUBSTITUTE</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, generate a lowercase hyphenated web URL slug from product title <strong>A2</strong> using <code>=LOWER(SUBSTITUTE(TRIM(A2), \" \", \"-\"))</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -11056,6 +12580,7 @@ const ALL_EXERCISES = [
             "Database Cluster V2",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, trim Product Catalog Title (<strong>A2</strong>), replace spaces with hyphens (<code>\"-\"</code>), and convert the result to lowercase to generate an SEO URL slug, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "excel-mastery-pro (B2:B4 slugs)"
@@ -11063,6 +12588,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>B2</strong>, trim Product Catalog Title (<strong>A2</strong>), replace spaces with hyphens (<code>\"-\"</code>), and convert the result to lowercase to generate an SEO URL slug, then drag down through <strong>B4</strong>.",
     "expectedOutcome": "excel-mastery-pro (B2:B4 slugs)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "FORMULATEXT",
@@ -11074,7 +12604,11 @@ const ALL_EXERCISES = [
     "syntax": "=FORMULATEXT(reference)",
     "example": "=FORMULATEXT(A1)",
     "explanation": "Model Audit Documentation: Displays the live calculation formula used in totals for model governance.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>FORMULATEXT</code> in cell <strong>D7</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>D7</strong>, extract the live formula string operating in Grand Total cell <strong>C7</strong> for compliance review using <code>=FORMULATEXT(C7)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 6,
       "col": 3
@@ -11129,7 +12663,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of FORMULATEXT.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>FORMULATEXT</code> in cell <strong>D7</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D7</strong>, apply <code>FORMULATEXT</code> directly using <code>=FORMULATEXT(C7)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 6,
           "col": 3
@@ -11179,14 +12717,22 @@ const ALL_EXERCISES = [
             "=SUM(C2:C6)",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D7</strong>, display the exact formula text stored inside Grand Total cell <strong>C7</strong> for audit documentation.",
         "expectedOutcome": "=SUM(C2:C6)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Model Audit Documentation: Displays the live calculation formula used in totals for model governance.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>FORMULATEXT</code> in cell <strong>D7</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D7</strong>, extract the live formula string operating in Grand Total cell <strong>C7</strong> for compliance review using <code>=FORMULATEXT(C7)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 6,
           "col": 3
@@ -11236,14 +12782,22 @@ const ALL_EXERCISES = [
             "=SUM(C2:C6)",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D7</strong>, display the exact formula text stored inside Grand Total cell <strong>C7</strong> for audit documentation.",
         "expectedOutcome": "=SUM(C2:C6)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using FORMULATEXT.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>FORMULATEXT</code> in cell <strong>D7</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D7</strong>, extract the live formula string operating in Grand Total cell <strong>C7</strong> for compliance review using <code>=FORMULATEXT(C7)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 6,
           "col": 3
@@ -11293,6 +12847,7 @@ const ALL_EXERCISES = [
             "=SUM(C2:C6)",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D7</strong>, display the exact formula text stored inside Grand Total cell <strong>C7</strong> for audit documentation.",
         "expectedOutcome": "=SUM(C2:C6)"
@@ -11300,6 +12855,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>D7</strong>, display the exact formula text stored inside Grand Total cell <strong>C7</strong> for audit documentation.",
     "expectedOutcome": "=SUM(C2:C6)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "TEXTJOIN",
@@ -11315,7 +12875,11 @@ const ALL_EXERCISES = [
     "syntax": "=TEXTJOIN(delimiter, ignore_empty, text1, [text2], ...)",
     "example": "=TEXTJOIN(\", \", TRUE, A1:A5)",
     "explanation": "Comma-Separated Attendee List: Aggregates participant names while automatically skipping empty blanks.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>TEXTJOIN</code> in cell <strong>B9</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>B9</strong>, join all confirmed participant names from <strong>B2:B7</strong> into a clean comma-separated list skipping blank rows using <code>=TEXTJOIN(\", \", TRUE, B2:B7)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 8,
       "col": 1
@@ -11364,7 +12928,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of TEXTJOIN.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TEXTJOIN</code> in cell <strong>B9</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B9</strong>, apply <code>TEXTJOIN</code> directly using <code>=TEXTJOIN(\", \", TRUE, B2:B7)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 8,
           "col": 1
@@ -11408,14 +12976,22 @@ const ALL_EXERCISES = [
             "Summary Roster",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B9</strong>, join all non-empty attendee names in <strong>B2:B7</strong> separated by <code>\", \"</code> while ignoring blank seats.",
         "expectedOutcome": "Ananya Sharma, Rohan Verma, Priya Nair, Vikram Das"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Comma-Separated Attendee List: Aggregates participant names while automatically skipping empty blanks.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TEXTJOIN</code> in cell <strong>B9</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B9</strong>, join all confirmed participant names from <strong>B2:B7</strong> into a clean comma-separated list skipping blank rows using <code>=TEXTJOIN(\", \", TRUE, B2:B7)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 8,
           "col": 1
@@ -11459,14 +13035,22 @@ const ALL_EXERCISES = [
             "Summary Roster",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B9</strong>, join all non-empty attendee names in <strong>B2:B7</strong> separated by <code>\", \"</code> while ignoring blank seats.",
         "expectedOutcome": "Ananya Sharma, Rohan Verma, Priya Nair, Vikram Das"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using TEXTJOIN.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TEXTJOIN</code> in cell <strong>B9</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B9</strong>, join all confirmed participant names from <strong>B2:B7</strong> into a clean comma-separated list skipping blank rows using <code>=TEXTJOIN(\", \", TRUE, B2:B7)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 8,
           "col": 1
@@ -11510,6 +13094,7 @@ const ALL_EXERCISES = [
             "Summary Roster",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B9</strong>, join all non-empty attendee names in <strong>B2:B7</strong> separated by <code>\", \"</code> while ignoring blank seats.",
         "expectedOutcome": "Ananya Sharma, Rohan Verma, Priya Nair, Vikram Das"
@@ -11517,6 +13102,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>B9</strong>, join all non-empty attendee names in <strong>B2:B7</strong> separated by <code>\", \"</code> while ignoring blank seats.",
     "expectedOutcome": "Ananya Sharma, Rohan Verma, Priya Nair, Vikram Das"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "TEXTBEFORE",
@@ -11533,7 +13123,11 @@ const ALL_EXERCISES = [
     "syntax": "=TEXTBEFORE(text, delimiter, [instance_num], ...)",
     "example": "=TEXTBEFORE(A1, \"@\")",
     "explanation": "Username Extractor: Isolates the username account handle preceding the @ sign in corporate emails.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>TEXTBEFORE</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>B2</strong>, extract the employee handle preceding <code>\"@\"</code> in corporate email <strong>A2</strong> using <code>=TEXTBEFORE(A2, \"@\")</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 1
@@ -11573,7 +13167,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of TEXTBEFORE.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TEXTBEFORE</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, apply <code>TEXTBEFORE</code> directly using <code>=TEXTBEFORE(A2, \"@\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -11608,14 +13206,22 @@ const ALL_EXERCISES = [
             "priya.nair@corp.com",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, extract the account handle before <code>\"@\"</code> in Corporate Email (<strong>A2</strong>), then drag down through <strong>B4</strong>.",
         "expectedOutcome": "ananya.sharma (B2:B4 → ananya.sharma, rohan.verma, priya.nair)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Username Extractor: Isolates the username account handle preceding the @ sign in corporate emails.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TEXTBEFORE</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, extract the employee handle preceding <code>\"@\"</code> in corporate email <strong>A2</strong> using <code>=TEXTBEFORE(A2, \"@\")</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -11650,14 +13256,22 @@ const ALL_EXERCISES = [
             "priya.nair@corp.com",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, extract the account handle before <code>\"@\"</code> in Corporate Email (<strong>A2</strong>), then drag down through <strong>B4</strong>.",
         "expectedOutcome": "ananya.sharma (B2:B4 → ananya.sharma, rohan.verma, priya.nair)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using TEXTBEFORE.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TEXTBEFORE</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, extract the employee handle preceding <code>\"@\"</code> in corporate email <strong>A2</strong> using <code>=TEXTBEFORE(A2, \"@\")</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -11692,6 +13306,7 @@ const ALL_EXERCISES = [
             "priya.nair@corp.com",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, extract the account handle before <code>\"@\"</code> in Corporate Email (<strong>A2</strong>), then drag down through <strong>B4</strong>.",
         "expectedOutcome": "ananya.sharma (B2:B4 → ananya.sharma, rohan.verma, priya.nair)"
@@ -11699,6 +13314,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>B2</strong>, extract the account handle before <code>\"@\"</code> in Corporate Email (<strong>A2</strong>), then drag down through <strong>B4</strong>.",
     "expectedOutcome": "ananya.sharma (B2:B4 → ananya.sharma, rohan.verma, priya.nair)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "TEXTAFTER",
@@ -11715,7 +13335,11 @@ const ALL_EXERCISES = [
     "syntax": "=TEXTAFTER(text, delimiter, [instance_num], ...)",
     "example": "=TEXTAFTER(A1, \"@\")",
     "explanation": "Email Domain Extractor: Extracts the company host domain following the @ sign in corporate emails.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>TEXTAFTER</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>B2</strong>, extract the domain host following <code>\"@\"</code> in email <strong>A2</strong> in lowercase using <code>=LOWER(TEXTAFTER(A2, \"@\"))</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 1
@@ -11755,7 +13379,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of TEXTAFTER.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TEXTAFTER</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, apply <code>TEXTAFTER</code> directly using <code>=LOWER(TEXTAFTER(A2, \"@\"))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -11790,14 +13418,22 @@ const ALL_EXERCISES = [
             "priya@client.net",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, extract the host domain after <code>\"@\"</code> in Contact Email (<strong>A2</strong>) and convert it to lowercase, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "corp.com (B2:B4 → corp.com, partner.org, client.net)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Email Domain Extractor: Extracts the company host domain following the @ sign in corporate emails.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TEXTAFTER</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, extract the domain host following <code>\"@\"</code> in email <strong>A2</strong> in lowercase using <code>=LOWER(TEXTAFTER(A2, \"@\"))</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -11832,14 +13468,22 @@ const ALL_EXERCISES = [
             "priya@client.net",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, extract the host domain after <code>\"@\"</code> in Contact Email (<strong>A2</strong>) and convert it to lowercase, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "corp.com (B2:B4 → corp.com, partner.org, client.net)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using TEXTAFTER.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TEXTAFTER</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, extract the domain host following <code>\"@\"</code> in email <strong>A2</strong> in lowercase using <code>=LOWER(TEXTAFTER(A2, \"@\"))</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -11874,6 +13518,7 @@ const ALL_EXERCISES = [
             "priya@client.net",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, extract the host domain after <code>\"@\"</code> in Contact Email (<strong>A2</strong>) and convert it to lowercase, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "corp.com (B2:B4 → corp.com, partner.org, client.net)"
@@ -11881,6 +13526,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>B2</strong>, extract the host domain after <code>\"@\"</code> in Contact Email (<strong>A2</strong>) and convert it to lowercase, then drag down through <strong>B4</strong>.",
     "expectedOutcome": "corp.com (B2:B4 → corp.com, partner.org, client.net)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "DATEVALUE",
@@ -11892,7 +13542,11 @@ const ALL_EXERCISES = [
     "syntax": "=DATEVALUE(date_text)",
     "example": "=DATEVALUE(\"2026-11-01\")",
     "explanation": "Text-to-Date SLA Calculator: Converts text-formatted dates into numeric Excel serial dates and adds payment terms.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>DATEVALUE</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>B2</strong>, convert text date <strong>A2</strong> into a date and add 30-day invoice terms using <code>=DATEVALUE(A2) + 30</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 1
@@ -11927,7 +13581,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of DATEVALUE.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>DATEVALUE</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, apply <code>DATEVALUE</code> directly using <code>=DATEVALUE(A2) + 30</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -11957,14 +13615,22 @@ const ALL_EXERCISES = [
             "2026-05-10",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, convert Imported Text Date (<strong>A2</strong>) into an Excel serial date and add <strong>30</strong> days for payment maturity, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "Excel serial date (+30 days across B2:B4)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Text-to-Date SLA Calculator: Converts text-formatted dates into numeric Excel serial dates and adds payment terms.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>DATEVALUE</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, convert text date <strong>A2</strong> into a date and add 30-day invoice terms using <code>=DATEVALUE(A2) + 30</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -11994,14 +13660,22 @@ const ALL_EXERCISES = [
             "2026-05-10",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, convert Imported Text Date (<strong>A2</strong>) into an Excel serial date and add <strong>30</strong> days for payment maturity, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "Excel serial date (+30 days across B2:B4)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using DATEVALUE.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>DATEVALUE</code> in cell <strong>B2</strong>, drag the fill handle down to <strong>B4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, convert text date <strong>A2</strong> into a date and add 30-day invoice terms using <code>=DATEVALUE(A2) + 30</code>, then drag down to <strong>B4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -12031,6 +13705,7 @@ const ALL_EXERCISES = [
             "2026-05-10",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, convert Imported Text Date (<strong>A2</strong>) into an Excel serial date and add <strong>30</strong> days for payment maturity, then drag down through <strong>B4</strong>.",
         "expectedOutcome": "Excel serial date (+30 days across B2:B4)"
@@ -12038,6 +13713,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>B2</strong>, convert Imported Text Date (<strong>A2</strong>) into an Excel serial date and add <strong>30</strong> days for payment maturity, then drag down through <strong>B4</strong>.",
     "expectedOutcome": "Excel serial date (+30 days across B2:B4)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "TIMEVALUE",
@@ -12049,7 +13729,11 @@ const ALL_EXERCISES = [
     "syntax": "=TIMEVALUE(time_text)",
     "example": "=TIMEVALUE(\"09:30 AM\")",
     "explanation": "Shift Hours Calculator: Computes total billable shift hours between text clock-in and clock-out times.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>TIMEVALUE</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>C2</strong>, calculate total shift hours between Clock-In (<strong>A2</strong>) and Clock-Out (<strong>B2</strong>) using <code>=(TIMEVALUE(B2) - TIMEVALUE(A2)) * 24</code>, then drag down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 2
@@ -12093,7 +13777,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of TIMEVALUE.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TIMEVALUE</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, apply <code>TIMEVALUE</code> directly using <code>=(TIMEVALUE(B2) - TIMEVALUE(A2)) * 24</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -12132,14 +13820,22 @@ const ALL_EXERCISES = [
             "19:00",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, convert Clock-In (<strong>A2</strong>) and Clock-Out (<strong>B2</strong>) text strings into Excel times, compute their difference, and multiply by <strong>24</strong> for total worked hours, then drag down through <strong>C4</strong>.",
         "expectedOutcome": "8.5 (C2:C4 → 8.5, 8, 9)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Shift Hours Calculator: Computes total billable shift hours between text clock-in and clock-out times.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TIMEVALUE</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, calculate total shift hours between Clock-In (<strong>A2</strong>) and Clock-Out (<strong>B2</strong>) using <code>=(TIMEVALUE(B2) - TIMEVALUE(A2)) * 24</code>, then drag down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -12178,14 +13874,22 @@ const ALL_EXERCISES = [
             "19:00",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, convert Clock-In (<strong>A2</strong>) and Clock-Out (<strong>B2</strong>) text strings into Excel times, compute their difference, and multiply by <strong>24</strong> for total worked hours, then drag down through <strong>C4</strong>.",
         "expectedOutcome": "8.5 (C2:C4 → 8.5, 8, 9)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using TIMEVALUE.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TIMEVALUE</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, calculate total shift hours between Clock-In (<strong>A2</strong>) and Clock-Out (<strong>B2</strong>) using <code>=(TIMEVALUE(B2) - TIMEVALUE(A2)) * 24</code>, then drag down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -12224,6 +13928,7 @@ const ALL_EXERCISES = [
             "19:00",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, convert Clock-In (<strong>A2</strong>) and Clock-Out (<strong>B2</strong>) text strings into Excel times, compute their difference, and multiply by <strong>24</strong> for total worked hours, then drag down through <strong>C4</strong>.",
         "expectedOutcome": "8.5 (C2:C4 → 8.5, 8, 9)"
@@ -12231,6 +13936,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>C2</strong>, convert Clock-In (<strong>A2</strong>) and Clock-Out (<strong>B2</strong>) text strings into Excel times, compute their difference, and multiply by <strong>24</strong> for total worked hours, then drag down through <strong>C4</strong>.",
     "expectedOutcome": "8.5 (C2:C4 → 8.5, 8, 9)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "NETWORKDAYS",
@@ -12244,7 +13954,11 @@ const ALL_EXERCISES = [
     "syntax": "=NETWORKDAYS(start_date, end_date, [holidays])",
     "example": "=NETWORKDAYS(A1, B1)",
     "explanation": "Project Sprint Capacity: Multiplies working business days between dates by 8 hours/day for billable capacity.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>NETWORKDAYS</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>D2</strong>, calculate productive billable capacity (8 hrs/day) between Start Date (<strong>B2</strong>) and End Date (<strong>C2</strong>) using <code>=NETWORKDAYS(B2, C2) * 8</code>, then drag down to <strong>D4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 3
@@ -12292,7 +14006,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of NETWORKDAYS.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>NETWORKDAYS</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, apply <code>NETWORKDAYS</code> directly using <code>=NETWORKDAYS(B2, C2) * 8</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -12335,14 +14053,22 @@ const ALL_EXERCISES = [
             "2026-05-29",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, count the working business days between Start Date (<strong>B2</strong>) and End Date (<strong>C2</strong>) and multiply by <strong>8</strong> hours/day for billable capacity, then drag down through <strong>D4</strong>.",
         "expectedOutcome": "160 (D2:D4 → 160, 152, 160)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Project Sprint Capacity: Multiplies working business days between dates by 8 hours/day for billable capacity.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>NETWORKDAYS</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, calculate productive billable capacity (8 hrs/day) between Start Date (<strong>B2</strong>) and End Date (<strong>C2</strong>) using <code>=NETWORKDAYS(B2, C2) * 8</code>, then drag down to <strong>D4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -12385,14 +14111,22 @@ const ALL_EXERCISES = [
             "2026-05-29",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, count the working business days between Start Date (<strong>B2</strong>) and End Date (<strong>C2</strong>) and multiply by <strong>8</strong> hours/day for billable capacity, then drag down through <strong>D4</strong>.",
         "expectedOutcome": "160 (D2:D4 → 160, 152, 160)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using NETWORKDAYS.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>NETWORKDAYS</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, calculate productive billable capacity (8 hrs/day) between Start Date (<strong>B2</strong>) and End Date (<strong>C2</strong>) using <code>=NETWORKDAYS(B2, C2) * 8</code>, then drag down to <strong>D4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -12435,6 +14169,7 @@ const ALL_EXERCISES = [
             "2026-05-29",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, count the working business days between Start Date (<strong>B2</strong>) and End Date (<strong>C2</strong>) and multiply by <strong>8</strong> hours/day for billable capacity, then drag down through <strong>D4</strong>.",
         "expectedOutcome": "160 (D2:D4 → 160, 152, 160)"
@@ -12442,6 +14177,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>D2</strong>, count the working business days between Start Date (<strong>B2</strong>) and End Date (<strong>C2</strong>) and multiply by <strong>8</strong> hours/day for billable capacity, then drag down through <strong>D4</strong>.",
     "expectedOutcome": "160 (D2:D4 → 160, 152, 160)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "WORKDAY",
@@ -12455,7 +14195,11 @@ const ALL_EXERCISES = [
     "syntax": "=WORKDAY(start_date, days, [holidays])",
     "example": "=WORKDAY(A1, 5)",
     "explanation": "Logistics Dispatch Date: Computes shipment arrival exactly 5 business days after order confirmation.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>WORKDAY</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>C2</strong>, schedule dispatch delivery 5 business days after order confirmation date in <strong>B2</strong> using <code>=WORKDAY(B2, 5)</code>, then drag down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 2
@@ -12494,7 +14238,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of WORKDAY.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>WORKDAY</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, apply <code>WORKDAY</code> directly using <code>=WORKDAY(B2, 5)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -12528,14 +14276,22 @@ const ALL_EXERCISES = [
             "2026-03-16",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, calculate the Scheduled Dispatch Date <strong>5</strong> business days after Order Date (<strong>B2</strong>), then drag down through <strong>C4</strong>.",
         "expectedOutcome": "Excel serial date (+5 business days across C2:C4)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Logistics Dispatch Date: Computes shipment arrival exactly 5 business days after order confirmation.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>WORKDAY</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, schedule dispatch delivery 5 business days after order confirmation date in <strong>B2</strong> using <code>=WORKDAY(B2, 5)</code>, then drag down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -12569,14 +14325,22 @@ const ALL_EXERCISES = [
             "2026-03-16",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, calculate the Scheduled Dispatch Date <strong>5</strong> business days after Order Date (<strong>B2</strong>), then drag down through <strong>C4</strong>.",
         "expectedOutcome": "Excel serial date (+5 business days across C2:C4)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using WORKDAY.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>WORKDAY</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, schedule dispatch delivery 5 business days after order confirmation date in <strong>B2</strong> using <code>=WORKDAY(B2, 5)</code>, then drag down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -12610,6 +14374,7 @@ const ALL_EXERCISES = [
             "2026-03-16",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, calculate the Scheduled Dispatch Date <strong>5</strong> business days after Order Date (<strong>B2</strong>), then drag down through <strong>C4</strong>.",
         "expectedOutcome": "Excel serial date (+5 business days across C2:C4)"
@@ -12617,6 +14382,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>C2</strong>, calculate the Scheduled Dispatch Date <strong>5</strong> business days after Order Date (<strong>B2</strong>), then drag down through <strong>C4</strong>.",
     "expectedOutcome": "Excel serial date (+5 business days across C2:C4)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "EOMONTH",
@@ -12629,7 +14399,11 @@ const ALL_EXERCISES = [
     "syntax": "=EOMONTH(start_date, months)",
     "example": "=EOMONTH(A1, 3)",
     "explanation": "Subscription Billing End-Date: Determines the fiscal quarter closing date 3 months after subscription start.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>EOMONTH</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>C2</strong>, calculate the quarter-end billing renewal date 3 months after start date in <strong>B2</strong> using <code>=EOMONTH(B2, 3)</code>, then drag down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 2
@@ -12668,7 +14442,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of EOMONTH.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>EOMONTH</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, apply <code>EOMONTH</code> directly using <code>=EOMONTH(B2, 3)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -12702,14 +14480,22 @@ const ALL_EXERCISES = [
             "2026-03-01",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, calculate the Quarter-End Renewal Date at the end of the month <strong>3</strong> months after Signup Date (<strong>B2</strong>), then drag down through <strong>C4</strong>.",
         "expectedOutcome": "Excel serial date (quarter-end across C2:C4)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Subscription Billing End-Date: Determines the fiscal quarter closing date 3 months after subscription start.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>EOMONTH</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, calculate the quarter-end billing renewal date 3 months after start date in <strong>B2</strong> using <code>=EOMONTH(B2, 3)</code>, then drag down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -12743,14 +14529,22 @@ const ALL_EXERCISES = [
             "2026-03-01",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, calculate the Quarter-End Renewal Date at the end of the month <strong>3</strong> months after Signup Date (<strong>B2</strong>), then drag down through <strong>C4</strong>.",
         "expectedOutcome": "Excel serial date (quarter-end across C2:C4)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using EOMONTH.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>EOMONTH</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, calculate the quarter-end billing renewal date 3 months after start date in <strong>B2</strong> using <code>=EOMONTH(B2, 3)</code>, then drag down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -12784,6 +14578,7 @@ const ALL_EXERCISES = [
             "2026-03-01",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, calculate the Quarter-End Renewal Date at the end of the month <strong>3</strong> months after Signup Date (<strong>B2</strong>), then drag down through <strong>C4</strong>.",
         "expectedOutcome": "Excel serial date (quarter-end across C2:C4)"
@@ -12791,6 +14586,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>C2</strong>, calculate the Quarter-End Renewal Date at the end of the month <strong>3</strong> months after Signup Date (<strong>B2</strong>), then drag down through <strong>C4</strong>.",
     "expectedOutcome": "Excel serial date (quarter-end across C2:C4)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "VLOOKUP",
@@ -12805,7 +14605,11 @@ const ALL_EXERCISES = [
     "syntax": "=VLOOKUP(lookup_value, table_array, col_index_num, [range_lookup])",
     "example": "=VLOOKUP(A1, B:D, 3, FALSE)",
     "explanation": "Dynamic Order Price Calculator: Fetches unit price from catalog and multiplies by order quantity.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>VLOOKUP</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>D2</strong>, look up the unit price for Product in <strong>B2</strong> from catalog <code>$A$10:$D$14</code> and multiply by Units in <strong>C2</strong> using <code>=VLOOKUP(B2, $A$10:$D$14, 3, FALSE) * C2</code>, then drag down to <strong>D4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 3
@@ -12816,7 +14620,11 @@ const ALL_EXERCISES = [
       "cMin": 3,
       "cMax": 3
     },
+<<<<<<< HEAD
     "solution": "=VLOOKUP(B2, $B$10:$D$14, 2, FALSE) * C2",
+=======
+    "solution": "=VLOOKUP(B2, $A$10:$D$14, 3, FALSE) * C2",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "expected": 2000,
     "expectedList": [
       2000,
@@ -12913,7 +14721,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Basic vertical lookup to fetch employee salary by Staff ID.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>VLOOKUP</code> in cell <strong>G2</strong>, drag the fill handle down to <strong>G4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>G2</strong>, look up Salary for Employee ID in <strong>F2</strong> from directory <code>$A$2:$D$6</code> using <code>=VLOOKUP(F2, $A$2:$D$6, 4, FALSE)</code>, then drag down to <strong>G4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 6
@@ -12938,8 +14750,13 @@ const ALL_EXERCISES = [
             "Department",
             "Salary",
             "",
+<<<<<<< HEAD
             "Search Emp ID",
             "Result Salary"
+=======
+            "Search Name",
+            "Result ID"
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
           ],
           [
             "E-101",
@@ -12947,7 +14764,11 @@ const ALL_EXERCISES = [
             "Engineering",
             95000,
             "",
+<<<<<<< HEAD
             "E-104",
+=======
+            "Sneha Menon",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
             ""
           ],
           [
@@ -12956,7 +14777,11 @@ const ALL_EXERCISES = [
             "Sales",
             72000,
             "",
+<<<<<<< HEAD
             "E-101",
+=======
+            "Aarav Patel",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
             ""
           ],
           [
@@ -12965,7 +14790,11 @@ const ALL_EXERCISES = [
             "Marketing",
             68000,
             "",
+<<<<<<< HEAD
             "E-102",
+=======
+            "Divya Rao",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
             ""
           ],
           [
@@ -12986,14 +14815,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>G2</strong>, look up Salary (column 4) for the Emp ID in <strong>F2</strong> from directory <strong>$A$2:$D$6</strong> using exact match, then drag down through <strong>G4</strong>.",
         "expectedOutcome": "105,000 (G2:G4 → 105,000, 95,000, 72,000)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Extended Invoice Pricing: Looks up catalog unit price and multiplies by quantity.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>VLOOKUP</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, look up unit price for Product in <strong>B2</strong> from catalog <code>$A$10:$D$14</code> and multiply by Units in <strong>C2</strong> using <code>=VLOOKUP(B2, $A$10:$D$14, 3, FALSE) * C2</code>, then drag down to <strong>D4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -13004,7 +14841,11 @@ const ALL_EXERCISES = [
           "cMin": 3,
           "cMax": 3
         },
+<<<<<<< HEAD
         "solution": "=VLOOKUP(B2, $B$10:$D$14, 2, FALSE) * C2",
+=======
+        "solution": "=VLOOKUP(B2, $A$10:$D$14, 3, FALSE) * C2",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "expected": 2000,
         "expectedList": [
           2000,
@@ -13096,14 +14937,22 @@ const ALL_EXERCISES = [
             250,
             40
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, look up the Unit Price (column 2) for Product Name (<strong>B2</strong>) from catalog <strong>$B$10:$D$14</strong> (exact match) and multiply by Units (<strong>C2</strong>), then drag down through <strong>D4</strong>.",
         "expectedOutcome": "2,000 (D2:D4 → 2,000, 7,500, 6,000)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Safe Fault-Tolerant Billing: Combine VLOOKUP with IFNA and multiplier to prevent #N/A crashes on new products.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>VLOOKUP</code> in cell <strong>D2</strong>, drag the fill handle down to <strong>D5</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, calculate extended price: if product is uncatalogued, return <code>0</code> instead of <code>#N/A</code> using <code>=IFNA(VLOOKUP(B2, $A$10:$D$14, 3, FALSE) * C2, 0)</code>, then drag down to <strong>D5</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -13114,7 +14963,11 @@ const ALL_EXERCISES = [
           "cMin": 3,
           "cMax": 3
         },
+<<<<<<< HEAD
         "solution": "=IFNA(VLOOKUP(B2, $B$11:$D$15, 2, FALSE) * C2, 0)",
+=======
+        "solution": "=IFNA(VLOOKUP(B2, $A$10:$D$14, 3, FALSE) * C2, 0)",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "expected": 2000,
         "expectedList": [
           2000,
@@ -13213,6 +15066,7 @@ const ALL_EXERCISES = [
             250,
             40
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, look up Unit Price (column 2) for Product Name (<strong>B2</strong>) from catalog <strong>$B$11:$D$15</strong> (exact match), multiply by Units (<strong>C2</strong>), and wrap with <code>IFNA</code> to return <strong>0</strong> for uncatalogued items, then drag down through <strong>D5</strong>.",
         "expectedOutcome": "2,000 (D2:D5 → 2,000, 7,500, 0, 6,000)"
@@ -13220,6 +15074,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>D2</strong>, look up the Unit Price (column 2) for Product Name (<strong>B2</strong>) from catalog <strong>$B$10:$D$14</strong> (exact match) and multiply by Units (<strong>C2</strong>), then drag down through <strong>D4</strong>.",
     "expectedOutcome": "2,000 (D2:D4 → 2,000, 7,500, 6,000)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "HLOOKUP",
@@ -13234,7 +15093,11 @@ const ALL_EXERCISES = [
     "syntax": "=HLOOKUP(lookup_value, table_array, row_index_num, [range_lookup])",
     "example": "=HLOOKUP(\"Q3\", A1:D2, 2, FALSE)",
     "explanation": "Quarterly Tier Discount Lookup: Looks up discount % horizontally across quarter headers and applies to spend.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>HLOOKUP</code> in cell <strong>C5</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>C5</strong>, calculate net discounted spend by looking up quarter discount in <code>$B$1:$E$2</code> applied to gross spend in <strong>B5</strong> using <code>=B5 * (1 - HLOOKUP(A5, $B$1:$E$2, 2, FALSE))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 4,
       "col": 2
@@ -13282,7 +15145,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of HLOOKUP.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>HLOOKUP</code> in cell <strong>C5</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C5</strong>, apply <code>HLOOKUP</code> directly using <code>=B5 * (1 - HLOOKUP(A5, $B$1:$E$2, 2, FALSE))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 4,
           "col": 2
@@ -13325,14 +15192,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C5</strong>, look up the discount rate for Active Quarter (<strong>A5</strong>) horizontally in <strong>$B$1:$E$2</strong> (row 2, exact match) and apply it to Gross Spend (<strong>B5</strong>) as <code>B5 * (1 - discount)</code>.",
         "expectedOutcome": "42,500"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Quarterly Tier Discount Lookup: Looks up discount % horizontally across quarter headers and applies to spend.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>HLOOKUP</code> in cell <strong>C5</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C5</strong>, calculate net discounted spend by looking up quarter discount in <code>$B$1:$E$2</code> applied to gross spend in <strong>B5</strong> using <code>=B5 * (1 - HLOOKUP(A5, $B$1:$E$2, 2, FALSE))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 4,
           "col": 2
@@ -13375,14 +15250,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C5</strong>, look up the discount rate for Active Quarter (<strong>A5</strong>) horizontally in <strong>$B$1:$E$2</strong> (row 2, exact match) and apply it to Gross Spend (<strong>B5</strong>) as <code>B5 * (1 - discount)</code>.",
         "expectedOutcome": "42,500"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using HLOOKUP.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>HLOOKUP</code> in cell <strong>C5</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C5</strong>, calculate net discounted spend by looking up quarter discount in <code>$B$1:$E$2</code> applied to gross spend in <strong>B5</strong> using <code>=B5 * (1 - HLOOKUP(A5, $B$1:$E$2, 2, FALSE))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 4,
           "col": 2
@@ -13425,6 +15308,7 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C5</strong>, look up the discount rate for Active Quarter (<strong>A5</strong>) horizontally in <strong>$B$1:$E$2</strong> (row 2, exact match) and apply it to Gross Spend (<strong>B5</strong>) as <code>B5 * (1 - discount)</code>.",
         "expectedOutcome": "42,500"
@@ -13432,6 +15316,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>C5</strong>, look up the discount rate for Active Quarter (<strong>A5</strong>) horizontally in <strong>$B$1:$E$2</strong> (row 2, exact match) and apply it to Gross Spend (<strong>B5</strong>) as <code>B5 * (1 - discount)</code>.",
     "expectedOutcome": "42,500"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "MATCH",
@@ -13445,7 +15334,11 @@ const ALL_EXERCISES = [
     "syntax": "=MATCH(lookup_value, lookup_array, [match_type])",
     "example": "=MATCH(\"Revenue\", A1:F1, 0)",
     "explanation": "Dynamic Column Position Finder: Discovers the column index of target header so INDEX never breaks if layout changes.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>MATCH</code> in cell <strong>B8</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>B8</strong>, dynamically retrieve the Revenue value for Row 2 from table <code>$A$2:$F$6</code> without hardcoding column numbers using <code>=INDEX($A$2:$F$6, 2, MATCH(\"Revenue\", $A$1:$F$1, 0))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 7,
       "col": 1
@@ -13528,7 +15421,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of MATCH.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>MATCH</code> in cell <strong>B8</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B8</strong>, apply <code>MATCH</code> directly using <code>=INDEX($A$2:$F$6, 2, MATCH(\"Revenue\", $A$1:$F$1, 0))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 7,
           "col": 1
@@ -13606,14 +15503,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B8</strong>, dynamically locate the column index of <code>\"Revenue\"</code> in header row <strong>$A$1:$F$1</strong> (exact match) inside <code>INDEX($A$2:$F$6, 2, ...)</code> to retrieve Row 2's Revenue.",
         "expectedOutcome": "7,500"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Dynamic Column Position Finder: Discovers the column index of target header so INDEX never breaks if layout changes.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>MATCH</code> in cell <strong>B8</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B8</strong>, dynamically retrieve the Revenue value for Row 2 from table <code>$A$2:$F$6</code> without hardcoding column numbers using <code>=INDEX($A$2:$F$6, 2, MATCH(\"Revenue\", $A$1:$F$1, 0))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 7,
           "col": 1
@@ -13691,14 +15596,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B8</strong>, dynamically locate the column index of <code>\"Revenue\"</code> in header row <strong>$A$1:$F$1</strong> (exact match) inside <code>INDEX($A$2:$F$6, 2, ...)</code> to retrieve Row 2's Revenue.",
         "expectedOutcome": "7,500"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using MATCH.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>MATCH</code> in cell <strong>B8</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B8</strong>, dynamically retrieve the Revenue value for Row 2 from table <code>$A$2:$F$6</code> without hardcoding column numbers using <code>=INDEX($A$2:$F$6, 2, MATCH(\"Revenue\", $A$1:$F$1, 0))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 7,
           "col": 1
@@ -13776,6 +15689,7 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B8</strong>, dynamically locate the column index of <code>\"Revenue\"</code> in header row <strong>$A$1:$F$1</strong> (exact match) inside <code>INDEX($A$2:$F$6, 2, ...)</code> to retrieve Row 2's Revenue.",
         "expectedOutcome": "7,500"
@@ -13783,6 +15697,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>B8</strong>, dynamically locate the column index of <code>\"Revenue\"</code> in header row <strong>$A$1:$F$1</strong> (exact match) inside <code>INDEX($A$2:$F$6, 2, ...)</code> to retrieve Row 2's Revenue.",
     "expectedOutcome": "7,500"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "COUNTIF",
@@ -13795,7 +15714,11 @@ const ALL_EXERCISES = [
     "syntax": "=COUNTIF(range, criteria)",
     "example": "=COUNTIF(A1:A10, \"Resolved\")",
     "explanation": "SLA Compliance Rate: Computes resolution percentage by dividing resolved ticket counts by total tickets.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>COUNTIF</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>D2</strong>, calculate the resolution SLA percentage dividing tickets marked <code>\"Resolved\"</code> by total tickets in <strong>C2:C7</strong> using <code>=COUNTIF(C2:C7, \"Resolved\") / COUNTA(C2:C7)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 3
@@ -13850,7 +15773,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of COUNTIF.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>COUNTIF</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, apply <code>COUNTIF</code> directly using <code>=COUNTIF(C2:C7, \"Resolved\") / COUNTA(C2:C7)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -13900,14 +15827,22 @@ const ALL_EXERCISES = [
             "Resolved",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, calculate the SLA Resolution Rate by dividing the count of <code>\"Resolved\"</code> tickets in <strong>C2:C7</strong> by the total ticket count in <strong>C2:C7</strong>.",
         "expectedOutcome": "0.67 (4 of 6 resolved)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "SLA Compliance Rate: Computes resolution percentage by dividing resolved ticket counts by total tickets.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>COUNTIF</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, calculate the resolution SLA percentage dividing tickets marked <code>\"Resolved\"</code> by total tickets in <strong>C2:C7</strong> using <code>=COUNTIF(C2:C7, \"Resolved\") / COUNTA(C2:C7)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -13957,14 +15892,22 @@ const ALL_EXERCISES = [
             "Resolved",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, calculate the SLA Resolution Rate by dividing the count of <code>\"Resolved\"</code> tickets in <strong>C2:C7</strong> by the total ticket count in <strong>C2:C7</strong>.",
         "expectedOutcome": "0.67 (4 of 6 resolved)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using COUNTIF.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>COUNTIF</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, calculate the resolution SLA percentage dividing tickets marked <code>\"Resolved\"</code> by total tickets in <strong>C2:C7</strong> using <code>=COUNTIF(C2:C7, \"Resolved\") / COUNTA(C2:C7)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -14014,6 +15957,7 @@ const ALL_EXERCISES = [
             "Resolved",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, calculate the SLA Resolution Rate by dividing the count of <code>\"Resolved\"</code> tickets in <strong>C2:C7</strong> by the total ticket count in <strong>C2:C7</strong>.",
         "expectedOutcome": "0.67 (4 of 6 resolved)"
@@ -14021,6 +15965,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>D2</strong>, calculate the SLA Resolution Rate by dividing the count of <code>\"Resolved\"</code> tickets in <strong>C2:C7</strong> by the total ticket count in <strong>C2:C7</strong>.",
     "expectedOutcome": "0.67 (4 of 6 resolved)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "COUNTIFS",
@@ -14034,7 +15983,11 @@ const ALL_EXERCISES = [
     "syntax": "=COUNTIFS(criteria_range1, criteria1, ...)",
     "example": "=COUNTIFS(A1:A10, \"South\", B1:B10, \"Paid\")",
     "explanation": "High-Value Paid Deal Counter: Counts orders closed in South region with status Paid and revenue > 5000.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>COUNTIFS</code> in cell <strong>F7</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>F7</strong>, count all paid high-value orders in region <code>\"South\"</code> where Status is <code>\"Paid\"</code> and Revenue is <code>&gt; 5000</code> using <code>=COUNTIFS(B2:B6, \"South\", G2:G6, \"Paid\", F2:F6, \">5000\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 6,
       "col": 5
@@ -14117,7 +16070,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of COUNTIFS.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>COUNTIFS</code> in cell <strong>F7</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>F7</strong>, apply <code>COUNTIFS</code> directly using <code>=COUNTIFS(B2:B6, \"South\", G2:G6, \"Paid\", F2:F6, \">5000\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 6,
           "col": 5
@@ -14195,14 +16152,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>F7</strong>, count orders where Region (<strong>B2:B6</strong>) is <code>\"South\"</code>, Status (<strong>G2:G6</strong>) is <code>\"Paid\"</code>, AND Revenue (<strong>F2:F6</strong>) is <code>&gt; 5000</code>.",
         "expectedOutcome": "1"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "High-Value Paid Deal Counter: Counts orders closed in South region with status Paid and revenue > 5000.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>COUNTIFS</code> in cell <strong>F7</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>F7</strong>, count all paid high-value orders in region <code>\"South\"</code> where Status is <code>\"Paid\"</code> and Revenue is <code>&gt; 5000</code> using <code>=COUNTIFS(B2:B6, \"South\", G2:G6, \"Paid\", F2:F6, \">5000\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 6,
           "col": 5
@@ -14280,14 +16245,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>F7</strong>, count orders where Region (<strong>B2:B6</strong>) is <code>\"South\"</code>, Status (<strong>G2:G6</strong>) is <code>\"Paid\"</code>, AND Revenue (<strong>F2:F6</strong>) is <code>&gt; 5000</code>.",
         "expectedOutcome": "1"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using COUNTIFS.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>COUNTIFS</code> in cell <strong>F7</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>F7</strong>, count all paid high-value orders in region <code>\"South\"</code> where Status is <code>\"Paid\"</code> and Revenue is <code>&gt; 5000</code> using <code>=COUNTIFS(B2:B6, \"South\", G2:G6, \"Paid\", F2:F6, \">5000\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 6,
           "col": 5
@@ -14365,6 +16338,7 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>F7</strong>, count orders where Region (<strong>B2:B6</strong>) is <code>\"South\"</code>, Status (<strong>G2:G6</strong>) is <code>\"Paid\"</code>, AND Revenue (<strong>F2:F6</strong>) is <code>&gt; 5000</code>.",
         "expectedOutcome": "1"
@@ -14372,6 +16346,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>F7</strong>, count orders where Region (<strong>B2:B6</strong>) is <code>\"South\"</code>, Status (<strong>G2:G6</strong>) is <code>\"Paid\"</code>, AND Revenue (<strong>F2:F6</strong>) is <code>&gt; 5000</code>.",
     "expectedOutcome": "1"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "AVERAGEIFS",
@@ -14386,7 +16365,11 @@ const ALL_EXERCISES = [
     "syntax": "=AVERAGEIFS(average_range, criteria_range1, criteria1, ...)",
     "example": "=AVERAGEIFS(A1:A10, B1:B10, \"Engineering\", C1:C10, \">=3\")",
     "explanation": "Departmental Salary Benchmark: Computes average compensation for Engineering staff with >= 3 years tenure.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>AVERAGEIFS</code> in cell <strong>D7</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>D7</strong>, calculate average salary for staff in <code>\"Engineering\"</code> with tenure <code>&gt;= 3</code> years using <code>=AVERAGEIFS(D2:D6, C2:C6, \"Engineering\", E2:E6, \">=3\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 6,
       "col": 3
@@ -14448,7 +16431,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of AVERAGEIFS.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>AVERAGEIFS</code> in cell <strong>D7</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D7</strong>, apply <code>AVERAGEIFS</code> directly using <code>=AVERAGEIFS(D2:D6, C2:C6, \"Engineering\", E2:E6, \">=3\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 6,
           "col": 3
@@ -14505,14 +16492,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D7</strong>, compute the average Salary (<strong>D2:D6</strong>) for staff in Department <code>\"Engineering\"</code> (<strong>C2:C6</strong>) with Tenure (<strong>E2:E6</strong>) <code>&gt;= 3</code> years.",
         "expectedOutcome": "100,000"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Departmental Salary Benchmark: Computes average compensation for Engineering staff with >= 3 years tenure.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>AVERAGEIFS</code> in cell <strong>D7</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D7</strong>, calculate average salary for staff in <code>\"Engineering\"</code> with tenure <code>&gt;= 3</code> years using <code>=AVERAGEIFS(D2:D6, C2:C6, \"Engineering\", E2:E6, \">=3\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 6,
           "col": 3
@@ -14569,14 +16564,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D7</strong>, compute the average Salary (<strong>D2:D6</strong>) for staff in Department <code>\"Engineering\"</code> (<strong>C2:C6</strong>) with Tenure (<strong>E2:E6</strong>) <code>&gt;= 3</code> years.",
         "expectedOutcome": "100,000"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using AVERAGEIFS.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>AVERAGEIFS</code> in cell <strong>D7</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D7</strong>, calculate average salary for staff in <code>\"Engineering\"</code> with tenure <code>&gt;= 3</code> years using <code>=AVERAGEIFS(D2:D6, C2:C6, \"Engineering\", E2:E6, \">=3\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 6,
           "col": 3
@@ -14633,6 +16636,7 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D7</strong>, compute the average Salary (<strong>D2:D6</strong>) for staff in Department <code>\"Engineering\"</code> (<strong>C2:C6</strong>) with Tenure (<strong>E2:E6</strong>) <code>&gt;= 3</code> years.",
         "expectedOutcome": "100,000"
@@ -14640,6 +16644,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>D7</strong>, compute the average Salary (<strong>D2:D6</strong>) for staff in Department <code>\"Engineering\"</code> (<strong>C2:C6</strong>) with Tenure (<strong>E2:E6</strong>) <code>&gt;= 3</code> years.",
     "expectedOutcome": "100,000"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "MINIFS",
@@ -14654,7 +16663,11 @@ const ALL_EXERCISES = [
     "syntax": "=MINIFS(min_range, criteria_range1, criteria1, ...)",
     "example": "=MINIFS(A1:A10, B1:B10, \"BlueDart\", C1:C10, \"Metro\")",
     "explanation": "Fastest Delivery by Carrier: Finds minimum transit delivery days for BlueDart in Metro delivery zones.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>MINIFS</code> in cell <strong>D7</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>D7</strong>, find the fastest transit delivery days for carrier <code>\"BlueDart\"</code> in <code>\"Metro\"</code> zone using <code>=MINIFS(D2:D6, B2:B6, \"BlueDart\", C2:C6, \"Metro\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 6,
       "col": 3
@@ -14709,7 +16722,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of MINIFS.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>MINIFS</code> in cell <strong>D7</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D7</strong>, apply <code>MINIFS</code> directly using <code>=MINIFS(D2:D6, B2:B6, \"BlueDart\", C2:C6, \"Metro\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 6,
           "col": 3
@@ -14759,14 +16776,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D7</strong>, find the lowest Transit Days (<strong>D2:D6</strong>) for Carrier Partner <code>\"BlueDart\"</code> (<strong>B2:B6</strong>) in Delivery Zone <code>\"Metro\"</code> (<strong>C2:C6</strong>).",
         "expectedOutcome": "2"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Fastest Delivery by Carrier: Finds minimum transit delivery days for BlueDart in Metro delivery zones.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>MINIFS</code> in cell <strong>D7</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D7</strong>, find the fastest transit delivery days for carrier <code>\"BlueDart\"</code> in <code>\"Metro\"</code> zone using <code>=MINIFS(D2:D6, B2:B6, \"BlueDart\", C2:C6, \"Metro\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 6,
           "col": 3
@@ -14816,14 +16841,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D7</strong>, find the lowest Transit Days (<strong>D2:D6</strong>) for Carrier Partner <code>\"BlueDart\"</code> (<strong>B2:B6</strong>) in Delivery Zone <code>\"Metro\"</code> (<strong>C2:C6</strong>).",
         "expectedOutcome": "2"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using MINIFS.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>MINIFS</code> in cell <strong>D7</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D7</strong>, find the fastest transit delivery days for carrier <code>\"BlueDart\"</code> in <code>\"Metro\"</code> zone using <code>=MINIFS(D2:D6, B2:B6, \"BlueDart\", C2:C6, \"Metro\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 6,
           "col": 3
@@ -14873,6 +16906,7 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D7</strong>, find the lowest Transit Days (<strong>D2:D6</strong>) for Carrier Partner <code>\"BlueDart\"</code> (<strong>B2:B6</strong>) in Delivery Zone <code>\"Metro\"</code> (<strong>C2:C6</strong>).",
         "expectedOutcome": "2"
@@ -14880,6 +16914,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>D7</strong>, find the lowest Transit Days (<strong>D2:D6</strong>) for Carrier Partner <code>\"BlueDart\"</code> (<strong>B2:B6</strong>) in Delivery Zone <code>\"Metro\"</code> (<strong>C2:C6</strong>).",
     "expectedOutcome": "2"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "MAXIFS",
@@ -14894,7 +16933,11 @@ const ALL_EXERCISES = [
     "syntax": "=MAXIFS(max_range, criteria_range1, criteria1, ...)",
     "example": "=MAXIFS(A1:A10, B1:B10, \"West\", C1:C10, \"Q4\")",
     "explanation": "Peak Regional Deal Size: Discovers the maximum contract value closed in region West during quarter Q4.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>MAXIFS</code> in cell <strong>D7</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>D7</strong>, identify the peak transaction value closed in region <code>\"West\"</code> during <code>\"Q4\"</code> using <code>=MAXIFS(D2:D6, B2:B6, \"West\", C2:C6, \"Q4\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 6,
       "col": 3
@@ -14949,7 +16992,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of MAXIFS.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>MAXIFS</code> in cell <strong>D7</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D7</strong>, apply <code>MAXIFS</code> directly using <code>=MAXIFS(D2:D6, B2:B6, \"West\", C2:C6, \"Q4\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 6,
           "col": 3
@@ -14999,14 +17046,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D7</strong>, find the highest Contract Value (<strong>D2:D6</strong>) in Sales Region <code>\"West\"</code> (<strong>B2:B6</strong>) during Quarter <code>\"Q4\"</code> (<strong>C2:C6</strong>).",
         "expectedOutcome": "92,000"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Peak Regional Deal Size: Discovers the maximum contract value closed in region West during quarter Q4.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>MAXIFS</code> in cell <strong>D7</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D7</strong>, identify the peak transaction value closed in region <code>\"West\"</code> during <code>\"Q4\"</code> using <code>=MAXIFS(D2:D6, B2:B6, \"West\", C2:C6, \"Q4\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 6,
           "col": 3
@@ -15056,14 +17111,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D7</strong>, find the highest Contract Value (<strong>D2:D6</strong>) in Sales Region <code>\"West\"</code> (<strong>B2:B6</strong>) during Quarter <code>\"Q4\"</code> (<strong>C2:C6</strong>).",
         "expectedOutcome": "92,000"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using MAXIFS.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>MAXIFS</code> in cell <strong>D7</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D7</strong>, identify the peak transaction value closed in region <code>\"West\"</code> during <code>\"Q4\"</code> using <code>=MAXIFS(D2:D6, B2:B6, \"West\", C2:C6, \"Q4\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 6,
           "col": 3
@@ -15113,6 +17176,7 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D7</strong>, find the highest Contract Value (<strong>D2:D6</strong>) in Sales Region <code>\"West\"</code> (<strong>B2:B6</strong>) during Quarter <code>\"Q4\"</code> (<strong>C2:C6</strong>).",
         "expectedOutcome": "92,000"
@@ -15120,6 +17184,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>D7</strong>, find the highest Contract Value (<strong>D2:D6</strong>) in Sales Region <code>\"West\"</code> (<strong>B2:B6</strong>) during Quarter <code>\"Q4\"</code> (<strong>C2:C6</strong>).",
     "expectedOutcome": "92,000"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "SMALL",
@@ -15132,7 +17201,11 @@ const ALL_EXERCISES = [
     "syntax": "=SMALL(array, k)",
     "example": "=SMALL(A1:A10, 2)",
     "explanation": "Bottom-2 Latency Average: Computes the average of the 1st and 2nd fastest server latency pings.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>SMALL</code> in cell <strong>C2</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>C2</strong>, calculate the average of the two lowest server response times in <strong>B2:B6</strong> using <code>=AVERAGE(SMALL(B2:B6, 1), SMALL(B2:B6, 2))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 2
@@ -15175,7 +17248,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of SMALL.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>SMALL</code> in cell <strong>C2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, apply <code>SMALL</code> directly using <code>=AVERAGE(SMALL(B2:B6, 1), SMALL(B2:B6, 2))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -15213,14 +17290,22 @@ const ALL_EXERCISES = [
             60,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, calculate the average of the 1st and 2nd lowest Latency Ping values in <strong>B2:B6</strong>.",
         "expectedOutcome": "22.5"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Bottom-2 Latency Average: Computes the average of the 1st and 2nd fastest server latency pings.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>SMALL</code> in cell <strong>C2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, calculate the average of the two lowest server response times in <strong>B2:B6</strong> using <code>=AVERAGE(SMALL(B2:B6, 1), SMALL(B2:B6, 2))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -15258,14 +17343,22 @@ const ALL_EXERCISES = [
             60,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, calculate the average of the 1st and 2nd lowest Latency Ping values in <strong>B2:B6</strong>.",
         "expectedOutcome": "22.5"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using SMALL.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>SMALL</code> in cell <strong>C2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, calculate the average of the two lowest server response times in <strong>B2:B6</strong> using <code>=AVERAGE(SMALL(B2:B6, 1), SMALL(B2:B6, 2))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -15303,6 +17396,7 @@ const ALL_EXERCISES = [
             60,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, calculate the average of the 1st and 2nd lowest Latency Ping values in <strong>B2:B6</strong>.",
         "expectedOutcome": "22.5"
@@ -15310,6 +17404,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>C2</strong>, calculate the average of the 1st and 2nd lowest Latency Ping values in <strong>B2:B6</strong>.",
     "expectedOutcome": "22.5"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "LARGE",
@@ -15322,7 +17421,11 @@ const ALL_EXERCISES = [
     "syntax": "=LARGE(array, k)",
     "example": "=LARGE(A1:A10, 2)",
     "explanation": "Top-3 Sales Leaderboard Sum: Sums the 1st, 2nd, and 3rd highest deals in the pipeline.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>LARGE</code> in cell <strong>C7</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>C7</strong>, compute the combined sum of the top 3 highest sales contracts in <strong>B2:B6</strong> using <code>=LARGE(B2:B6, 1) + LARGE(B2:B6, 2) + LARGE(B2:B6, 3)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 6,
       "col": 2
@@ -15370,7 +17473,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of LARGE.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>LARGE</code> in cell <strong>C7</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C7</strong>, apply <code>LARGE</code> directly using <code>=LARGE(B2:B6, 1) + LARGE(B2:B6, 2) + LARGE(B2:B6, 3)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 6,
           "col": 2
@@ -15413,14 +17520,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C7</strong>, sum the top 3 largest Deal Values (1st, 2nd, and 3rd) in <strong>B2:B6</strong>.",
         "expectedOutcome": "275,000"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Top-3 Sales Leaderboard Sum: Sums the 1st, 2nd, and 3rd highest deals in the pipeline.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>LARGE</code> in cell <strong>C7</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C7</strong>, compute the combined sum of the top 3 highest sales contracts in <strong>B2:B6</strong> using <code>=LARGE(B2:B6, 1) + LARGE(B2:B6, 2) + LARGE(B2:B6, 3)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 6,
           "col": 2
@@ -15463,14 +17578,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C7</strong>, sum the top 3 largest Deal Values (1st, 2nd, and 3rd) in <strong>B2:B6</strong>.",
         "expectedOutcome": "275,000"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using LARGE.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>LARGE</code> in cell <strong>C7</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C7</strong>, compute the combined sum of the top 3 highest sales contracts in <strong>B2:B6</strong> using <code>=LARGE(B2:B6, 1) + LARGE(B2:B6, 2) + LARGE(B2:B6, 3)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 6,
           "col": 2
@@ -15513,6 +17636,7 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C7</strong>, sum the top 3 largest Deal Values (1st, 2nd, and 3rd) in <strong>B2:B6</strong>.",
         "expectedOutcome": "275,000"
@@ -15520,6 +17644,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>C7</strong>, sum the top 3 largest Deal Values (1st, 2nd, and 3rd) in <strong>B2:B6</strong>.",
     "expectedOutcome": "275,000"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "SUMPRODUCT",
@@ -15533,7 +17662,11 @@ const ALL_EXERCISES = [
     "syntax": "=SUMPRODUCT(array1, [array2], ...)",
     "example": "=SUMPRODUCT(A1:A5, B1:B5)",
     "explanation": "Weighted Invoice Valuation: Calculates total discounted revenue (Units * Price * DiscountFactor) without helper columns.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>SUMPRODUCT</code> in cell <strong>F7</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>F7</strong>, calculate total discounted valuation across all orders without helper columns using <code>=SUMPRODUCT(C2:C6, D2:D6, E2:E6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 6,
       "col": 5
@@ -15602,7 +17735,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of SUMPRODUCT.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>SUMPRODUCT</code> in cell <strong>F7</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>F7</strong>, apply <code>SUMPRODUCT</code> directly using <code>=SUMPRODUCT(C2:C6, D2:D6, E2:E6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 6,
           "col": 5
@@ -15666,14 +17803,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>F7</strong>, calculate total discounted valuation across all 5 orders by multiplying Units (<strong>C2:C6</strong>), Unit Price (<strong>D2:D6</strong>), and Net Factor (<strong>E2:E6</strong>) without helper columns.",
         "expectedOutcome": "23,775"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Weighted Invoice Valuation: Calculates total discounted revenue (Units * Price * DiscountFactor) without helper columns.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>SUMPRODUCT</code> in cell <strong>F7</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>F7</strong>, calculate total discounted valuation across all orders without helper columns using <code>=SUMPRODUCT(C2:C6, D2:D6, E2:E6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 6,
           "col": 5
@@ -15737,14 +17882,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>F7</strong>, calculate total discounted valuation across all 5 orders by multiplying Units (<strong>C2:C6</strong>), Unit Price (<strong>D2:D6</strong>), and Net Factor (<strong>E2:E6</strong>) without helper columns.",
         "expectedOutcome": "23,775"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using SUMPRODUCT.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>SUMPRODUCT</code> in cell <strong>F7</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>F7</strong>, calculate total discounted valuation across all orders without helper columns using <code>=SUMPRODUCT(C2:C6, D2:D6, E2:E6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 6,
           "col": 5
@@ -15808,6 +17961,7 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>F7</strong>, calculate total discounted valuation across all 5 orders by multiplying Units (<strong>C2:C6</strong>), Unit Price (<strong>D2:D6</strong>), and Net Factor (<strong>E2:E6</strong>) without helper columns.",
         "expectedOutcome": "23,775"
@@ -15815,6 +17969,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>F7</strong>, calculate total discounted valuation across all 5 orders by multiplying Units (<strong>C2:C6</strong>), Unit Price (<strong>D2:D6</strong>), and Net Factor (<strong>E2:E6</strong>) without helper columns.",
     "expectedOutcome": "23,775"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "OFFSET",
@@ -15830,7 +17989,11 @@ const ALL_EXERCISES = [
     "syntax": "=OFFSET(reference, rows, cols, [height], [width])",
     "example": "=OFFSET(A1, 1, 1, 3, 1)",
     "explanation": "Rolling 3-Month Moving Average: Averages the latest 3 recorded months dynamically from an anchor cell.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>OFFSET</code> in cell <strong>E2</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>E2</strong>, compute the rolling 3-month moving average of the latest 3 recorded months (Apr-Jun) using <code>=AVERAGE(OFFSET(B1, COUNTA(B2:B7)-2, 0, 3, 1))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 4
@@ -15892,7 +18055,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of OFFSET.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>OFFSET</code> in cell <strong>E2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>E2</strong>, apply <code>OFFSET</code> directly using <code>=AVERAGE(OFFSET(B1, COUNTA(B2:B7)-2, 0, 3, 1))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 4
@@ -15949,14 +18116,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>E2</strong>, calculate the rolling 3-month average of the latest 3 recorded months (Apr–Jun) in <strong>B2:B7</strong> using <code>AVERAGE</code>, <code>OFFSET</code> (anchored at <strong>B1</strong>), and <code>COUNTA</code>.",
         "expectedOutcome": "22,000"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Rolling 3-Month Moving Average: Averages the latest 3 recorded months dynamically from an anchor cell.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>OFFSET</code> in cell <strong>E2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>E2</strong>, compute the rolling 3-month moving average of the latest 3 recorded months (Apr-Jun) using <code>=AVERAGE(OFFSET(B1, COUNTA(B2:B7)-2, 0, 3, 1))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 4
@@ -16013,14 +18188,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>E2</strong>, calculate the rolling 3-month average of the latest 3 recorded months (Apr–Jun) in <strong>B2:B7</strong> using <code>AVERAGE</code>, <code>OFFSET</code> (anchored at <strong>B1</strong>), and <code>COUNTA</code>.",
         "expectedOutcome": "22,000"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using OFFSET.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>OFFSET</code> in cell <strong>E2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>E2</strong>, compute the rolling 3-month moving average of the latest 3 recorded months (Apr-Jun) using <code>=AVERAGE(OFFSET(B1, COUNTA(B2:B7)-2, 0, 3, 1))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 4
@@ -16077,6 +18260,7 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>E2</strong>, calculate the rolling 3-month average of the latest 3 recorded months (Apr–Jun) in <strong>B2:B7</strong> using <code>AVERAGE</code>, <code>OFFSET</code> (anchored at <strong>B1</strong>), and <code>COUNTA</code>.",
         "expectedOutcome": "22,000"
@@ -16084,6 +18268,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>E2</strong>, calculate the rolling 3-month average of the latest 3 recorded months (Apr–Jun) in <strong>B2:B7</strong> using <code>AVERAGE</code>, <code>OFFSET</code> (anchored at <strong>B1</strong>), and <code>COUNTA</code>.",
     "expectedOutcome": "22,000"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "INDIRECT",
@@ -16096,7 +18285,11 @@ const ALL_EXERCISES = [
     "syntax": "=INDIRECT(ref_text, [a1])",
     "example": "=INDIRECT(A1)",
     "explanation": "Dynamic Range Sum Selector: Sums a cell range specified as text in a configuration cell.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>INDIRECT</code> in cell <strong>B3</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>B3</strong>, compute the dynamic total for the column reference specified in <strong>B2</strong> (<code>\"F2:F6\"</code>) using <code>=SUM(INDIRECT(B2))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 2,
       "col": 1
@@ -16157,7 +18350,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct reference resolution from a cell address stored as text.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>INDIRECT</code> in cell <strong>B3</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B3</strong>, fetch the value from the cell coordinate written in <strong>B2</strong> (<code>\"F2\"</code>) using <code>=INDIRECT(B2)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 2,
           "col": 1
@@ -16189,14 +18386,22 @@ const ALL_EXERCISES = [
             25,
             7500
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B3</strong>, dynamically retrieve the value from the cell coordinate stored as text in <strong>B2</strong> (<code>\"F2\"</code>).",
         "expectedOutcome": "2,000"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Dynamic Range Sum Selector: Sum a range whose text address is chosen dynamically.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>INDIRECT</code> in cell <strong>B3</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B3</strong>, compute total for the range written in <strong>B2</strong> (<code>\"F2:F6\"</code>) using <code>=SUM(INDIRECT(B2))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 2,
           "col": 1
@@ -16252,14 +18457,22 @@ const ALL_EXERCISES = [
             20,
             3000
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B3</strong>, sum the dynamic cell range stored as text in <strong>B2</strong> (<code>\"F2:F6\"</code>).",
         "expectedOutcome": "26,000"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Dynamic Pointer Resolution: Combine INDIRECT, ADDRESS, and MATCH to retrieve values dynamically.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>INDIRECT</code> in cell <strong>D8</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D8</strong>, retrieve Revenue for order <code>\"ORD-03\"</code> by generating its address via <code>MATCH</code> and dereferencing using <code>=INDIRECT(ADDRESS(MATCH(\"ORD-03\", A1:A6, 0), 6))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 7,
           "col": 3
@@ -16337,6 +18550,7 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D8</strong>, locate order <code>\"ORD-03\"</code> in <strong>A1:A6</strong> using <code>MATCH</code>, construct its Revenue cell address in column <strong>6</strong> via <code>ADDRESS</code>, and dereference it with <code>INDIRECT</code>.",
         "expectedOutcome": "6,000"
@@ -16344,6 +18558,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>B3</strong>, sum the dynamic cell range stored as text in <strong>B2</strong> (<code>\"F2:F6\"</code>).",
     "expectedOutcome": "26,000"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "TEXTSPLIT",
@@ -16360,7 +18579,11 @@ const ALL_EXERCISES = [
     "syntax": "=TEXTSPLIT(text, col_delimiter, [row_delimiter], ...)",
     "example": "=TEXTSPLIT(A1, \"|\")",
     "explanation": "CSV Payload Parser: Splits pipe-delimited database payloads into separate Order, City, and Amount columns.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>TEXTSPLIT</code> in cell <strong>B2</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>B2</strong>, parse the pipe-delimited payload in <strong>A2</strong> into separate columns using <code>=TEXTSPLIT(A2, \"|\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 1
@@ -16385,7 +18608,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of TEXTSPLIT.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TEXTSPLIT</code> in cell <strong>B2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, apply <code>TEXTSPLIT</code> directly using <code>=TEXTSPLIT(A2, \"|\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -16405,14 +18632,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, split the pipe-delimited stream in <strong>A2</strong> (delimiter <code>\"|\"</code>) across separate columns.",
         "expectedOutcome": "Spills ORD-901 | Chennai | 24500 starting at B2"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "CSV Payload Parser: Splits pipe-delimited database payloads into separate Order, City, and Amount columns.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TEXTSPLIT</code> in cell <strong>B2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, parse the pipe-delimited payload in <strong>A2</strong> into separate columns using <code>=TEXTSPLIT(A2, \"|\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -16432,14 +18667,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, split the pipe-delimited stream in <strong>A2</strong> (delimiter <code>\"|\"</code>) across separate columns.",
         "expectedOutcome": "Spills ORD-901 | Chennai | 24500 starting at B2"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using TEXTSPLIT.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TEXTSPLIT</code> in cell <strong>B2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, parse the pipe-delimited payload in <strong>A2</strong> into separate columns using <code>=TEXTSPLIT(A2, \"|\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -16459,6 +18702,7 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, split the pipe-delimited stream in <strong>A2</strong> (delimiter <code>\"|\"</code>) across separate columns.",
         "expectedOutcome": "Spills ORD-901 | Chennai | 24500 starting at B2"
@@ -16466,6 +18710,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>B2</strong>, split the pipe-delimited stream in <strong>A2</strong> (delimiter <code>\"|\"</code>) across separate columns.",
     "expectedOutcome": "Spills ORD-901 | Chennai | 24500 starting at B2"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "XLOOKUP",
@@ -16482,7 +18731,11 @@ const ALL_EXERCISES = [
     "syntax": "=XLOOKUP(lookup_value, lookup_array, return_array, [if_not_found], ...)",
     "example": "=XLOOKUP(A1, B:B, C:C, \"Not Found\")",
     "explanation": "Reverse-Column ID Lookup: Looks up an Employee Name (right column) to return their Staff ID (left column) with fallback.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>XLOOKUP</code> in cell <strong>G2</strong>, drag the fill handle down to <strong>G4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>G2</strong>, look up the employee in <strong>F2</strong> against names <code>$B$2:$B$6</code> to return their Staff ID from <code>$A$2:$A$6</code> with fallback <code>\"Not Found\"</code> using <code>=XLOOKUP(F2, $B$2:$B$6, $A$2:$A$6, \"Not Found\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 6
@@ -16549,7 +18802,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Modern flexible lookup to match Employee Name and return Employee ID.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>XLOOKUP</code> in cell <strong>G2</strong>, drag the fill handle down to <strong>G4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>G2</strong>, look up the Employee Name in <strong>F2</strong> against <code>$B$2:$B$6</code> and return Staff ID from <code>$A$2:$A$6</code> using <code>=XLOOKUP(F2, $B$2:$B$6, $A$2:$A$6)</code>, then drag down to <strong>G4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 6
@@ -16622,14 +18879,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>G2</strong>, look up Search Name (<strong>F2</strong>) in <strong>$B$2:$B$6</strong> and return the matching Emp ID from <strong>$A$2:$A$6</strong>, then drag down through <strong>G4</strong>.",
         "expectedOutcome": "E-104 (G2:G4 → E-104, E-101, E-102)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Reverse-Column ID Lookup with Fallback: Returns friendly missing message when match fails.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>XLOOKUP</code> in cell <strong>G2</strong>, drag the fill handle down to <strong>G4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>G2</strong>, look up employee in <strong>F2</strong> to return Staff ID with graceful fallback <code>\"Not Found\"</code> using <code>=XLOOKUP(F2, $B$2:$B$6, $A$2:$A$6, \"Not Found\")</code>, then drag down to <strong>G4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 6
@@ -16702,14 +18967,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>G2</strong>, look up Search Name (<strong>F2</strong>) in <strong>$B$2:$B$6</strong> to return Emp ID from <strong>$A$2:$A$6</strong>, specifying <code>\"Not Found\"</code> if no match exists, then drag down through <strong>G4</strong>.",
         "expectedOutcome": "E-104 (G2:G4 → E-104, E-101, E-102)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Sanitized Reverse Lookup: Clean messy whitespace with TRIM before matching to ensure zero match failures.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>XLOOKUP</code> in cell <strong>G2</strong>, drag the fill handle down to <strong>G4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>G2</strong>, match cleaned customer name in <strong>F2</strong> against directory <code>$B$2:$B$6</code> returning Department from <code>$C$2:$C$6</code> using <code>=XLOOKUP(TRIM(F2), $B$2:$B$6, $C$2:$C$6, \"Unassigned\")</code>, then drag down to <strong>G4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 6
@@ -16782,6 +19055,7 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>G2</strong>, trim extra whitespace from Search Name (<strong>F2</strong>), match it against <strong>$B$2:$B$6</strong>, and return Department from <strong>$C$2:$C$6</strong> with <code>\"Unassigned\"</code> fallback, then drag down through <strong>G4</strong>.",
         "expectedOutcome": "Engineering (G2:G4 → Engineering, Engineering, Sales)"
@@ -16789,6 +19063,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>G2</strong>, look up Search Name (<strong>F2</strong>) in <strong>$B$2:$B$6</strong> to return Emp ID from <strong>$A$2:$A$6</strong>, specifying <code>\"Not Found\"</code> if no match exists, then drag down through <strong>G4</strong>.",
     "expectedOutcome": "E-104 (G2:G4 → E-104, E-101, E-102)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "INDEX",
@@ -16802,7 +19081,11 @@ const ALL_EXERCISES = [
     "syntax": "=INDEX(array, row_num, [column_num])",
     "example": "=INDEX(A1:C10, 2, 3)",
     "explanation": "Two-Way Matrix Pricing Lookup: Combines INDEX with two MATCH functions to intersect Product row and Region column.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>INDEX</code> in cell <strong>G2</strong>, drag the fill handle down to <strong>G4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>J2</strong>, look up the matrix price intersecting Product row <strong>H2</strong> and Region column <strong>I2</strong> using <code>=INDEX($B$2:$E$6, MATCH(H2, $A$2:$A$6, 0), MATCH(I2, $B$1:$E$1, 0))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 9
@@ -16887,7 +19170,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Basic positional array extraction fetching the 2nd employee department.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>INDEX</code> in cell <strong>E2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>E2</strong>, retrieve the 2nd department in column <code>$C$2:$C$6</code> using <code>=INDEX($C$2:$C$6, 2)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 4
@@ -16937,14 +19224,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>E2</strong>, extract the <strong>2nd</strong> department listed in <strong>$C$2:$C$6</strong>.",
         "expectedOutcome": "Sales"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Classic INDEX & MATCH combo: Intersect row position dynamically.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>INDEX</code> in cell <strong>G2</strong>, drag the fill handle down to <strong>G4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>G2</strong>, look up department for employee in <strong>F2</strong> by matching Staff ID using <code>=INDEX($C$2:$C$6, MATCH(F2, $A$2:$A$6, 0))</code>, then drag down to <strong>G4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 6
@@ -17017,14 +19312,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>G2</strong>, retrieve the Department from <strong>$C$2:$C$6</strong> for the Lookup ID in <strong>F2</strong> matched against <strong>$A$2:$A$6</strong> (exact match), then drag down through <strong>G4</strong>.",
         "expectedOutcome": "Engineering (G2:G4 → Engineering, Engineering, Sales)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Two-Way Matrix Pricing Lookup: Combine INDEX with two MATCH calls for Product row and Region column.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>INDEX</code> in cell <strong>J2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>J2</strong>, look up matrix price intersecting Product row <strong>H2</strong> and Region column <strong>I2</strong> using <code>=INDEX($B$2:$E$6, MATCH(H2, $A$2:$A$6, 0), MATCH(I2, $B$1:$E$1, 0))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 9
@@ -17104,6 +19407,7 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>J2</strong>, perform a two-way lookup in matrix <strong>$B$2:$E$6</strong> intersecting Target Product (<strong>H2</strong> in <strong>$A$2:$A$6</strong>) and Target Region (<strong>I2</strong> in <strong>$B$1:$E$1</strong>).",
         "expectedOutcome": "420"
@@ -17111,6 +19415,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>G2</strong>, retrieve the Department from <strong>$C$2:$C$6</strong> for the Lookup ID in <strong>F2</strong> matched against <strong>$A$2:$A$6</strong> (exact match), then drag down through <strong>G4</strong>.",
     "expectedOutcome": "Engineering (G2:G4 → Engineering, Engineering, Sales)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "FILTER",
@@ -17124,7 +19433,11 @@ const ALL_EXERCISES = [
     "syntax": "=FILTER(array, include, [if_empty])",
     "example": "=FILTER(A1:C10, D1:D10>=5000, \"No Matches\")",
     "explanation": "Live Dashboard Search & Filter: Filters multi-column datasets by boolean criteria (Revenue >= 6000).",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>FILTER</code> in cell <strong>A9</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>A9</strong>, filter order records from <strong>A2:C6</strong> where Revenue in <strong>F2:F6</strong> is <code>&gt;= 6000</code> using <code>=FILTER(A2:C6, F2:F6>=6000)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 8,
       "col": 0
@@ -17207,7 +19520,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct single-condition dynamic array filtering for high-value orders.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>FILTER</code> in cell <strong>A9</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>A9</strong>, filter orders from <strong>A2:C6</strong> where Revenue in <strong>F2:F6</strong> is <code>&gt;= 6000</code> using <code>=FILTER(A2:C6, F2:F6>=6000)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 8,
           "col": 0
@@ -17285,14 +19602,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>A9</strong>, dynamically filter order rows from <strong>A2:C6</strong> where Revenue (<strong>F2:F6</strong>) is <code>&gt;= 6000</code>.",
         "expectedOutcome": "Spills 3 rows starting at A9 (top-left: ORD-02)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Safe Empty Filtering: Provides graceful fallback text if no records meet threshold.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>FILTER</code> in cell <strong>A9</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>A9</strong>, filter orders where Revenue is <code>&gt;= 6000</code> with fallback <code>\"No Matches\"</code> using <code>=FILTER(A2:C6, F2:F6>=6000, \"No Matches\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 8,
           "col": 0
@@ -17370,14 +19695,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>A9</strong>, dynamically filter order rows from <strong>A2:C6</strong> where Revenue (<strong>F2:F6</strong>) is <code>&gt;= 6000</code>, returning <code>\"No Matches\"</code> if empty.",
         "expectedOutcome": "Spills 3 rows starting at A9 (top-left: ORD-02)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-Condition Array Filter: Multiplies boolean criteria (Status is Paid AND Revenue >= 6000).",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>FILTER</code> in cell <strong>A9</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>A9</strong>, filter order records matching both Status is <code>\"Paid\"</code> AND Revenue is <code>&gt;= 6000</code> using <code>=FILTER(A2:F6, (G2:G6=\"Paid\")*(F2:F6>=6000), \"No Matches\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 8,
           "col": 0
@@ -17455,6 +19788,7 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>A9</strong>, dynamically filter order records in <strong>A2:F6</strong> where Status (<strong>G2:G6</strong>) is <code>\"Paid\"</code> AND Revenue (<strong>F2:F6</strong>) is <code>&gt;= 6000</code>, with <code>\"No Matches\"</code> fallback.",
         "expectedOutcome": "Spills 2 rows starting at A9 (top-left: ORD-02)"
@@ -17462,6 +19796,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>A9</strong>, dynamically filter order rows from <strong>A2:C6</strong> where Revenue (<strong>F2:F6</strong>) is <code>&gt;= 6000</code>, returning <code>\"No Matches\"</code> if empty.",
     "expectedOutcome": "Spills 3 rows starting at A9 (top-left: ORD-02)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "HSTACK",
@@ -17475,7 +19814,11 @@ const ALL_EXERCISES = [
     "syntax": "=HSTACK(array1, [array2], ...)",
     "example": "=HSTACK(A1:A5, C1:C5)",
     "explanation": "Executive Summary Table Builder: Combines disparate columns (Order ID + Revenue) side-by-side into one report.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>HSTACK</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>D2</strong>, assemble an executive summary side-by-side merging Order ID (<strong>A2:A4</strong>) and Revenue (<strong>F2:F4</strong>) using <code>=HSTACK(A2:A4, F2:F4)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 3
@@ -17520,7 +19863,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of HSTACK.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>HSTACK</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, apply <code>HSTACK</code> directly using <code>=HSTACK(A2:A4, F2:F4)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -17560,14 +19907,22 @@ const ALL_EXERCISES = [
             "",
             6000
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, horizontally combine Order ID (<strong>A2:A4</strong>) and Revenue (<strong>F2:F4</strong>) side-by-side into a single summary table.",
         "expectedOutcome": "Spills 3×2 table at D2 (top-left: ORD-01)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Executive Summary Table Builder: Combines disparate columns (Order ID + Revenue) side-by-side into one report.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>HSTACK</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, assemble an executive summary side-by-side merging Order ID (<strong>A2:A4</strong>) and Revenue (<strong>F2:F4</strong>) using <code>=HSTACK(A2:A4, F2:F4)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -17607,14 +19962,22 @@ const ALL_EXERCISES = [
             "",
             6000
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, horizontally combine Order ID (<strong>A2:A4</strong>) and Revenue (<strong>F2:F4</strong>) side-by-side into a single summary table.",
         "expectedOutcome": "Spills 3×2 table at D2 (top-left: ORD-01)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using HSTACK.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>HSTACK</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, assemble an executive summary side-by-side merging Order ID (<strong>A2:A4</strong>) and Revenue (<strong>F2:F4</strong>) using <code>=HSTACK(A2:A4, F2:F4)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -17654,6 +20017,7 @@ const ALL_EXERCISES = [
             "",
             6000
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, horizontally combine Order ID (<strong>A2:A4</strong>) and Revenue (<strong>F2:F4</strong>) side-by-side into a single summary table.",
         "expectedOutcome": "Spills 3×2 table at D2 (top-left: ORD-01)"
@@ -17661,6 +20025,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>D2</strong>, horizontally combine Order ID (<strong>A2:A4</strong>) and Revenue (<strong>F2:F4</strong>) side-by-side into a single summary table.",
     "expectedOutcome": "Spills 3×2 table at D2 (top-left: ORD-01)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "VSTACK",
@@ -17674,7 +20043,11 @@ const ALL_EXERCISES = [
     "syntax": "=VSTACK(array1, [array2], ...)",
     "example": "=VSTACK(A1:B3, A5:B7)",
     "explanation": "Multi-Region Table Consolidation: Appends regional ledger blocks vertically into a consolidated ledger.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>VSTACK</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>D2</strong>, consolidate the North region rows (<strong>A2:B3</strong>) and South region rows (<strong>A5:B6</strong>) into a unified list using <code>=VSTACK(A2:B3, A5:B6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 3
@@ -17729,7 +20102,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of VSTACK.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>VSTACK</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, apply <code>VSTACK</code> directly using <code>=VSTACK(A2:B3, A5:B6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -17779,14 +20156,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, vertically stack North Region Block (<strong>A2:B3</strong>) followed by South Region Block (<strong>A5:B6</strong>) into a consolidated ledger.",
         "expectedOutcome": "Spills 4×2 table at D2 (top-left: ORD-01)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Multi-Region Table Consolidation: Appends regional ledger blocks vertically into a consolidated ledger.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>VSTACK</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, consolidate the North region rows (<strong>A2:B3</strong>) and South region rows (<strong>A5:B6</strong>) into a unified list using <code>=VSTACK(A2:B3, A5:B6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -17836,14 +20221,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, vertically stack North Region Block (<strong>A2:B3</strong>) followed by South Region Block (<strong>A5:B6</strong>) into a consolidated ledger.",
         "expectedOutcome": "Spills 4×2 table at D2 (top-left: ORD-01)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using VSTACK.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>VSTACK</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, consolidate the North region rows (<strong>A2:B3</strong>) and South region rows (<strong>A5:B6</strong>) into a unified list using <code>=VSTACK(A2:B3, A5:B6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -17893,6 +20286,7 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, vertically stack North Region Block (<strong>A2:B3</strong>) followed by South Region Block (<strong>A5:B6</strong>) into a consolidated ledger.",
         "expectedOutcome": "Spills 4×2 table at D2 (top-left: ORD-01)"
@@ -17900,6 +20294,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>D2</strong>, vertically stack North Region Block (<strong>A2:B3</strong>) followed by South Region Block (<strong>A5:B6</strong>) into a consolidated ledger.",
     "expectedOutcome": "Spills 4×2 table at D2 (top-left: ORD-01)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "RANDARRAY",
@@ -17915,7 +20314,11 @@ const ALL_EXERCISES = [
     "syntax": "=RANDARRAY([rows], [columns], [min], [max], [whole_number])",
     "example": "=RANDARRAY(5, 3, 50, 200, TRUE)",
     "explanation": "Monte Carlo Demand Simulator: Spills an integer matrix of simulated daily customer demand.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>RANDARRAY</code> in cell <strong>A2</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>A2</strong>, simulate a 3-row by 2-column matrix of order demand integers between 50 and 200 units using <code>=RANDARRAY(3, 2, 50, 200, TRUE)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 0
@@ -17936,7 +20339,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of RANDARRAY.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>RANDARRAY</code> in cell <strong>A2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>A2</strong>, apply <code>RANDARRAY</code> directly using <code>=RANDARRAY(3, 2, 50, 200, TRUE)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 0
@@ -17952,14 +20359,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>A2</strong>, generate a <strong>3-row by 2-column</strong> dynamic array of random whole integers between <strong>50</strong> and <strong>200</strong>.",
         "expectedOutcome": "Spills 3×2 matrix of integers (50–200)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Monte Carlo Demand Simulator: Spills an integer matrix of simulated daily customer demand.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>RANDARRAY</code> in cell <strong>A2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>A2</strong>, simulate a 3-row by 2-column matrix of order demand integers between 50 and 200 units using <code>=RANDARRAY(3, 2, 50, 200, TRUE)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 0
@@ -17975,14 +20390,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>A2</strong>, generate a <strong>3-row by 2-column</strong> dynamic array of random whole integers between <strong>50</strong> and <strong>200</strong>.",
         "expectedOutcome": "Spills 3×2 matrix of integers (50–200)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using RANDARRAY.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>RANDARRAY</code> in cell <strong>A2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>A2</strong>, simulate a 3-row by 2-column matrix of order demand integers between 50 and 200 units using <code>=RANDARRAY(3, 2, 50, 200, TRUE)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 0
@@ -17998,6 +20421,7 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>A2</strong>, generate a <strong>3-row by 2-column</strong> dynamic array of random whole integers between <strong>50</strong> and <strong>200</strong>.",
         "expectedOutcome": "Spills 3×2 matrix of integers (50–200)"
@@ -18005,6 +20429,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>A2</strong>, generate a <strong>3-row by 2-column</strong> dynamic array of random whole integers between <strong>50</strong> and <strong>200</strong>.",
     "expectedOutcome": "Spills 3×2 matrix of integers (50–200)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "TOCOLS",
@@ -18018,7 +20447,11 @@ const ALL_EXERCISES = [
     "syntax": "=TOCOLS(array, [ignore], [scan_by_column])",
     "example": "=TOCOLS(A1:B3)",
     "explanation": "2D Roster Flattener: Flattens a 2D matrix of shift schedules or regional categories into a single column.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>TOCOLS</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>D2</strong>, transform the 2D category matrix in <strong>A2:B4</strong> into a single vertical roster column using <code>=TOCOLS(A2:B4)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 3
@@ -18055,7 +20488,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of TOCOLS.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TOCOLS</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, apply <code>TOCOLS</code> directly using <code>=TOCOLS(A2:B4)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -18087,14 +20524,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, flatten the 2D service table in <strong>A2:B4</strong> into a single vertical column.",
         "expectedOutcome": "Spills 6 items vertically at D2 (top-left: Cloud)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "2D Roster Flattener: Flattens a 2D matrix of shift schedules or regional categories into a single column.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TOCOLS</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, transform the 2D category matrix in <strong>A2:B4</strong> into a single vertical roster column using <code>=TOCOLS(A2:B4)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -18126,14 +20571,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, flatten the 2D service table in <strong>A2:B4</strong> into a single vertical column.",
         "expectedOutcome": "Spills 6 items vertically at D2 (top-left: Cloud)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using TOCOLS.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TOCOLS</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, transform the 2D category matrix in <strong>A2:B4</strong> into a single vertical roster column using <code>=TOCOLS(A2:B4)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -18165,6 +20618,7 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, flatten the 2D service table in <strong>A2:B4</strong> into a single vertical column.",
         "expectedOutcome": "Spills 6 items vertically at D2 (top-left: Cloud)"
@@ -18172,6 +20626,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>D2</strong>, flatten the 2D service table in <strong>A2:B4</strong> into a single vertical column.",
     "expectedOutcome": "Spills 6 items vertically at D2 (top-left: Cloud)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "TOROWS",
@@ -18185,7 +20644,11 @@ const ALL_EXERCISES = [
     "syntax": "=TOROWS(array, [ignore], [scan_by_column])",
     "example": "=TOROWS(A1:B3)",
     "explanation": "Horizontal Tag Header Generator: Transforms a multi-column category table into a single horizontal banner row.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>TOROWS</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>D2</strong>, flatten the 2D product tags in <strong>A2:B4</strong> into a continuous horizontal header row using <code>=TOROWS(A2:B4)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 3
@@ -18222,7 +20685,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of TOROWS.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TOROWS</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, apply <code>TOROWS</code> directly using <code>=TOROWS(A2:B4)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -18254,14 +20721,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, flatten the 2D segment table in <strong>A2:B4</strong> into a single horizontal banner row.",
         "expectedOutcome": "Spills 6 items horizontally at D2 (top-left: Q1 Sales)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Horizontal Tag Header Generator: Transforms a multi-column category table into a single horizontal banner row.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TOROWS</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, flatten the 2D product tags in <strong>A2:B4</strong> into a continuous horizontal header row using <code>=TOROWS(A2:B4)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -18293,14 +20768,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, flatten the 2D segment table in <strong>A2:B4</strong> into a single horizontal banner row.",
         "expectedOutcome": "Spills 6 items horizontally at D2 (top-left: Q1 Sales)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using TOROWS.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TOROWS</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, flatten the 2D product tags in <strong>A2:B4</strong> into a continuous horizontal header row using <code>=TOROWS(A2:B4)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -18332,6 +20815,7 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, flatten the 2D segment table in <strong>A2:B4</strong> into a single horizontal banner row.",
         "expectedOutcome": "Spills 6 items horizontally at D2 (top-left: Q1 Sales)"
@@ -18339,6 +20823,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>D2</strong>, flatten the 2D segment table in <strong>A2:B4</strong> into a single horizontal banner row.",
     "expectedOutcome": "Spills 6 items horizontally at D2 (top-left: Q1 Sales)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "ARRAYTOTEXT",
@@ -18351,7 +20840,11 @@ const ALL_EXERCISES = [
     "syntax": "=ARRAYTOTEXT(array, [format])",
     "example": "=ARRAYTOTEXT(A1:A5)",
     "explanation": "Audit Trail Serializer: Serializes an array of filtered high-value orders into a single summary audit string.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>ARRAYTOTEXT</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>D2</strong>, generate a comma-separated serialized string of regions in <strong>B2:B6</strong> using <code>=ARRAYTOTEXT(B2:B6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 3
@@ -18400,7 +20893,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of ARRAYTOTEXT.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>ARRAYTOTEXT</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, apply <code>ARRAYTOTEXT</code> directly using <code>=ARRAYTOTEXT(B2:B6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -18444,14 +20941,22 @@ const ALL_EXERCISES = [
             3000,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, serialize the Region range <strong>B2:B6</strong> into a single comma-separated text string.",
         "expectedOutcome": "North, South, South, West, North"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Audit Trail Serializer: Serializes an array of filtered high-value orders into a single summary audit string.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>ARRAYTOTEXT</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, generate a comma-separated serialized string of regions in <strong>B2:B6</strong> using <code>=ARRAYTOTEXT(B2:B6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -18495,14 +21000,22 @@ const ALL_EXERCISES = [
             3000,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, serialize the Region range <strong>B2:B6</strong> into a single comma-separated text string.",
         "expectedOutcome": "North, South, South, West, North"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using ARRAYTOTEXT.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>ARRAYTOTEXT</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, generate a comma-separated serialized string of regions in <strong>B2:B6</strong> using <code>=ARRAYTOTEXT(B2:B6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -18546,6 +21059,7 @@ const ALL_EXERCISES = [
             3000,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, serialize the Region range <strong>B2:B6</strong> into a single comma-separated text string.",
         "expectedOutcome": "North, South, South, West, North"
@@ -18553,6 +21067,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>D2</strong>, serialize the Region range <strong>B2:B6</strong> into a single comma-separated text string.",
     "expectedOutcome": "North, South, South, West, North"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "CHOOSE",
@@ -18567,7 +21086,11 @@ const ALL_EXERCISES = [
     "syntax": "=CHOOSE(index_num, value1, [value2], ...)",
     "example": "=CHOOSE(A1, \"Base\", \"Bull\", \"Bear\")",
     "explanation": "Dynamic Scenario Model Switcher: Selects growth projections in financial models based on a scenario index.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>CHOOSE</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>C2</strong>, apply a revenue multiplier based on the scenario code in <strong>B2</strong> (1 = 0.08, 2 = 0.18, 3 = -0.04) using <code>=A2 * (1 + CHOOSE(B2, 0.08, 0.18, -0.04))</code>, then drag down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 2
@@ -18611,7 +21134,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of CHOOSE.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>CHOOSE</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, apply <code>CHOOSE</code> directly using <code>=A2 * (1 + CHOOSE(B2, 0.08, 0.18, -0.04))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -18650,14 +21177,22 @@ const ALL_EXERCISES = [
             3,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, project revenue by multiplying Base Revenue (<strong>A2</strong>) by <code>1 + rate</code> selected from Scenario Index (<strong>B2</strong>: <code>1 = 0.08</code>, <code>2 = 0.18</code>, <code>3 = -0.04</code>), then drag down through <strong>C4</strong>.",
         "expectedOutcome": "108,000 (C2:C4 → 108,000, 236,000, 144,000)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Dynamic Scenario Model Switcher: Selects growth projections in financial models based on a scenario index.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>CHOOSE</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, apply a revenue multiplier based on the scenario code in <strong>B2</strong> (1 = 0.08, 2 = 0.18, 3 = -0.04) using <code>=A2 * (1 + CHOOSE(B2, 0.08, 0.18, -0.04))</code>, then drag down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -18696,14 +21231,22 @@ const ALL_EXERCISES = [
             3,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, project revenue by multiplying Base Revenue (<strong>A2</strong>) by <code>1 + rate</code> selected from Scenario Index (<strong>B2</strong>: <code>1 = 0.08</code>, <code>2 = 0.18</code>, <code>3 = -0.04</code>), then drag down through <strong>C4</strong>.",
         "expectedOutcome": "108,000 (C2:C4 → 108,000, 236,000, 144,000)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using CHOOSE.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>CHOOSE</code> in cell <strong>C2</strong>, drag the fill handle down to <strong>C4</strong>, and click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>C2</strong>, apply a revenue multiplier based on the scenario code in <strong>B2</strong> (1 = 0.08, 2 = 0.18, 3 = -0.04) using <code>=A2 * (1 + CHOOSE(B2, 0.08, 0.18, -0.04))</code>, then drag down to <strong>C4</strong>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 2
@@ -18742,6 +21285,7 @@ const ALL_EXERCISES = [
             3,
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>C2</strong>, project revenue by multiplying Base Revenue (<strong>A2</strong>) by <code>1 + rate</code> selected from Scenario Index (<strong>B2</strong>: <code>1 = 0.08</code>, <code>2 = 0.18</code>, <code>3 = -0.04</code>), then drag down through <strong>C4</strong>.",
         "expectedOutcome": "108,000 (C2:C4 → 108,000, 236,000, 144,000)"
@@ -18749,6 +21293,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>C2</strong>, project revenue by multiplying Base Revenue (<strong>A2</strong>) by <code>1 + rate</code> selected from Scenario Index (<strong>B2</strong>: <code>1 = 0.08</code>, <code>2 = 0.18</code>, <code>3 = -0.04</code>), then drag down through <strong>C4</strong>.",
     "expectedOutcome": "108,000 (C2:C4 → 108,000, 236,000, 144,000)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "CHOOSECOLS",
@@ -18763,7 +21312,11 @@ const ALL_EXERCISES = [
     "syntax": "=CHOOSECOLS(array, col_num1, [col_num2], ...)",
     "example": "=CHOOSECOLS(A1:F10, 1, 6)",
     "explanation": "Client-Facing Export View: Extracts specified columns (e.g. Order ID 1, Region 2, Revenue 6) from a table.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>CHOOSECOLS</code> in cell <strong>A9</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>A9</strong>, isolate a client export summary extracting Column 1 (Order ID) and Column 6 (Revenue) from table <code>A2:F6</code> using <code>=CHOOSECOLS(A2:F6, 1, 6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 8,
       "col": 0
@@ -18846,7 +21399,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of CHOOSECOLS.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>CHOOSECOLS</code> in cell <strong>A9</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>A9</strong>, apply <code>CHOOSECOLS</code> directly using <code>=CHOOSECOLS(A2:F6, 1, 6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 8,
           "col": 0
@@ -18924,14 +21481,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>A9</strong>, extract Column <strong>1</strong> (Order ID) and Column <strong>6</strong> (Revenue) from table <strong>A2:F6</strong>.",
         "expectedOutcome": "Spills 5×2 table at A9 (top-left: ORD-01)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Client-Facing Export View: Extracts specified columns (e.g. Order ID 1, Region 2, Revenue 6) from a table.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>CHOOSECOLS</code> in cell <strong>A9</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>A9</strong>, isolate a client export summary extracting Column 1 (Order ID) and Column 6 (Revenue) from table <code>A2:F6</code> using <code>=CHOOSECOLS(A2:F6, 1, 6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 8,
           "col": 0
@@ -19009,14 +21574,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>A9</strong>, extract Column <strong>1</strong> (Order ID) and Column <strong>6</strong> (Revenue) from table <strong>A2:F6</strong>.",
         "expectedOutcome": "Spills 5×2 table at A9 (top-left: ORD-01)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using CHOOSECOLS.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>CHOOSECOLS</code> in cell <strong>A9</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>A9</strong>, isolate a client export summary extracting Column 1 (Order ID) and Column 6 (Revenue) from table <code>A2:F6</code> using <code>=CHOOSECOLS(A2:F6, 1, 6)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 8,
           "col": 0
@@ -19094,6 +21667,7 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>A9</strong>, extract Column <strong>1</strong> (Order ID) and Column <strong>6</strong> (Revenue) from table <strong>A2:F6</strong>.",
         "expectedOutcome": "Spills 5×2 table at A9 (top-left: ORD-01)"
@@ -19101,6 +21675,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>A9</strong>, extract Column <strong>1</strong> (Order ID) and Column <strong>6</strong> (Revenue) from table <strong>A2:F6</strong>.",
     "expectedOutcome": "Spills 5×2 table at A9 (top-left: ORD-01)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "CHOOSEROWS",
@@ -19115,7 +21694,11 @@ const ALL_EXERCISES = [
     "syntax": "=CHOOSEROWS(array, row_num1, [row_num2], ...)",
     "example": "=CHOOSEROWS(A1:F10, 1, -1)",
     "explanation": "First & Last Record Snapshot: Extracts the first row and last row (-1) from a table to review boundaries.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>CHOOSEROWS</code> in cell <strong>A9</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>A9</strong>, extract the first row (1) and last row (5) from ledger records in <strong>A2:C6</strong> using <code>=CHOOSEROWS(A2:C6, 1, 5)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 8,
       "col": 0
@@ -19198,7 +21781,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of CHOOSEROWS.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>CHOOSEROWS</code> in cell <strong>A9</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>A9</strong>, apply <code>CHOOSEROWS</code> directly using <code>=CHOOSEROWS(A2:C6, 1, 5)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 8,
           "col": 0
@@ -19276,14 +21863,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>A9</strong>, extract Row <strong>1</strong> and Row <strong>5</strong> from table <strong>A2:C6</strong>.",
         "expectedOutcome": "Spills 2×3 table at A9 (top-left: ORD-01)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "First & Last Record Snapshot: Extracts the first row and last row (-1) from a table to review boundaries.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>CHOOSEROWS</code> in cell <strong>A9</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>A9</strong>, extract the first row (1) and last row (5) from ledger records in <strong>A2:C6</strong> using <code>=CHOOSEROWS(A2:C6, 1, 5)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 8,
           "col": 0
@@ -19361,14 +21956,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>A9</strong>, extract Row <strong>1</strong> and Row <strong>5</strong> from table <strong>A2:C6</strong>.",
         "expectedOutcome": "Spills 2×3 table at A9 (top-left: ORD-01)"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using CHOOSEROWS.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>CHOOSEROWS</code> in cell <strong>A9</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>A9</strong>, extract the first row (1) and last row (5) from ledger records in <strong>A2:C6</strong> using <code>=CHOOSEROWS(A2:C6, 1, 5)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 8,
           "col": 0
@@ -19446,6 +22049,7 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>A9</strong>, extract Row <strong>1</strong> and Row <strong>5</strong> from table <strong>A2:C6</strong>.",
         "expectedOutcome": "Spills 2×3 table at A9 (top-left: ORD-01)"
@@ -19453,6 +22057,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>A9</strong>, extract Row <strong>1</strong> and Row <strong>5</strong> from table <strong>A2:C6</strong>.",
     "expectedOutcome": "Spills 2×3 table at A9 (top-left: ORD-01)"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "TRANSPOSE",
@@ -19464,7 +22073,11 @@ const ALL_EXERCISES = [
     "syntax": "=TRANSPOSE(array)",
     "example": "=TRANSPOSE(A1:A5)",
     "explanation": "Cross-Tab Report Orientation: Flips vertical KPI performance metrics into a horizontal columnar presentation.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>TRANSPOSE</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>D2</strong>, rotate the vertical KPI list in <strong>A2:A4</strong> into a horizontal summary row using <code>=TRANSPOSE(A2:A4)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 3
@@ -19501,7 +22114,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of TRANSPOSE.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TRANSPOSE</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, apply <code>TRANSPOSE</code> directly using <code>=TRANSPOSE(A2:A4)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -19533,14 +22150,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, rotate the vertical range <strong>A2:A4</strong> into a horizontal row.",
         "expectedOutcome": "Spills ORD-01, ORD-02, ORD-03 across D2:F2"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Cross-Tab Report Orientation: Flips vertical KPI performance metrics into a horizontal columnar presentation.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TRANSPOSE</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, rotate the vertical KPI list in <strong>A2:A4</strong> into a horizontal summary row using <code>=TRANSPOSE(A2:A4)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -19572,14 +22197,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, rotate the vertical range <strong>A2:A4</strong> into a horizontal row.",
         "expectedOutcome": "Spills ORD-01, ORD-02, ORD-03 across D2:F2"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using TRANSPOSE.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>TRANSPOSE</code> in cell <strong>D2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D2</strong>, rotate the vertical KPI list in <strong>A2:A4</strong> into a horizontal summary row using <code>=TRANSPOSE(A2:A4)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 3
@@ -19611,6 +22244,7 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D2</strong>, rotate the vertical range <strong>A2:A4</strong> into a horizontal row.",
         "expectedOutcome": "Spills ORD-01, ORD-02, ORD-03 across D2:F2"
@@ -19618,6 +22252,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>D2</strong>, rotate the vertical range <strong>A2:A4</strong> into a horizontal row.",
     "expectedOutcome": "Spills ORD-01, ORD-02, ORD-03 across D2:F2"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "ADDRESS",
@@ -19633,7 +22272,11 @@ const ALL_EXERCISES = [
     "syntax": "=ADDRESS(row_num, column_num, [abs_num], ...)",
     "example": "=ADDRESS(2, 4)",
     "explanation": "Dynamic Cell Pointer for INDIRECT: Builds cell coordinates dynamically from MATCH lookups to retrieve values.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>ADDRESS</code> in cell <strong>D8</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>D8</strong>, dynamically retrieve the Revenue for order <code>\"ORD-03\"</code> by generating its address via <code>MATCH</code> and dereferencing using <code>=INDIRECT(ADDRESS(MATCH(\"ORD-03\", A1:A6, 0), 6))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 7,
       "col": 3
@@ -19716,7 +22359,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of ADDRESS.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>ADDRESS</code> in cell <strong>D8</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D8</strong>, apply <code>ADDRESS</code> directly using <code>=INDIRECT(ADDRESS(MATCH(\"ORD-03\", A1:A6, 0), 6))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 7,
           "col": 3
@@ -19794,14 +22441,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D8</strong>, find the row of <code>\"ORD-03\"</code> in <strong>A1:A6</strong> using <code>MATCH</code>, construct its Revenue address in column <strong>6</strong> with <code>ADDRESS</code>, and retrieve its value via <code>INDIRECT</code>.",
         "expectedOutcome": "6,000"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Dynamic Cell Pointer for INDIRECT: Builds cell coordinates dynamically from MATCH lookups to retrieve values.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>ADDRESS</code> in cell <strong>D8</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D8</strong>, dynamically retrieve the Revenue for order <code>\"ORD-03\"</code> by generating its address via <code>MATCH</code> and dereferencing using <code>=INDIRECT(ADDRESS(MATCH(\"ORD-03\", A1:A6, 0), 6))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 7,
           "col": 3
@@ -19879,14 +22534,22 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D8</strong>, find the row of <code>\"ORD-03\"</code> in <strong>A1:A6</strong> using <code>MATCH</code>, construct its Revenue address in column <strong>6</strong> with <code>ADDRESS</code>, and retrieve its value via <code>INDIRECT</code>.",
         "expectedOutcome": "6,000"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using ADDRESS.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>ADDRESS</code> in cell <strong>D8</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>D8</strong>, dynamically retrieve the Revenue for order <code>\"ORD-03\"</code> by generating its address via <code>MATCH</code> and dereferencing using <code>=INDIRECT(ADDRESS(MATCH(\"ORD-03\", A1:A6, 0), 6))</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 7,
           "col": 3
@@ -19964,6 +22627,7 @@ const ALL_EXERCISES = [
             "",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>D8</strong>, find the row of <code>\"ORD-03\"</code> in <strong>A1:A6</strong> using <code>MATCH</code>, construct its Revenue address in column <strong>6</strong> with <code>ADDRESS</code>, and retrieve its value via <code>INDIRECT</code>.",
         "expectedOutcome": "6,000"
@@ -19971,6 +22635,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>D8</strong>, find the row of <code>\"ORD-03\"</code> in <strong>A1:A6</strong> using <code>MATCH</code>, construct its Revenue address in column <strong>6</strong> with <code>ADDRESS</code>, and retrieve its value via <code>INDIRECT</code>.",
     "expectedOutcome": "6,000"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "CELL",
@@ -19983,7 +22652,11 @@ const ALL_EXERCISES = [
     "syntax": "=CELL(info_type, [reference])",
     "example": "=CELL(\"address\", A1)",
     "explanation": "Dynamic Sheet Audit Header: Returns the absolute cell address of the model Grand Total cell for audits.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>CELL</code> in cell <strong>B2</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>B2</strong>, return the absolute cell address of Grand Total cell <strong>F7</strong> for model audit verification using <code>=CELL(\"address\", F7)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 1
@@ -20004,7 +22677,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of CELL.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>CELL</code> in cell <strong>B2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, apply <code>CELL</code> directly using <code>=CELL(\"address\", F7)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -20020,14 +22697,22 @@ const ALL_EXERCISES = [
             "Grand Total Address",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, return the absolute cell address string of cell <strong>F7</strong> using info type <code>\"address\"</code>.",
         "expectedOutcome": "$F$7"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Dynamic Sheet Audit Header: Returns the absolute cell address of the model Grand Total cell for audits.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>CELL</code> in cell <strong>B2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, return the absolute cell address of Grand Total cell <strong>F7</strong> for model audit verification using <code>=CELL(\"address\", F7)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -20043,14 +22728,22 @@ const ALL_EXERCISES = [
             "Grand Total Address",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, return the absolute cell address string of cell <strong>F7</strong> using info type <code>\"address\"</code>.",
         "expectedOutcome": "$F$7"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using CELL.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>CELL</code> in cell <strong>B2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, return the absolute cell address of Grand Total cell <strong>F7</strong> for model audit verification using <code>=CELL(\"address\", F7)</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -20066,6 +22759,7 @@ const ALL_EXERCISES = [
             "Grand Total Address",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, return the absolute cell address string of cell <strong>F7</strong> using info type <code>\"address\"</code>.",
         "expectedOutcome": "$F$7"
@@ -20073,6 +22767,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>B2</strong>, return the absolute cell address string of cell <strong>F7</strong> using info type <code>\"address\"</code>.",
     "expectedOutcome": "$F$7"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   },
   {
     "id": "INFO",
@@ -20084,7 +22783,11 @@ const ALL_EXERCISES = [
     "syntax": "=INFO(type_text)",
     "example": "=INFO(\"recalc\")",
     "explanation": "Environment Diagnostic Banner: Displays the active workbook calculation mode for system audits.",
+<<<<<<< HEAD
     "task": "Enter a formula using <code>INFO</code> in cell <strong>B2</strong>, then click <strong>Check Answer</strong>.",
+=======
+    "task": "In cell <strong>B2</strong>, output the workbook recalculation status using <code>=\"Recalc Mode: \" & INFO(\"recalc\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
     "target": {
       "row": 1,
       "col": 1
@@ -20105,7 +22808,11 @@ const ALL_EXERCISES = [
       "1": {
         "title": "Stage 1 — Normal (Straightforward Syntax)",
         "explanation": "Direct, pure single-function usage of INFO.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>INFO</code> in cell <strong>B2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, apply <code>INFO</code> directly using <code>=\"Recalc Mode: \" & INFO(\"recalc\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -20121,14 +22828,22 @@ const ALL_EXERCISES = [
             "Engine Status",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, output the text <code>\"Recalc Mode: \"</code> followed by the workbook recalculation status from <code>INFO(\"recalc\")</code>.",
         "expectedOutcome": "Recalc Mode: Automatic"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "2": {
         "title": "Stage 2 — Medium (Two-Function Combination)",
         "explanation": "Environment Diagnostic Banner: Displays the active workbook calculation mode for system audits.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>INFO</code> in cell <strong>B2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, output the workbook recalculation status using <code>=\"Recalc Mode: \" & INFO(\"recalc\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -20144,14 +22859,22 @@ const ALL_EXERCISES = [
             "Engine Status",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, output the text <code>\"Recalc Mode: \"</code> followed by the workbook recalculation status from <code>INFO(\"recalc\")</code>.",
         "expectedOutcome": "Recalc Mode: Automatic"
+=======
+        ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
       },
       "3": {
         "title": "Stage 3 — Hard (Multi-Function Real-World Scenario)",
         "explanation": "Multi-function real-world business integration using INFO.",
+<<<<<<< HEAD
         "task": "Enter a formula using <code>INFO</code> in cell <strong>B2</strong>, then click <strong>Check Answer</strong>.",
+=======
+        "task": "In cell <strong>B2</strong>, output the workbook recalculation status using <code>=\"Recalc Mode: \" & INFO(\"recalc\")</code>.",
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
         "target": {
           "row": 1,
           "col": 1
@@ -20167,6 +22890,7 @@ const ALL_EXERCISES = [
             "Engine Status",
             ""
           ]
+<<<<<<< HEAD
         ],
         "problemStatement": "In cell <strong>B2</strong>, output the text <code>\"Recalc Mode: \"</code> followed by the workbook recalculation status from <code>INFO(\"recalc\")</code>.",
         "expectedOutcome": "Recalc Mode: Automatic"
@@ -20174,6 +22898,11 @@ const ALL_EXERCISES = [
     },
     "problemStatement": "In cell <strong>B2</strong>, output the text <code>\"Recalc Mode: \"</code> followed by the workbook recalculation status from <code>INFO(\"recalc\")</code>.",
     "expectedOutcome": "Recalc Mode: Automatic"
+=======
+        ]
+      }
+    }
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   }
 ];
 
@@ -20263,9 +22992,13 @@ const SANDBOX_EXERCISE = {
       "",
       ""
     ]
+<<<<<<< HEAD
   ],
   "problemStatement": "Free Excel Calculation Sandbox: Click any empty cell (such as <strong>H2</strong> or <strong>F7</strong>) and experiment with any formula—or upload your own <code>.xlsx</code> workbook.",
   "expectedOutcome": "Live evaluated result in any cell"
+=======
+  ]
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
 };
 
 const TIER_DEFINITIONS = [

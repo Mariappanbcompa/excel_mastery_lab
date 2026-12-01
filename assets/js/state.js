@@ -1,10 +1,14 @@
 // =========================================================================
 // 2. APPLICATION STATE & UNDO/REDO HISTORY
 // =========================================================================
+<<<<<<< HEAD
 const PROGRESS_STORAGE_KEY = 'excel_mastery_lab_progress_v1';
 
 const state = {
   currentView: 'home', // 'home' | 'lab' | 'history'
+=======
+const state = {
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   activeTier: 'Basic',
   activeCategory: 'All',
   searchQuery: '',
@@ -12,12 +16,15 @@ const state = {
   activeStage: 1, // 1: Normal, 2: Medium, 3: Hard
   completedStages: new Set(), // Set of 'FORMULA_STAGE' e.g. 'SUM_1', 'SUM_2'
   completedIds: new Set(),
+<<<<<<< HEAD
   completionHistory: [], // [{ key, formulaId, stage, tier, timestamp }]
   weakSpots: new Set(), // Set of 'FORMULA_STAGE' with prior incorrect attempts
   historyTierFilter: 'All',
   historySearchQuery: '',
   homeTierFilter: 'All',
   lastVisited: null, // { tier, exerciseId, stage }
+=======
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
 
   selectedCell: { row: 5, col: 2 },
   selectionAnchor: { row: 5, col: 2 },
@@ -60,6 +67,7 @@ const state = {
   customSheetNames: [],
   activeCustomSheet: null
 };
+<<<<<<< HEAD
 
 function loadPersistedProgress() {
   try {
@@ -122,3 +130,5 @@ function clearPersistedProgress() {
     /* ignore storage errors */
   }
 }
+=======
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557

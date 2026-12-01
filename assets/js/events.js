@@ -2,6 +2,7 @@
 // 11. GLOBAL & TOOLBAR EVENT LISTENERS
 // =========================================================================
 function bindEvents() {
+<<<<<<< HEAD
   if (el.navHomeBtn) el.navHomeBtn.addEventListener('click', () => setActiveView('home'));
   if (el.navLabBtn) el.navLabBtn.addEventListener('click', () => setActiveView('lab'));
   if (el.navHistoryBtn) el.navHistoryBtn.addEventListener('click', () => setActiveView('history'));
@@ -73,6 +74,8 @@ function bindEvents() {
     });
   }
 
+=======
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
   el.themeToggleBtn.addEventListener('click', () => {
     document.documentElement.classList.toggle('dark');
   });
@@ -240,6 +243,7 @@ function bindEvents() {
 
   // Global Excel Keyboard Shortcuts when not typing inside an input
   window.addEventListener('keydown', (e) => {
+<<<<<<< HEAD
     const ctrl = e.ctrlKey || e.metaKey;
     if (state.currentView === 'lab' && ctrl && e.key === 'Enter') {
       e.preventDefault();
@@ -260,6 +264,12 @@ function bindEvents() {
       if (el.nextFormulaBtn && !el.nextFormulaBtn.disabled) el.nextFormulaBtn.click();
       return;
     }
+=======
+    const activeTag = document.activeElement?.tagName;
+    if (activeTag === 'INPUT' || activeTag === 'TEXTAREA' || activeTag === 'SELECT') return;
+
+    const ctrl = e.ctrlKey || e.metaKey;
+>>>>>>> 59469201a5ebb3bd552bc2fe42bdbe8f5b910557
 
     if (ctrl && e.key.toLowerCase() === 'z') {
       e.preventDefault();
