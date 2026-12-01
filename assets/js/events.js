@@ -20,26 +20,141 @@ if (el.navHomeBtn) el.navHomeBtn.addEventListener('click', () => setActiveView('
       setActiveView('lab');
     });
   }
+  const jumpToFormulaExercise = (exObj, switchToLab = false) => {
+    if (!exObj) return;
+    state.activeTier = exObj.tier;
+    state.activeCategory = 'All';
+    state.searchQuery = '';
+    state.activeExerciseId = exObj.id;
+    state.activeStage = 1;
+    loadCurrentExercise();
+    if (switchToLab) setActiveView('lab');
+  };
+
+  const attachFormulaSuggest = ({ inputEl, popupEl, onSelect, getPriorityTier }) => {
+    if (!inputEl || !popupEl) return;
+    let matches = [];
+    let activeIdx = -1;
+
+    const closePopup = () => {
+      popupEl.classList.add('hidden');
+      matches = [];
+      activeIdx = -1;
+    };
+
+    const renderPopup = () => {
+      if (matches.length === 0) {
+        closePopup();
+        return;
+      }
+      popupEl.innerHTML = matches.map((ex, idx) => {
+        const isActive = idx === activeIdx;
+        const rowCls = isActive
+          ? 'bg-emerald-50 dark:bg-emerald-950/70'
+          : 'hover:bg-slate-50 dark:hover:bg-slate-800/60';
+        return `
+          <button type="button" data-suggest-idx="${idx}" class="w-full px-3 py-2 text-left flex items-center justify-between gap-2 transition-colors ${rowCls}">
+            <div class="min-w-0">
+              <div class="font-mono text-xs font-bold text-slate-900 dark:text-white">${escapeHtml(ex.id)}</div>
+              <div class="text-[11px] text-slate-500 dark:text-slate-400 truncate">${escapeHtml(ex.explanation || '')}</div>
+            </div>
+            <span class="px-2 py-0.5 rounded-full text-[10px] font-bold uppercase bg-emerald-100 text-[#0b5c30] dark:bg-emerald-950 dark:text-emerald-300 shrink-0">${escapeHtml(ex.tier)}</span>
+          </button>
+        `;
+      }).join('');
+      popupEl.classList.remove('hidden');
+
+      popupEl.querySelectorAll('button[data-suggest-idx]').forEach((btn) => {
+        btn.addEventListener('mousedown', (e) => {
+          e.preventDefault();
+          const chosen = matches[Number(btn.getAttribute('data-suggest-idx'))];
+          if (chosen) {
+            closePopup();
+            inputEl.value = '';
+            onSelect(chosen);
+          }
+        });
+      });
+    };
+
+    const updateMatches = () => {
+      const q = inputEl.value.trim().toLowerCase();
+      if (!q) {
+        closePopup();
+        return;
+      }
+      const priorityTier = getPriorityTier ? getPriorityTier() : null;
+      const scored = ALL_EXERCISES
+        .filter((ex) =>
+          ex.id.toLowerCase().includes(q) ||
+          ex.category.toLowerCase().includes(q) ||
+          ex.explanation.toLowerCase().includes(q)
+        )
+        .sort((a, b) => {
+          const aExact = a.id.toLowerCase() === q ? 0 : 1;
+          const bExact = b.id.toLowerCase() === q ? 0 : 1;
+          if (aExact !== bExact) return aExact - bExact;
+          const aStart = a.id.toLowerCase().startsWith(q) ? 0 : 1;
+          const bStart = b.id.toLowerCase().startsWith(q) ? 0 : 1;
+          if (aStart !== bStart) return aStart - bStart;
+          if (priorityTier) {
+            const aTier = a.tier === priorityTier ? 0 : 1;
+            const bTier = b.tier === priorityTier ? 0 : 1;
+            if (aTier !== bTier) return aTier - bTier;
+          }
+          return a.id.localeCompare(b.id);
+        });
+      matches = scored.slice(0, 8);
+      activeIdx = matches.length > 0 ? 0 : -1;
+      renderPopup();
+    };
+
+    inputEl.addEventListener('input', updateMatches);
+    inputEl.addEventListener('focus', updateMatches);
+    inputEl.addEventListener('blur', () => setTimeout(closePopup, 120));
+    inputEl.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowDown' && matches.length > 0) {
+        e.preventDefault();
+        activeIdx = (activeIdx + 1) % matches.length;
+        renderPopup();
+      } else if (e.key === 'ArrowUp' && matches.length > 0) {
+        e.preventDefault();
+        activeIdx = (activeIdx - 1 + matches.length) % matches.length;
+        renderPopup();
+      } else if (e.key === 'Escape') {
+        closePopup();
+      } else if (e.key === 'Enter') {
+        e.preventDefault();
+        const chosen = matches[activeIdx >= 0 ? activeIdx : 0];
+        if (chosen) {
+          closePopup();
+          inputEl.value = '';
+          onSelect(chosen);
+        }
+      }
+    });
+  };
+
+  if (el.homeFormulaSearchInput) {
+    attachFormulaSuggest({
+      inputEl: el.homeFormulaSearchInput,
+      popupEl: el.homeSearchSuggestions,
+      onSelect: (chosen) => jumpToFormulaExercise(chosen, true)
+    });
+  }
   if (el.homeFormulaJumpBtn && el.homeFormulaSearchInput) {
-    const jumpFromHome = () => {
+    el.homeFormulaJumpBtn.addEventListener('click', () => {
       const q = el.homeFormulaSearchInput.value.trim().toLowerCase();
       if (!q) return;
       const match =
         ALL_EXERCISES.find((e) => e.id.toLowerCase() === q) ||
+        ALL_EXERCISES.find((e) => e.id.toLowerCase().startsWith(q)) ||
         ALL_EXERCISES.find((e) => e.id.toLowerCase().includes(q));
       if (match) {
-        state.activeTier = match.tier;
-        state.activeCategory = 'All';
-        state.searchQuery = '';
-        state.activeExerciseId = match.id;
-        state.activeStage = 1;
-        loadCurrentExercise();
-        setActiveView('lab');
+        if (el.homeSearchSuggestions) el.homeSearchSuggestions.classList.add('hidden');
+        el.homeFormulaSearchInput.value = '';
+        jumpToFormulaExercise(match, true);
       }
-    };
-    el.homeFormulaJumpBtn.addEventListener('click', jumpFromHome);
-    el.homeFormulaSearchInput.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter') jumpFromHome();
     });
   }
   if (el.openHistoryFromHomeBtn) el.openHistoryFromHomeBtn.addEventListener('click', () => setActiveView('history'));
@@ -79,15 +194,11 @@ if (el.navHomeBtn) el.navHomeBtn.addEventListener('click', () => setActiveView('
   });
 
   if (el.formulaSearchInput) {
-    el.formulaSearchInput.addEventListener('input', (e) => {
-      state.searchQuery = e.target.value;
-      const filtered = getFilteredExercises();
-      if (filtered.length > 0 && !filtered.some((x) => x.id === state.activeExerciseId)) {
-        state.activeExerciseId = filtered[0].id;
-        loadCurrentExercise();
-      } else {
-        renderFormulaChipsAndDropdown();
-      }
+    attachFormulaSuggest({
+      inputEl: el.formulaSearchInput,
+      popupEl: el.labSearchSuggestions,
+      getPriorityTier: () => state.activeTier,
+      onSelect: (chosen) => jumpToFormulaExercise(chosen, false)
     });
   }
 
