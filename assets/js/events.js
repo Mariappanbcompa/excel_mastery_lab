@@ -3,7 +3,7 @@
 // =========================================================================
 function bindEvents() {
 
-if (el.navHomeBtn) el.navHomeBtn.addEventListener('click', () => setActiveView('home'));
+  if (el.navHomeBtn) el.navHomeBtn.addEventListener('click', () => setActiveView('home'));
   if (el.navLabBtn) el.navLabBtn.addEventListener('click', () => setActiveView('lab'));
   if (el.navHistoryBtn) el.navHistoryBtn.addEventListener('click', () => setActiveView('history'));
   if (el.featureCardLabBtn) el.featureCardLabBtn.addEventListener('click', () => setActiveView('lab'));
@@ -353,7 +353,7 @@ if (el.navHomeBtn) el.navHomeBtn.addEventListener('click', () => setActiveView('
   // Global Excel Keyboard Shortcuts when not typing inside an input
   window.addEventListener('keydown', (e) => {
 
-const ctrl = e.ctrlKey || e.metaKey;
+    const ctrl = e.ctrlKey || e.metaKey;
     if (state.currentView === 'lab' && ctrl && e.key === 'Enter') {
       e.preventDefault();
       checkCurrentExerciseAnswer();
