@@ -2,7 +2,12 @@
 // 2. APPLICATION STATE & UNDO/REDO HISTORY
 // =========================================================================
 
-const PROGRESS_STORAGE_KEY = 'excel_mastery_lab_progress_v1';
+function getProgressStorageKey() {
+  if (typeof window !== 'undefined' && window.__FORMULA_LAB_UID) {
+    return `excel_mastery_lab_progress_v1_${window.__FORMULA_LAB_UID}`;
+  }
+  return 'excel_mastery_lab_progress_v1';
+}
 
 const state = {
   currentView: 'home', // 'home' | 'lab' | 'history'
@@ -64,9 +69,14 @@ completionHistory: [], // [{ key, formulaId, stage, tier, timestamp }]
 };
 
 function loadPersistedProgress() {
+  state.completedStages = new Set();
+  state.completedIds = new Set();
+  state.completionHistory = [];
+  state.weakSpots = new Set();
+  state.lastVisited = null;
   try {
     if (typeof localStorage === 'undefined') return;
-    const raw = localStorage.getItem(PROGRESS_STORAGE_KEY);
+    const raw = localStorage.getItem(getProgressStorageKey());
     if (!raw) return;
     const parsed = JSON.parse(raw);
     if (Array.isArray(parsed.completedStages)) {
@@ -98,7 +108,7 @@ function savePersistedProgress() {
   try {
     if (typeof localStorage === 'undefined') return;
     localStorage.setItem(
-      PROGRESS_STORAGE_KEY,
+      getProgressStorageKey(),
       JSON.stringify({
         completedStages: Array.from(state.completedStages),
         completionHistory: state.completionHistory,
@@ -118,7 +128,7 @@ function clearPersistedProgress() {
   state.weakSpots.clear();
   try {
     if (typeof localStorage !== 'undefined') {
-      localStorage.removeItem(PROGRESS_STORAGE_KEY);
+      localStorage.removeItem(getProgressStorageKey());
     }
   } catch (e) {
     /* ignore storage errors */

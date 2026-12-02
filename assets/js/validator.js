@@ -249,6 +249,9 @@ const stageKey = `${ex.id}_${curStage}`;
       state.completedIds.add(ex.id);
     }
     savePersistedProgress();
+    if (typeof window !== 'undefined' && typeof window.__onFormulaLabStagePassed === 'function') {
+      window.__onFormulaLabStagePassed({ formulaId: ex.id, stage: curStage, tier: ex.tier });
+    }
     updateProgressAndBadges();
     renderStageSwitcher();
     renderFormulaChipsAndDropdown();
@@ -270,6 +273,9 @@ const stageKey = `${ex.id}_${curStage}`;
 const curStage = state.activeStage || 1;
     state.weakSpots.add(`${ex.id}_${curStage}`);
     savePersistedProgress();
+    if (typeof window !== 'undefined' && typeof window.__onFormulaLabStagePassed === 'function') {
+      window.__onFormulaLabStagePassed({ formulaId: ex.id, stage: curStage, tier: ex.tier });
+    }
     showFeedback(
       'error',
       `Not quite — your formula evaluated to <strong>${escapeHtml(formatDisplayValue(evalVal))}</strong>, whereas the expected answer for <strong>${targetA1}</strong> is <strong>${escapeHtml(formatDisplayValue(ex.expected))}</strong>.`,

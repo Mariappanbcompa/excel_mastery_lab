@@ -1,0 +1,128 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    function isAdmin() {
+      return isSignedIn() &&
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+    }
+
+    function isActiveUser(uid) {
+      return isSignedIn() &&
+        exists(/databases/$(database)/documents/users/$(uid)) &&
+        get(/databases/$(database)/documents/users/$(uid)).data.accountStatus == 'Active';
+    }
+
+    // Users collection: Doc ID is Firebase Auth UID
+    match /users/{uid} {
+      allow get: if isAdmin() || isOwner(uid);
+      allow list: if isAdmin();
+
+      allow create: if isOwner(uid) &&
+        request.resource.data.uid == uid &&
+        request.resource.data.accountStatus == 'Pending' &&
+        request.resource.data.accountType in ['Student', 'Parent'] &&
+        request.resource.data.authProvider in ['password', 'google'] &&
+        !('role' in request.resource.data);
+
+      // Users may only update safe contact fields; status, role, uid, email, username, accountType are locked
+      allow update: if isAdmin() || (
+        isOwner(uid) &&
+        request.resource.data.uid == resource.data.uid &&
+        request.resource.data.email == resource.data.email &&
+        request.resource.data.username == resource.data.username &&
+        request.resource.data.accountType == resource.data.accountType &&
+        request.resource.data.authProvider == resource.data.authProvider &&
+        request.resource.data.accountStatus == resource.data.accountStatus &&
+        !('role' in request.resource.data)
+      );
+
+      allow delete: if isAdmin();
+    }
+
+    // Unique username index (no PII stored here)
+    match /usernames/{usernameLower} {
+      allow get: if true;
+      allow list: if false;
+      allow create: if isSignedIn() &&
+        request.resource.data.uid == request.auth.uid &&
+        !exists(/databases/$(database)/documents/usernames/$(usernameLower));
+      allow update: if false;
+      allow delete: if isAdmin() || (isSignedIn() && resource.data.uid == request.auth.uid);
+    }
+
+    // Student profiles & course access permissions
+    match /studentProfiles/{studentId} {
+      allow get: if isAdmin() ||
+        isOwner(studentId) ||
+        (isSignedIn() && (
+          resource.data.userId == request.auth.uid ||
+          resource.data.parentUid == request.auth.uid
+        ));
+
+      allow list: if isAdmin() ||
+        (isSignedIn() && (
+          resource.data.userId == request.auth.uid ||
+          resource.data.parentUid == request.auth.uid
+        ));
+
+      allow create: if isAdmin() || (
+        isSignedIn() &&
+        (request.resource.data.userId == request.auth.uid || request.resource.data.parentUid == request.auth.uid) &&
+        request.resource.data.accessStatus == 'Pending' &&
+        request.resource.data.courseId == null &&
+        request.resource.data.startDate == null &&
+        request.resource.data.expiryDate == null
+      );
+
+      allow update, delete: if isAdmin();
+    }
+
+    // Courses catalog
+    match /courses/{courseId} {
+      allow read: if isSignedIn();
+      allow write: if isAdmin();
+    }
+
+    // Administrators collection (managed via Firebase Console / Admin SDK only)
+    match /admins/{uid} {
+      allow get: if isAdmin() || isOwner(uid);
+      allow list: if isAdmin();
+      allow write: if false;
+    }
+
+    // Verified stage completions per student UID
+    match /stageCompletions/{docId} {
+      allow get, list: if isAdmin() || (isSignedIn() && resource.data.uid == request.auth.uid);
+      allow create: if isSignedIn() &&
+        request.resource.data.uid == request.auth.uid &&
+        isActiveUser(request.auth.uid) &&
+        request.resource.data.stage in [1, 2, 3] &&
+        request.resource.data.tier in ['Basic', 'Mid', 'Advanced'];
+      allow update, delete: if isAdmin();
+    }
+
+    // Certificates collection:
+    // - Public visitors can fetch a single certificate by unguessable ID for verification (no PII stored).
+    // - Students can list only their own certificates.
+    // - Creation & revocation are restricted to Cloud Functions / Admin SDK.
+    match /certificates/{certificateId} {
+      allow get: if true;
+      allow list: if isAdmin() || (isSignedIn() && resource.data.userId == request.auth.uid);
+      allow create, update, delete: if false;
+    }
+
+    // Default deny everything else
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
