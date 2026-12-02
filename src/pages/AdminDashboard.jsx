@@ -280,7 +280,7 @@ export default function AdminDashboard() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-xl bg-[#107c41] p-1 flex items-center justify-center">
-              <img src="/assets/images/logo-icon.png" alt="Master Mindz" className="w-full h-full object-contain" />
+              <img src={`${import.meta.env.BASE_URL}assets/images/logo-icon.png`} alt="Master Mindz" className="w-full h-full object-contain" />
             </div>
             <div>
               <h1 className="text-sm font-extrabold">Master Mindz • Admin Console</h1>

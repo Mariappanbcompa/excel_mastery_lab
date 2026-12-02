@@ -128,7 +128,7 @@ export default function RegisterPage({ googleCompletionMode = false }) {
         <div className="flex items-center justify-between gap-3">
           <div className="flex items-center gap-3">
             <div className="w-11 h-11 rounded-xl bg-[#107c41] border border-[#0b5c30] p-1 flex items-center justify-center shrink-0">
-              <img src="/assets/images/logo-icon.png" alt="Master Mindz Logo" className="w-full h-full object-contain" />
+              <img src={`${import.meta.env.BASE_URL}assets/images/logo-icon.png`} alt="Master Mindz Logo" className="w-full h-full object-contain" />
             </div>
             <div>
               <h1 className="text-xl font-extrabold text-slate-900 dark:text-white tracking-tight">

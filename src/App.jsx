@@ -104,7 +104,7 @@ export default function App() {
   return (
     <AppErrorBoundary>
       <AuthProvider>
-        <BrowserRouter>
+        <BrowserRouter basename={import.meta.env.BASE_URL}>
           <Routes>
             <Route path="/verify-certificate/:certificateId" element={<VerifyCertificatePage />} />
             <Route

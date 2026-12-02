@@ -80,7 +80,7 @@ export async function downloadCertificatePdf(cert) {
   doc.rect(14, 14, width - 28, 22, 'F');
 
   // Logo
-  const logoData = await loadImageAsDataUrl('/assets/images/logo-icon.png');
+  const logoData = await loadImageAsDataUrl(`${import.meta.env.BASE_URL}assets/images/logo-icon.png`);
   if (logoData) {
     doc.addImage(logoData, 'PNG', 20, 16.5, 17, 17);
   }

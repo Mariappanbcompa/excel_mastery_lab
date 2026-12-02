@@ -36,7 +36,7 @@ export default function VerifyCertificatePage() {
       <div className="w-full max-w-xl bg-white dark:bg-[#131A17] rounded-3xl border border-slate-200 dark:border-emerald-900/50 shadow-xl overflow-hidden">
         <div className="bg-[#107c41] p-6 text-white flex items-center gap-3">
           <div className="w-11 h-11 rounded-xl bg-white/15 p-1 flex items-center justify-center shrink-0">
-            <img src="/assets/images/logo-icon.png" alt="Master Mindz Logo" className="w-full h-full object-contain" />
+            <img src={`${import.meta.env.BASE_URL}assets/images/logo-icon.png`} alt="Master Mindz Logo" className="w-full h-full object-contain" />
           </div>
           <div>
             <h1 className="text-lg font-extrabold">Master Mindz IT Solutions</h1>
