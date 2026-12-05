@@ -9,7 +9,8 @@ import {
   Clock,
   Sparkles,
   Copy,
-  X
+  X,
+  Eye
 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import {
@@ -48,13 +49,14 @@ const LEVELS = [
 ];
 
 export default function CertificatesDashboard() {
-  const { firebaseUser } = useAuth();
+  const { firebaseUser, userDoc, primaryProfile, isAdmin } = useAuth();
   const [completions, setCompletions] = useState([]);
   const [certificates, setCertificates] = useState([]);
   const [loading, setLoading] = useState(true);
   const [issuingLevel, setIssuingLevel] = useState('');
   const [error, setError] = useState('');
   const [shareCert, setShareCert] = useState(null);
+  const [sampleCert, setSampleCert] = useState(null);
   const [postText, setPostText] = useState('');
   const [copied, setCopied] = useState('');
 
@@ -156,6 +158,24 @@ export default function CertificatesDashboard() {
       certUrl: cert.verificationUrl
     });
     return `https://www.linkedin.com/profile/add?${params.toString()}`;
+  };
+
+  const openSamplePreview = (card) => {
+    if (!isAdmin) return;
+    const baseUrl = import.meta.env.VITE_PUBLIC_APP_URL || window.location.origin;
+    const studentName = primaryProfile?.studentName || userDoc?.fullName || 'Sample Student';
+    const sampleId = `MM-EXL-${card.level.slice(0, 3).toUpperCase()}-SAMPLE`;
+    setSampleCert({
+      certificateId: sampleId,
+      studentName,
+      courseName: card.title,
+      curriculumLevel: card.level,
+      formulas: card.formulas,
+      requiredStages: card.requiredStages,
+      completionDate: new Date().toISOString(),
+      issueDate: new Date().toISOString(),
+      verificationUrl: `${baseUrl.replace(/\/+$/, '')}/verify-certificate/${sampleId}`
+    });
   };
 
   const newlyEligible = levelCards.filter((l) => l.status === 'Completed');
@@ -295,10 +315,93 @@ export default function CertificatesDashboard() {
                       </Link>
                     </>
                   )}
+
+                  {isAdmin && !cert && (
+                    <button
+                      type="button"
+                      onClick={() => openSamplePreview(card)}
+                      className="w-full inline-flex items-center justify-center gap-1.5 py-2 px-3 rounded-xl text-xs font-semibold border border-slate-200 dark:border-emerald-900/50 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800/60"
+                    >
+                      <Eye className="w-3.5 h-3.5 text-[#107c41]" />
+                      <span>Preview Sample Certificate (Admin)</span>
+                    </button>
+                  )}
                 </div>
               </div>
             );
           })}
+        </div>
+      )}
+
+      {/* Sample Certificate Preview Modal */}
+      {sampleCert && (
+        <div className="fixed inset-0 z-50 bg-black/60 flex items-center justify-center p-4">
+          <div className="w-full max-w-2xl bg-white dark:bg-[#131A17] rounded-3xl border border-slate-200 dark:border-emerald-900/50 p-6 space-y-5 shadow-2xl">
+            <div className="flex items-center justify-between">
+              <div className="flex items-center gap-2">
+                <span className="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-amber-100 text-amber-800">
+                  Sample Preview
+                </span>
+                <h3 className="text-sm font-extrabold">Certificate Design Preview</h3>
+              </div>
+              <button type="button" onClick={() => setSampleCert(null)} className="p-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+
+            {/* Visual Certificate Mockup */}
+            <div className="relative rounded-2xl border-4 border-[#107c41] bg-[#fcfdfc] text-slate-900 p-6 sm:p-8 text-center space-y-3 overflow-hidden shadow-inner">
+              <div className="pointer-events-none select-none absolute inset-0 flex items-center justify-center opacity-10 -rotate-12">
+                <span className="text-4xl sm:text-5xl font-black tracking-widest text-rose-600">
+                  SAMPLE PREVIEW
+                </span>
+              </div>
+              <div className="flex items-center justify-center gap-2.5">
+                <img
+                  src={`${import.meta.env.BASE_URL}assets/images/logo-icon.png`}
+                  alt="Master Mindz"
+                  className="w-9 h-9 object-contain"
+                />
+                <div className="text-left">
+                  <div className="text-xs font-extrabold tracking-wider text-[#107c41]">MASTER MINDZ IT SOLUTIONS</div>
+                  <div className="text-[10px] text-slate-500">EXCEL FORMULA MASTERY LAB</div>
+                </div>
+              </div>
+              <div className="text-xl sm:text-2xl font-black tracking-wide text-[#0b5c30] pt-1">
+                CERTIFICATE OF COMPLETION
+              </div>
+              <div className="text-xs text-slate-500">This certificate is proudly presented to</div>
+              <div className="text-2xl sm:text-3xl font-serif font-bold text-slate-900 border-b-2 border-emerald-400 inline-block px-6 pb-1">
+                {sampleCert.studentName}
+              </div>
+              <div className="text-xs text-slate-600">
+                for successfully completing all {sampleCert.formulas} formulas ({sampleCert.requiredStages} stages) in
+              </div>
+              <div className="text-base sm:text-lg font-extrabold text-[#107c41]">
+                {sampleCert.courseName}
+              </div>
+              <div className="pt-3 flex flex-wrap items-center justify-between gap-2 text-[10px] text-slate-500 border-t border-slate-200">
+                <span>ID: <strong className="font-mono">{sampleCert.certificateId}</strong></span>
+                <span>Authorised Issuer: <strong>Master Mindz IT Solutions</strong></span>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <p className="text-[11px] text-slate-500">
+                Complete 100% of stages in this level to unlock your official, verifiable certificate.
+              </p>
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => downloadCertificatePdf(sampleCert, { isSample: true })}
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold bg-[#107c41] hover:bg-[#0b5c30] text-white"
+                >
+                  <Download className="w-3.5 h-3.5" />
+                  <span>Download Sample PDF</span>
+                </button>
+              </div>
+            </div>
+          </div>
         </div>
       )}
 

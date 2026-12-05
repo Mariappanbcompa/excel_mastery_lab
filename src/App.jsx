@@ -47,9 +47,10 @@ function ProtectedPortalRoute() {
     );
   }
   if (!firebaseUser) return <Navigate to="/login" replace />;
-  if (needsProfileCompletion) return <RegisterPage googleCompletionMode />;
-  if (isAdmin && !courseAccess.allowed) return <Navigate to="/admin" replace />;
-  if (needsEmailVerification || !courseAccess.allowed) return <AccountStatusPage />;
+  if (!isAdmin) {
+    if (needsProfileCompletion) return <RegisterPage googleCompletionMode />;
+    if (needsEmailVerification || !courseAccess.allowed) return <AccountStatusPage />;
+  }
 
   return <FormulaLabPortal />;
 }

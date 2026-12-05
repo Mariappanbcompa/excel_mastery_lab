@@ -50,7 +50,7 @@ export function buildCertificateFilename(studentName, courseName) {
   return `${safeName}_${safeCourse}_Certificate.pdf`;
 }
 
-export async function downloadCertificatePdf(cert) {
+export async function downloadCertificatePdf(cert, { isSample = false } = {}) {
   const doc = new jsPDF({
     orientation: 'landscape',
     unit: 'mm',
@@ -155,13 +155,20 @@ export async function downloadCertificatePdf(cert) {
   doc.text(`Date of Completion: ${compDate}`, 24, 152);
   doc.text(`Date of Issue: ${issueDate}`, 24, 158);
   doc.setFont('courier', 'bold');
-  doc.text(`Certificate ID: ${cert.certificateId}`, 24, 164);
+  doc.text(`Certificate ID: ${isSample ? 'SAMPLE-PREVIEW (NOT OFFICIAL)' : cert.certificateId}`, 24, 164);
 
   // Verification URL
   doc.setFont('helvetica', 'normal');
   doc.setFontSize(8);
   doc.setTextColor(100, 116, 139);
   doc.text(`Verify online: ${cert.verificationUrl}`, 24, 171);
+
+  if (isSample) {
+    doc.setTextColor(220, 38, 38);
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(34);
+    doc.text('SAMPLE PREVIEW', width / 2, 138, { align: 'center', angle: 20 });
+  }
 
   // Signature Area (Center)
   doc.setDrawColor(100, 116, 139);
@@ -185,5 +192,6 @@ export async function downloadCertificatePdf(cert) {
   doc.setFontSize(7.5);
   doc.text('Scan to Verify', width - 40, 180, { align: 'center' });
 
-  doc.save(buildCertificateFilename(cert.studentName, cert.courseName));
+  const filename = buildCertificateFilename(cert.studentName, cert.courseName);
+  doc.save(isSample ? `SAMPLE_${filename}` : filename);
 }

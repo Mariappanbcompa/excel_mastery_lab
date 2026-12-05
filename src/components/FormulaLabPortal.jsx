@@ -12,21 +12,24 @@ export default function FormulaLabPortal() {
   const labContainerRef = useRef(null);
 
   useEffect(() => {
-    if (portalTab !== 'lab' || !firebaseUser?.uid) return;
+    if (portalTab !== 'lab' || !firebaseUser?.uid || !labContainerRef.current) return;
 
-    const timer = setTimeout(() => {
-      if (typeof window.mountFormulaLab === 'function') {
-        window.mountFormulaLab(firebaseUser.uid, async ({ formulaId, stage, tier }) => {
-          try {
-            await recordStageCompletion(firebaseUser.uid, formulaId, stage, tier);
-          } catch (err) {
-            console.error('Failed to sync stage completion to Firestore:', err);
-          }
-        });
-      }
-    }, 0);
+    const container = labContainerRef.current;
+    container.innerHTML = FORMULA_LAB_HTML;
 
-    return () => clearTimeout(timer);
+    if (typeof window.mountFormulaLab === 'function') {
+      window.mountFormulaLab(firebaseUser.uid, async ({ formulaId, stage, tier }) => {
+        try {
+          await recordStageCompletion(firebaseUser.uid, formulaId, stage, tier);
+        } catch (err) {
+          console.error('Failed to sync stage completion to Firestore:', err);
+        }
+      });
+    }
+
+    return () => {
+      container.innerHTML = '';
+    };
   }, [portalTab, firebaseUser?.uid]);
 
   // Lazy-load CertificatesDashboard only when selected
@@ -101,11 +104,7 @@ export default function FormulaLabPortal() {
       </div>
 
       {portalTab === 'lab' ? (
-        <div
-          ref={labContainerRef}
-          className="flex-1 flex flex-col"
-          dangerouslySetInnerHTML={{ __html: FORMULA_LAB_HTML }}
-        />
+        <div ref={labContainerRef} className="flex-1 flex flex-col" />
       ) : CertificatesComp ? (
         <CertificatesComp />
       ) : (

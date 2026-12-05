@@ -1,8 +1,6 @@
 // =========================================================================
 // 12. BOOTSTRAP ON WINDOW LOAD & REACT PORTAL MOUNT HOOK
 // =========================================================================
-let __formulaLabEventsBound = false;
-
 window.mountFormulaLab = function (uid, onStagePassed) {
   window.__FORMULA_LAB_UID = uid || null;
   window.__onFormulaLabStagePassed = typeof onStagePassed === 'function' ? onStagePassed : null;
@@ -13,9 +11,8 @@ window.mountFormulaLab = function (uid, onStagePassed) {
   if (typeof loadPersistedProgress === 'function') {
     loadPersistedProgress();
   }
-  if (!__formulaLabEventsBound && typeof bindEvents === 'function') {
+  if (typeof bindEvents === 'function') {
     bindEvents();
-    __formulaLabEventsBound = true;
   }
   if (typeof loadCurrentExercise === 'function') {
     loadCurrentExercise();

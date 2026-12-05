@@ -337,7 +337,9 @@ function bindEvents() {
   el.formulaCommitBtn.addEventListener('click', () => commitCellEdit(true));
 
   // Global mouseup to finalize drags (multi-cell selection, auto-fill handle, range move/resize)
-  window.addEventListener('mouseup', () => {
+  if (!window.__formulaLabWindowEventsBound) {
+    window.__formulaLabWindowEventsBound = true;
+    window.addEventListener('mouseup', () => {
     if (state.isAutoFillDragging && state.autoFillPreviewEnd) {
       applyAutoFillDrag(state.autoFillPreviewEnd);
     }
@@ -474,5 +476,6 @@ function bindEvents() {
       }
     }
   });
+  }
 }
 
